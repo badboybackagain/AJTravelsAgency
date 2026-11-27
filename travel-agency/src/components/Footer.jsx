@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MessageSquare, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, MessageSquare, Mail, MapPin, Clock, ArrowUpRight } from 'lucide-react';
 import { businessConfig } from '../config/business.config';
 
 export const Footer = () => {
@@ -97,6 +97,19 @@ export const Footer = () => {
 
           <p className="copyright-text">
             © {new Date().getFullYear()} AJ Travels. All rights reserved.
+          </p>
+
+          <p className="developer-credit-text">
+            Designed &amp; developed by :{' '}
+            <a
+              href="https://nirosha.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="developer-credit-link"
+            >
+              <span className="developer-credit-name">Team Nirosha</span>
+              <ArrowUpRight size={13} className="developer-credit-arrow" />
+            </a>
           </p>
         </div>
       </div>
@@ -270,6 +283,49 @@ export const Footer = () => {
           line-height: 1.4;
         }
 
+        .developer-credit-text {
+          font-size: 0.78rem;
+          font-weight: 500;
+          color: #94A3B8;
+          margin: 0;
+          line-height: 1.4;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.3rem;
+          flex-wrap: wrap;
+        }
+
+        .developer-credit-link {
+          color: #F59E0B;
+          text-decoration: none;
+          font-weight: 600;
+          transition: all 0.2s ease;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.2rem;
+        }
+
+        .developer-credit-name {
+          text-decoration: underline;
+          text-underline-offset: 3px;
+          text-decoration-thickness: 1.5px;
+        }
+
+        .developer-credit-link:hover {
+          color: #FBBF24;
+        }
+
+        .developer-credit-arrow {
+          display: inline-block;
+          stroke-width: 2.4px;
+          transition: transform 0.2s ease;
+        }
+
+        .developer-credit-link:hover .developer-credit-arrow {
+          transform: translate(1px, -1px);
+        }
+
         .legal-links {
           display: flex;
           align-items: center;
@@ -378,6 +434,11 @@ export const Footer = () => {
             gap: 0.5rem;
           }
           .copyright-text {
+            font-size: 0.72rem;
+            color: #94A3B8;
+            line-height: 1.4;
+          }
+          .developer-credit-text {
             font-size: 0.72rem;
             color: #94A3B8;
             line-height: 1.4;
