@@ -187,7 +187,7 @@ function AdminRouteWrapper() {
   });
 
   if (!isAuthenticated) {
-    return <Navigate to="/admin/login" replace />;
+    return <AdminLogin onLoginSuccess={() => setIsAuthenticated(true)} />;
   }
 
   return <AdminDashboard onLogout={() => setIsAuthenticated(false)} />;
@@ -327,19 +327,12 @@ function App() {
           <Route path="/vehicles" element={<VehiclesPage />} />
           <Route path="/vehicles/:slug" element={<VehicleDetailPage />} />
 
-          {/* Admin routes — all lazy-loaded */}
-          <Route
-            path="/admin/login"
-            element={
-              <AdminLogin
-                onLoginSuccess={() => window.location.href = '/admin/dashboard'}
-              />
-            }
-          />
-          <Route path="/admin/dashboard" element={<AdminRouteWrapper />} />
-          <Route path="/admin/fares"    element={<Navigate to="/admin/dashboard?tab=fares" replace />} />
-          <Route path="/admin/bookings" element={<Navigate to="/admin/dashboard?tab=bookings" replace />} />
-          <Route path="/admin"          element={<Navigate to="/admin/dashboard" replace />} />
+          {/* Admin routes — unified under /admin */}
+          <Route path="/admin" element={<AdminRouteWrapper />} />
+          <Route path="/admin/login" element={<Navigate to="/admin" replace />} />
+          <Route path="/admin/dashboard" element={<Navigate to="/admin" replace />} />
+          <Route path="/admin/fares"    element={<Navigate to="/admin?tab=fares" replace />} />
+          <Route path="/admin/bookings" element={<Navigate to="/admin?tab=bookings" replace />} />
 
           {/*
             Live WordPress Root Slug Fallback (e.g. /pune-to-mumbai-one-way-cab)

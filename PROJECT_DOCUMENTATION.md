@@ -245,7 +245,7 @@ All monetary values are formatted with consistent two-decimal rounding rules to 
 
 ## 7. Admin Panel & Back-Office Controls
 
-The administrative interface is located at `/admin` (login at `/admin/login`).
+The administrative interface and login are unified at `/admin`.
 
 ### Features:
 - **Vehicle Fleet Management (`/admin/vehicles`):**

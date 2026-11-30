@@ -29,7 +29,7 @@ export const AdminLogin = ({ onLoginSuccess }) => {
       if (onLoginSuccess) {
         onLoginSuccess(user);
       } else {
-        window.location.href = '/admin/dashboard';
+        window.location.href = '/admin';
       }
     } catch (err) {
       setError(err.response?.data?.message || 'Login failed. Please check credentials.');

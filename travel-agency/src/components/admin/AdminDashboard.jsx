@@ -166,7 +166,7 @@ export const AdminDashboard = ({ onLogout }) => {
     if (onLogout) {
       onLogout();
     } else {
-      window.location.href = '/admin/login';
+      window.location.href = '/admin';
     }
   };
 
