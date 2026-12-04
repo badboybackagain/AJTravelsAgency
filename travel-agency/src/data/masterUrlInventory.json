@@ -519,110 +519,6 @@
     "status": "MIGRATED_PRESERVED"
   },
   {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-aundh/",
-    "path": "/bus-on-rent-in-aundh/",
-    "slug": "bus-on-rent-in-aundh",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-wakad/",
-    "path": "/bus-on-rent-in-wakad/",
-    "slug": "bus-on-rent-in-wakad",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-wagholi/",
-    "path": "/bus-on-rent-in-wagholi/",
-    "slug": "bus-on-rent-in-wagholi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-pimpri-chinchwad/",
-    "path": "/bus-on-rent-in-pimpri-chinchwad/",
-    "slug": "bus-on-rent-in-pimpri-chinchwad",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-pimple-saudagar/",
-    "path": "/bus-on-rent-in-pimple-saudagar/",
-    "slug": "bus-on-rent-in-pimple-saudagar",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-nigdi/",
-    "path": "/bus-on-rent-in-nigdi/",
-    "slug": "bus-on-rent-in-nigdi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-moshi/",
-    "path": "/bus-on-rent-in-moshi/",
-    "slug": "bus-on-rent-in-moshi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-kothrud/",
-    "path": "/bus-on-rent-in-kothrud/",
-    "slug": "bus-on-rent-in-kothrud",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-kasarwadi/",
-    "path": "/bus-on-rent-in-kasarwadi/",
-    "slug": "bus-on-rent-in-kasarwadi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-hinjawadi/",
-    "path": "/bus-on-rent-in-hinjawadi/",
-    "slug": "bus-on-rent-in-hinjawadi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-bhosari/",
-    "path": "/bus-on-rent-in-bhosari/",
-    "slug": "bus-on-rent-in-bhosari",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-bavdhan/",
-    "path": "/bus-on-rent-in-bavdhan/",
-    "slug": "bus-on-rent-in-bavdhan",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/bus-on-rent-in-baner/",
-    "path": "/bus-on-rent-in-baner/",
-    "slug": "bus-on-rent-in-baner",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
     "url": "https://www.ajtravelspune.com/bus-on-rent-in-pune/",
     "path": "/bus-on-rent-in-pune/",
     "slug": "bus-on-rent-in-pune",
@@ -631,65 +527,9 @@
     "status": "MIGRATED_PRESERVED"
   },
   {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wakad/",
-    "path": "/tempo-traveller-on-rent-in-wakad/",
-    "slug": "tempo-traveller-on-rent-in-wakad",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kasarwadi/",
-    "path": "/tempo-traveller-on-rent-in-kasarwadi/",
-    "slug": "tempo-traveller-on-rent-in-kasarwadi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kothrud/",
-    "path": "/tempo-traveller-on-rent-in-kothrud/",
-    "slug": "tempo-traveller-on-rent-in-kothrud",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-moshi/",
-    "path": "/tempo-traveller-on-rent-in-moshi/",
-    "slug": "tempo-traveller-on-rent-in-moshi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-nigdi/",
-    "path": "/tempo-traveller-on-rent-in-nigdi/",
-    "slug": "tempo-traveller-on-rent-in-nigdi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimple-saudagar/",
-    "path": "/tempo-traveller-on-rent-in-pimple-saudagar/",
-    "slug": "tempo-traveller-on-rent-in-pimple-saudagar",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
     "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimpri-chinchwad/",
     "path": "/tempo-traveller-on-rent-in-pimpri-chinchwad/",
     "slug": "tempo-traveller-on-rent-in-pimpri-chinchwad",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wagholi/",
-    "path": "/tempo-traveller-on-rent-in-wagholi/",
-    "slug": "tempo-traveller-on-rent-in-wagholi",
     "type": "LOCALITY_LANDING",
     "category": "Locality Rental",
     "status": "MIGRATED_PRESERVED"
@@ -735,14 +575,6 @@
     "status": "MIGRATED_PRESERVED"
   },
   {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-pune/",
-    "path": "/car-on-rent-in-pune/",
-    "slug": "car-on-rent-in-pune",
-    "type": "VEHICLE",
-    "category": "Fleet Vehicle",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
     "url": "https://www.ajtravelspune.com/contact-us/",
     "path": "/contact-us/",
     "slug": "contact-us",
@@ -780,22 +612,6 @@
     "slug": "corporate-car-leasing-agency-in-pcmc",
     "type": "CORPORATE",
     "category": "Corporate Solutions",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-moshi/",
-    "path": "/car-on-rent-in-moshi/",
-    "slug": "car-on-rent-in-moshi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-baner/",
-    "path": "/car-on-rent-in-baner/",
-    "slug": "car-on-rent-in-baner",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
     "status": "MIGRATED_PRESERVED"
   },
   {
@@ -863,54 +679,6 @@
     "status": "MIGRATED_PRESERVED"
   },
   {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bavdhan/",
-    "path": "/tempo-traveller-on-rent-in-bavdhan/",
-    "slug": "tempo-traveller-on-rent-in-bavdhan",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-bavdhan/",
-    "path": "/car-on-rent-in-bavdhan/",
-    "slug": "car-on-rent-in-bavdhan",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-wagholi/",
-    "path": "/car-on-rent-in-wagholi/",
-    "slug": "car-on-rent-in-wagholi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-kothrud/",
-    "path": "/car-on-rent-in-kothrud/",
-    "slug": "car-on-rent-in-kothrud",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-aundh/",
-    "path": "/tempo-traveller-on-rent-in-aundh/",
-    "slug": "tempo-traveller-on-rent-in-aundh",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-aundh/",
-    "path": "/car-on-rent-in-aundh/",
-    "slug": "car-on-rent-in-aundh",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
     "url": "https://www.ajtravelspune.com/car-on-rent-in-hinjawadi/",
     "path": "/car-on-rent-in-hinjawadi/",
     "slug": "car-on-rent-in-hinjawadi",
@@ -927,51 +695,11 @@
     "status": "MIGRATED_PRESERVED"
   },
   {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-nigdi/",
-    "path": "/car-on-rent-in-nigdi/",
-    "slug": "car-on-rent-in-nigdi",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-bhosari/",
-    "path": "/car-on-rent-in-bhosari/",
-    "slug": "car-on-rent-in-bhosari",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bhosari/",
-    "path": "/tempo-traveller-on-rent-in-bhosari/",
-    "slug": "tempo-traveller-on-rent-in-bhosari",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/car-on-rent-in-pimple-saudagar/",
-    "path": "/car-on-rent-in-pimple-saudagar/",
-    "slug": "car-on-rent-in-pimple-saudagar",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
     "url": "https://www.ajtravelspune.com/about-us/",
     "path": "/about-us/",
     "slug": "about-us",
     "type": "ABOUT",
     "category": "Core",
-    "status": "MIGRATED_PRESERVED"
-  },
-  {
-    "url": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-baner/",
-    "path": "/tempo-traveller-on-rent-in-baner/",
-    "slug": "tempo-traveller-on-rent-in-baner",
-    "type": "LOCALITY_LANDING",
-    "category": "Locality Rental",
     "status": "MIGRATED_PRESERVED"
   },
   {

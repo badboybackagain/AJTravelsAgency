@@ -338,6 +338,30 @@ function LiveMigratedContent({ currentSlug }) {
                       </div>
                     );
                   }
+                  if (block.type === 'table' && Array.isArray(block.headers) && Array.isArray(block.rows)) {
+                    return (
+                      <div key={idx} style={{ overflowX: 'auto', margin: '1.5rem 0', border: '1px solid #E2E8F0', borderRadius: '12px', background: '#FFFFFF' }}>
+                        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.92rem', textAlign: 'left' }}>
+                          <thead>
+                            <tr style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0' }}>
+                              {block.headers.map((h, hIdx) => (
+                                <th key={hIdx} style={{ padding: '0.8rem 1rem', fontWeight: 700, color: '#0F172A' }}>{h}</th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {block.rows.map((row, rIdx) => (
+                              <tr key={rIdx} style={{ borderBottom: rIdx === block.rows.length - 1 ? 'none' : '1px solid #F1F5F9' }}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} style={{ padding: '0.75rem 1rem', color: cIdx === 0 ? '#0F172A' : '#334155', fontWeight: cIdx === 0 ? 600 : 400 }}>{cell}</td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    );
+                  }
                   return null;
                 })}
               </div>

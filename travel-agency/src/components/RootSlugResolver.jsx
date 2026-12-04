@@ -1,5 +1,5 @@
 import React, { lazy } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, Navigate } from 'react-router-dom';
 import { getPostBySlug } from '../data/blogData';
 import { getServiceBySlug } from '../data/servicesData';
 import { getVehicleBySlug } from '../data/vehiclesData';
@@ -13,11 +13,51 @@ const VehicleDetailPage = lazy(() => import('../pages/VehicleDetailPage').then(m
 const LiveMigratedPage = lazy(() => import('../pages/LiveMigratedPage').then(m => ({ default: m.LiveMigratedPage })));
 const BlogPostPage = lazy(() => import('../pages/BlogPostPage').then(m => ({ default: m.BlogPostPage })));
 
+const LOCALITY_REDIRECT_TARGETS = {
+  'car-on-rent-in-pune': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-aundh': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-baner': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-bavdhan': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-bhosari': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-kothrud': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-moshi': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-nigdi': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-pimple-saudagar': '/car-rental-in-pune-with-driver/',
+  'car-on-rent-in-wagholi': '/car-rental-in-pune-with-driver/',
+  'tempo-traveller-on-rent-in-aundh': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-baner': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-bavdhan': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-bhosari': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-kothrud': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-moshi': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-nigdi': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-pimple-saudagar': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-wagholi': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-wakad': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-on-rent-in-kasarwadi': '/tempo-traveller-on-rent-in-pimpri-chinchwad/',
+  'bus-on-rent-in-aundh': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-baner': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-bavdhan': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-bhosari': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-hinjawadi': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-kasarwadi': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-kothrud': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-moshi': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-nigdi': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-pimple-saudagar': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-pimpri-chinchwad': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-wagholi': '/bus-on-rent-in-pune/',
+  'bus-on-rent-in-wakad': '/bus-on-rent-in-pune/',
+};
+
 export function RootSlugResolver() {
   const { slug } = useParams();
   const cleanSlug = slug ? slug.replace(/^\/|\/$/g, '') : '';
 
   if (cleanSlug === 'sitemap') return <SitemapPage />;
+  if (LOCALITY_REDIRECT_TARGETS[cleanSlug]) {
+    return <Navigate to={LOCALITY_REDIRECT_TARGETS[cleanSlug]} replace />;
+  }
 
   // 1. Explicit Commercial Service Landing Pages
   const service = getServiceBySlug(cleanSlug);

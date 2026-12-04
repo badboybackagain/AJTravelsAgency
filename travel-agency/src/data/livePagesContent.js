@@ -227,68 +227,100 @@ export const livePagesContent = {
   "tempo-traveller-on-rent-in-hinjawadi": {
     "slug": "tempo-traveller-on-rent-in-hinjawadi",
     "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-hinjawadi/",
-    "h1": "Tempo Traveller on Rent in Hinjawadi, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Hinjawadi | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Hinjawadi, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
+    "h1": "Tempo Traveller on Rent in Hinjawadi for Corporate Offsites & Teams",
+    "metaTitle": "Tempo Traveller on Rent in Hinjawadi | Corporate Outings",
+    "metaDesc": "Hire 13, 17 & 20-seater AC Tempo Travellers from Hinjawadi Phases 1–3 for corporate team offsites to Lonavala, Pawna Lake, Mulshi resorts & team outings.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-23",
     "readTime": "5 min read",
     "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Hinjawadi, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
+    "summary": "Built for Hinjawadi IT project teams and corporate HR desks planning single-vehicle group travel to Lonavala resorts, Pawna camping, Mulshi villas, and Mahabaleshwar.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning group travel from Hinjawadi, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
+        "text": "Built for Hinjawadi IT project teams and corporate HR desks planning single-vehicle group travel to Lonavala resorts, Pawna camping, Mulshi villas, and Mahabaleshwar."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Hinjawadi"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Group Coach Specifications:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Hinjawadi: Prompt arrival at your society, office park, or event venue."
+          "Direct campus & office gate pickup at Phase 1, 2, 3, Embassy Quadron & Panchshil Tech Park",
+          "Clean pushback seats, USB charging ports & Bluetooth audio system for team journeys",
+          "GST billing and multi-vehicle fleet coordination for 20 to 60+ team members"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Ideal Group Travel Occasions from Hinjawadi"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Team Offsite from Hinjawadi",
+          "13-Seater AC",
+          "17-Seater AC",
+          "Trip Type"
+        ],
+        "rows": [
+          [
+            "Hinjawadi to Lonavala / Pawna (1-Day)",
+            "₹26 / km (min 250km)",
+            "₹28 / km",
+            "Same-day team offsite"
+          ],
+          [
+            "Hinjawadi to Mulshi / Lavasa Resort",
+            "₹26 / km",
+            "₹28 / km",
+            "Doorstep resort drop & pickup"
+          ],
+          [
+            "Hinjawadi to Mahabaleshwar (2-Day)",
+            "₹26 / km (300km/day)",
+            "₹28 / km",
+            "Team weekend retreat"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "Our Tempo Travellers in Hinjawadi are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
+        "text": "Organized our 16-member QA team offsite from Hinjawadi Phase 2 to a Pawna resort—punctual pickup, clean AC coach, smooth billing. — Vivek Sharma, Hinjawadi"
       }
     ],
     "faqs": [
       {
-        "q": "What seating capacities are available for Tempo Traveller in Hinjawadi?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
+        "q": "Can AJ Travels issue a corporate GST invoice for IT team outings from Hinjawadi?",
+        "a": "Yes, corporate GST invoicing and formal advance trip receipts are available upon request when booking for IT Park teams."
       },
       {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
+        "q": "Can we book two 17-seater Tempo Travellers together for 32 colleagues?",
+        "a": "Yes! Matching two 17-seaters often costs less and navigates narrow resort ghats near Mulshi and Pawna better than a large 45-seater bus."
       }
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
+        "title": "Car on Rent in Hinjawadi IT Park",
+        "url": "/car-on-rent-in-hinjawadi/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
+        "title": "Tempo Traveller Hub Pune",
         "url": "/tempo-traveller-on-rent-in-pune/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Corporate Car Rental Pune",
+        "url": "/services/corporate-car-rental/"
       }
     ],
     "bookingDefaults": {
@@ -1539,1012 +1571,92 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "bus-on-rent-in-aundh": {
-    "slug": "bus-on-rent-in-aundh",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-aundh/",
-    "h1": "Bus on Rent in Aundh, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Aundh | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Aundh, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Aundh, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Aundh, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Aundh, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Aundh with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Aundh"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Aundh cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Aundh?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Aundh?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "aundh",
-      "pickupName": "Aundh, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-wakad": {
-    "slug": "bus-on-rent-in-wakad",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-wakad/",
-    "h1": "Bus on Rent in Wakad, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Wakad | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Wakad, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Wakad, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Wakad, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Wakad, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Wakad with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Wakad"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Wakad cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Wakad?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Wakad?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "wakad",
-      "pickupName": "Wakad, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-wagholi": {
-    "slug": "bus-on-rent-in-wagholi",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-wagholi/",
-    "h1": "Bus on Rent in Wagholi, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Wagholi | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Wagholi, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Wagholi, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Wagholi, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Wagholi, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Wagholi with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Wagholi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Wagholi cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Wagholi?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Wagholi?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "wagholi",
-      "pickupName": "Wagholi, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-pimpri-chinchwad": {
-    "slug": "bus-on-rent-in-pimpri-chinchwad",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pimpri-chinchwad/",
-    "h1": "Bus on Rent in PCMC (Pimpri-Chinchwad) | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Pimpri-Chinchwad | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in PCMC (Pimpri-Chinchwad) for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in PCMC (Pimpri-Chinchwad) for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in PCMC (Pimpri-Chinchwad)? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across PCMC (Pimpri-Chinchwad), our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Pimpri-Chinchwad with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Pimpri-Chinchwad"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Pimpri-Chinchwad cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Pimpri-Chinchwad?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Pimpri-Chinchwad?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "pimpri-chinchwad",
-      "pickupName": "PCMC (Pimpri-Chinchwad)",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-pimple-saudagar": {
-    "slug": "bus-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pimple-saudagar/",
-    "h1": "Bus on Rent in Pimple Saudagar, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Pimple Saudagar | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Pimple Saudagar, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Pimple Saudagar, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Pimple Saudagar, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Pimple Saudagar, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Pimple Saudagar with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Pimple Saudagar"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Pimple Saudagar cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Pimple Saudagar?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Pimple Saudagar?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "pimple-saudagar",
-      "pickupName": "Pimple Saudagar, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-nigdi": {
-    "slug": "bus-on-rent-in-nigdi",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-nigdi/",
-    "h1": "Bus on Rent in Nigdi, PCMC | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Nigdi | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Nigdi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Nigdi, PCMC for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Nigdi, PCMC? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Nigdi, PCMC, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Nigdi with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Nigdi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Nigdi cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Nigdi?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Nigdi?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "nigdi",
-      "pickupName": "Nigdi, PCMC",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-moshi": {
-    "slug": "bus-on-rent-in-moshi",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-moshi/",
-    "h1": "Bus on Rent in Moshi, PCMC | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Moshi | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Moshi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Moshi, PCMC for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Moshi, PCMC? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Moshi, PCMC, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Moshi with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Moshi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Moshi cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Moshi?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Moshi?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "moshi",
-      "pickupName": "Moshi, PCMC",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-kothrud": {
-    "slug": "bus-on-rent-in-kothrud",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-kothrud/",
-    "h1": "Bus on Rent in Kothrud, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Kothrud | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Kothrud, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Kothrud, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Kothrud, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Kothrud, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Kothrud with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Kothrud"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Kothrud cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Kothrud?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Kothrud?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "kothrud",
-      "pickupName": "Kothrud, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-kasarwadi": {
-    "slug": "bus-on-rent-in-kasarwadi",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-kasarwadi/",
-    "h1": "Bus on Rent in Kasarwadi, PCMC | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Kasarwadi | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Kasarwadi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Kasarwadi, PCMC for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Kasarwadi, PCMC? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Kasarwadi, PCMC, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Kasarwadi with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Kasarwadi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Kasarwadi cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Kasarwadi?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Kasarwadi?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "kasarwadi",
-      "pickupName": "Kasarwadi, PCMC",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-hinjawadi": {
-    "slug": "bus-on-rent-in-hinjawadi",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-hinjawadi/",
-    "h1": "Bus on Rent in Hinjawadi, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Hinjawadi | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Hinjawadi, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Hinjawadi, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Hinjawadi, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Hinjawadi, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Hinjawadi with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Hinjawadi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Hinjawadi cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Hinjawadi?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Hinjawadi?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "hinjawadi",
-      "pickupName": "Hinjawadi, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-bhosari": {
-    "slug": "bus-on-rent-in-bhosari",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-bhosari/",
-    "h1": "Bus on Rent in Bhosari, PCMC | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Bhosari | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Bhosari, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Bhosari, PCMC for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Bhosari, PCMC? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Bhosari, PCMC, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Bhosari with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Bhosari"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Bhosari cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Bhosari?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Bhosari?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bhosari",
-      "pickupName": "Bhosari, PCMC",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-bavdhan": {
-    "slug": "bus-on-rent-in-bavdhan",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-bavdhan/",
-    "h1": "Bus on Rent in Bavdhan, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Bavdhan | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Bavdhan, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Bavdhan, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Bavdhan, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Bavdhan, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Bavdhan with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Bavdhan"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Bavdhan cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Bavdhan?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Bavdhan?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bavdhan",
-      "pickupName": "Bavdhan, Pune",
-      "category": "BUS"
-    }
-  },
-  "bus-on-rent-in-baner": {
-    "slug": "bus-on-rent-in-baner",
-    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-baner/",
-    "h1": "Bus on Rent in Baner, Pune | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Baner | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Baner, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
-    "category": "Bus & Coach Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Baner, Pune for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for a luxury bus on rent in Baner, Pune? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Baner, Pune, our fleet delivers dependable group transit."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Book Coach Rentals in Baner with AJ Travels"
-      },
-      {
-        "type": "points",
-        "title": "Coach Hire Advantages:",
-        "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate and Event Bus Rentals in Baner"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our buses in Baner cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How far in advance should I reserve a bus on rent in Baner?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
-      },
-      {
-        "q": "Can you arrange multiple pickup points across Baner?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "baner",
-      "pickupName": "Baner, Pune",
-      "category": "BUS"
-    }
-  },
   "bus-on-rent-in-pune": {
     "slug": "bus-on-rent-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pune/",
-    "h1": "Bus on Rent in Pune & PCMC | 20 to 50 Seater Luxury Coaches",
-    "metaTitle": "Bus on Rent in Pune | 20 to 50 Seater Coaches - AJ Travels",
-    "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Pune & PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
+    "h1": "Bus on Rent in Pune & PCMC (27, 32, 35 & 45 Seater AC Coaches)",
+    "metaTitle": "Bus on Rent in Pune & PCMC | 27 to 45 Seater Coaches",
+    "metaDesc": "Book clean 27, 32, 35, and 45-seater luxury AC buses in Pune & PCMC for wedding guest transport, college excursions, and corporate events with experienced drivers.",
     "category": "Bus & Coach Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
     "readTime": "5 min read",
     "heroImg": "/assets/img 12.jfif",
-    "summary": "Hire 20 to 50 seater luxury AC buses and mini coaches in Pune & PCMC for corporate staff transport, destination weddings, school picnics, and group pilgrimages.",
+    "summary": "Reliable 27 to 45-seater AC and Non-AC tourist coaches across Pune and Pimpri-Chinchwad for wedding barat transfers, industrial factory visits, and highway pilgrimages.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for a luxury bus on rent in Pune & PCMC? AJ Travels provides well-maintained 20-seater, 32-seater, 45-seater, and 50-seater commercial coaches with experienced highway chauffeurs. Serving corporate tech parks, residential societies, and industrial hubs across Pune & PCMC, our fleet delivers dependable group transit."
+        "text": "Reliable 27 to 45-seater AC and Non-AC tourist coaches across Pune and Pimpri-Chinchwad for wedding barat transfers, industrial factory visits, and highway pilgrimages."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Book Coach Rentals in Pune with AJ Travels"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Coach Hire Advantages:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "High-Capacity Fleet: 20, 32, 45, and 50-seater modern AC and non-AC buses.",
-          "Comfortable Pushback Seating: Ergonomic headrests, broad aisles, and panoramic windows.",
-          "Commercial Licensing & Permits: Fully certified vehicles compliant with Maharashtra RTO norms.",
-          "Punctual Chauffeur Service: Disciplined drivers experienced with large vehicle navigation and ghat routes."
+          "Stationed near PCMC Chakan/Bhosari MIDC, Nashik Phata, Katraj Bypass & Magarpatta",
+          "Clean PA mic, pushback reclining seats, and luggage belly compartments on 35/45-seater coaches",
+          "Experienced multi-axle ghat drivers licensed for Lonavala, Panchgani, and Shirdi highways"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Corporate and Event Bus Rentals in Pune"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Bus Category",
+          "Outstation Rate",
+          "Local City Package",
+          "Recommended Use"
+        ],
+        "rows": [
+          [
+            "27-Seater Mini Luxury Coach (AC)",
+            "₹42 / km",
+            "₹8,500 (8hr/80km local)",
+            "Small Wedding / Corporate Team"
+          ],
+          [
+            "35-Seater Tourist Bus (AC Pushback)",
+            "₹48 / km",
+            "₹11,500 (8hr/80km local)",
+            "College / Family Group Tours"
+          ],
+          [
+            "45-Seater Volvo / BharatBenz Coach",
+            "₹58 / km",
+            "₹14,500 (8hr/80km local)",
+            "Destination Weddings & Delegations"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "Our buses in Pune cater to corporate employee shuttles, marriage party transportation, industrial factory visits, and pilgrimage tours to Shirdi, Pandharpur, and Trimbakeshwar."
+        "text": "Arranged two 35-seater coaches from Pimpri to a resort near Mulshi—on-time coordination and courteous uniformed drivers. — Amitabh Joshi, Chinchwad"
       }
     ],
     "faqs": [
       {
-        "q": "How far in advance should I reserve a bus on rent in Pune?",
-        "a": "For weddings and peak holiday weekends, we recommend reserving 7 to 10 days in advance to secure your preferred coach size and specifications."
+        "q": "Can we book multiple buses for multi-day destination weddings around Pune?",
+        "a": "Yes, we provide coordinated multi-coach dispatch with dedicated shuttle supervisors for guest pickups between Pune Airport, hotels, and wedding venues."
       },
       {
-        "q": "Can you arrange multiple pickup points across Pune?",
-        "a": "Yes, we can coordinate scheduled multiple pickup and drop points along a designated route as required for your group."
+        "q": "Are state border permits handled for Pune to Goa or Shirdi coach trips?",
+        "a": "Yes, our dispatch desk provides itemized estimates showing bus rental, toll, parking, and interstate tax obligations upfront."
       }
     ],
     "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
       {
         "title": "Tempo Traveller on Rent in Pune",
         "url": "/tempo-traveller-on-rent-in-pune/"
@@ -2552,6 +1664,10 @@ export const livePagesContent = {
       {
         "title": "Car Rental in Pune with Driver",
         "url": "/car-rental-in-pune-with-driver/"
+      },
+      {
+        "title": "Contact 24/7 Group Dispatch",
+        "url": "/contact-us/"
       }
     ],
     "bookingDefaults": {
@@ -2561,515 +1677,103 @@ export const livePagesContent = {
       "category": "BUS"
     }
   },
-  "tempo-traveller-on-rent-in-wakad": {
-    "slug": "tempo-traveller-on-rent-in-wakad",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wakad/",
-    "h1": "Tempo Traveller on Rent in Wakad, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Wakad | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Wakad, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Wakad, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Wakad, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Wakad"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Wakad: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Wakad"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Wakad are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Wakad?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "wakad",
-      "pickupName": "Wakad, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "tempo-traveller-on-rent-in-kasarwadi": {
-    "slug": "tempo-traveller-on-rent-in-kasarwadi",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kasarwadi/",
-    "h1": "Tempo Traveller on Rent in Kasarwadi, PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Kasarwadi | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Kasarwadi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Kasarwadi, PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Kasarwadi, PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Kasarwadi"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Kasarwadi: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Kasarwadi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Kasarwadi are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Kasarwadi?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "kasarwadi",
-      "pickupName": "Kasarwadi, PCMC",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "tempo-traveller-on-rent-in-kothrud": {
-    "slug": "tempo-traveller-on-rent-in-kothrud",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kothrud/",
-    "h1": "Tempo Traveller on Rent in Kothrud, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Kothrud | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Kothrud, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Kothrud, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Kothrud, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Kothrud"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Kothrud: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Kothrud"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Kothrud are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Kothrud?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "kothrud",
-      "pickupName": "Kothrud, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "tempo-traveller-on-rent-in-moshi": {
-    "slug": "tempo-traveller-on-rent-in-moshi",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-moshi/",
-    "h1": "Tempo Traveller on Rent in Moshi, PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Moshi | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Moshi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Moshi, PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Moshi, PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Moshi"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Moshi: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Moshi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Moshi are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Moshi?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "moshi",
-      "pickupName": "Moshi, PCMC",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "tempo-traveller-on-rent-in-nigdi": {
-    "slug": "tempo-traveller-on-rent-in-nigdi",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-nigdi/",
-    "h1": "Tempo Traveller on Rent in Nigdi, PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Nigdi | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Nigdi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Nigdi, PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Nigdi, PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Nigdi"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Nigdi: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Nigdi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Nigdi are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Nigdi?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "nigdi",
-      "pickupName": "Nigdi, PCMC",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "tempo-traveller-on-rent-in-pimple-saudagar": {
-    "slug": "tempo-traveller-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimple-saudagar/",
-    "h1": "Tempo Traveller on Rent in Pimple Saudagar, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pimple Saudagar | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pimple Saudagar, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pimple Saudagar, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Pimple Saudagar, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pimple Saudagar"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pimple Saudagar: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Pimple Saudagar"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Pimple Saudagar are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Pimple Saudagar?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "pimple-saudagar",
-      "pickupName": "Pimple Saudagar, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
   "tempo-traveller-on-rent-in-pimpri-chinchwad": {
     "slug": "tempo-traveller-on-rent-in-pimpri-chinchwad",
     "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimpri-chinchwad/",
-    "h1": "Tempo Traveller on Rent in PCMC (Pimpri-Chinchwad) (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pimpri-Chinchwad | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in PCMC (Pimpri-Chinchwad) with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
+    "h1": "Tempo Traveller on Rent in Pimpri-Chinchwad (PCMC) — 13–20 Seater",
+    "metaTitle": "Tempo Traveller on Rent in PCMC | 13, 17, 20 Seater",
+    "metaDesc": "Book 13, 17 & 20-seater AC Force Tempo Travellers in Pimpri-Chinchwad (PCMC) for family weddings, Ashtavinayak yatras, Shirdi tours & Bhosari corporate trips.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
     "readTime": "5 min read",
     "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in PCMC (Pimpri-Chinchwad) with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
+    "summary": "Stationed in Kasarwadi, PCMC for rapid group pickups across Nigdi, Akurdi, Pradhikaran, Pimple Saudagar, Sangvi, and Bhosari with clean AC pushback seating.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning group travel from PCMC (Pimpri-Chinchwad)? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
+        "text": "Stationed in Kasarwadi, PCMC for rapid group pickups across Nigdi, Akurdi, Pradhikaran, Pimple Saudagar, Sangvi, and Bhosari with clean AC pushback seating."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pimpri-Chinchwad"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Group Coach Specifications:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pimpri-Chinchwad: Prompt arrival at your society, office park, or event venue."
+          "Direct society & banquet hall pickups across Akurdi, Nigdi Pradhikaran & Pimple Saudagar",
+          "Zero extra positioning wait charges within Pimpri-Chinchwad municipal limits",
+          "Quick bypass access to Shirdi via Nashik Highway (NH 60) or Mumbai Expressway via Kiwale"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Ideal Group Travel Occasions from Pimpri-Chinchwad"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Group Trip from PCMC",
+          "13-Seater AC",
+          "17-Seater AC",
+          "20-Seater Coach"
+        ],
+        "rows": [
+          [
+            "PCMC Local Wedding / Event (8hr/80km)",
+            "₹4,800",
+            "₹5,400",
+            "₹6,800"
+          ],
+          [
+            "PCMC to Shirdi Same-Day Group Trip",
+            "₹26 / km",
+            "₹28 / km",
+            "₹32 / km"
+          ],
+          [
+            "PCMC to Ashtavinayak 2-Day Yatra",
+            "₹26 / km",
+            "₹28 / km",
+            "₹32 / km"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "Our Tempo Travellers in Pimpri-Chinchwad are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
+        "text": "Booked a 17-seater Traveller from Nigdi Pradhikaran to Ashtavinayak—clean seats, smooth AC, and friendly driver. — Sunita Bhosale, Nigdi"
       }
     ],
     "faqs": [
       {
-        "q": "What seating capacities are available for Tempo Traveller in Pimpri-Chinchwad?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
+        "q": "Can the Tempo Traveller pick up guests from two societies in PCMC?",
+        "a": "Yes, multi-point pickup across Pimpri, Chinchwad, and Nigdi can be arranged before heading onto the highway."
       },
       {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
+        "q": "How early should we book for weekend Shirdi or Lonavala group trips?",
+        "a": "For Friday–Sunday departures and wedding auspicious dates, booking 3–5 days in advance guarantees your preferred 13, 17, or 20-seater model."
       }
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
+        "title": "Car on Rent in PCMC",
+        "url": "/car-on-rent-in-pimpri-chinchwad/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
+        "title": "Tempo Traveller Hub Pune",
         "url": "/tempo-traveller-on-rent-in-pune/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Bus on Rent in Pune & PCMC",
+        "url": "/bus-on-rent-in-pune/"
       }
     ],
     "bookingDefaults": {
@@ -3079,145 +1783,107 @@ export const livePagesContent = {
       "category": "TEMPO_TRAVELLER"
     }
   },
-  "tempo-traveller-on-rent-in-wagholi": {
-    "slug": "tempo-traveller-on-rent-in-wagholi",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wagholi/",
-    "h1": "Tempo Traveller on Rent in Wagholi, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Wagholi | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Wagholi, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Wagholi, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Wagholi, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Wagholi"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Wagholi: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Wagholi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Wagholi are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Wagholi?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "wagholi",
-      "pickupName": "Wagholi, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
   "tempo-traveller-on-rent-in-pune": {
     "slug": "tempo-traveller-on-rent-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pune/",
-    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
+    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17 & 20 Seater AC)",
+    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17 & 20 Seater AC",
+    "metaDesc": "Hire luxury 13, 17, and 20-seater AC Force Tempo Travellers in Pune & PCMC for family weddings, corporate offsites, and outstation group tours with expert drivers.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2026-08-27",
     "readTime": "5 min read",
     "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pune & PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
+    "summary": "Wide-body Force Tempo Travellers (13, 17, and 20-seater AC pushback) stationed in Pune & PCMC for family outings, Lonavala corporate offsites, Shirdi yatras, and Kokan coastal tours.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning group travel from Pune & PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
+        "text": "Wide-body Force Tempo Travellers (13, 17, and 20-seater AC pushback) stationed in Pune & PCMC for family outings, Lonavala corporate offsites, Shirdi yatras, and Kokan coastal tours."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pune"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Group Coach Specifications:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pune: Prompt arrival at your society, office park, or event venue."
+          "Direct departure from Kasarwadi HQ, Baner Highway Bypass, Wakad, Viman Nagar & Hadapsar",
+          "Rooftop luggage carrier + rear boot loading for multi-day group suitcases",
+          "Fast pickup coordination along Old Mumbai–Pune Highway & Chandani Chowk"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Ideal Group Travel Occasions from Pune"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Seating Capacity",
+          "Outstation Rate",
+          "Driver Allowance",
+          "Ideal Routes"
+        ],
+        "rows": [
+          [
+            "13-Seater Force Traveller (Pushback)",
+            "₹26 / km",
+            "₹600 / day",
+            "Mumbai / Lonavala / Shirdi"
+          ],
+          [
+            "17-Seater Luxury AC Traveller",
+            "₹28 / km",
+            "₹650 / day",
+            "Mahabaleshwar / Goa / Ashtavinayak"
+          ],
+          [
+            "20-Seater Urbania / High-Roof Coach",
+            "₹32 / km",
+            "₹700 / day",
+            "Weddings & Corporate Team Offsites"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "Our Tempo Travellers in Pune are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
+        "text": "Hired a 17-seater Tempo Traveller from Baner to Mahabaleshwar—ample legroom for senior citizens and generous luggage carrier. — Sneha Deshpande, Pune"
       }
     ],
     "faqs": [
       {
-        "q": "What seating capacities are available for Tempo Traveller in Pune?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
+        "q": "Does your 17-seater Tempo Traveller have separate luggage space?",
+        "a": "Yes, all group Tempo Travellers feature an overhead roof carrier with waterproof tarpaulin cover plus rear luggage room so aisles remain clear."
       },
       {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
+        "q": "What is the minimum daily kilometer billing for outstation Tempo Travellers?",
+        "a": "Outstation group rentals follow the standard 300 km/day average billing with transparent state permit and toll estimates shared before departure."
       }
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
+        "title": "Tempo Traveller Fleet Details",
+        "url": "/vehicles/tempo-traveller/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
+        "title": "Tempo Traveller in Hinjawadi IT Park",
+        "url": "/tempo-traveller-on-rent-in-hinjawadi/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Tempo Traveller in Pimpri-Chinchwad",
+        "url": "/tempo-traveller-on-rent-in-pimpri-chinchwad/"
+      },
+      {
+        "title": "Bus on Rent in Pune & PCMC",
+        "url": "/bus-on-rent-in-pune/"
       }
     ],
     "bookingDefaults": {
@@ -3517,79 +2183,6 @@ export const livePagesContent = {
       "pickupId": "pune",
       "pickupName": "Pune & PCMC",
       "category": "SUV"
-    }
-  },
-  "car-on-rent-in-pune": {
-    "slug": "car-on-rent-in-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pune/",
-    "h1": "Car on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pune & PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Pune & PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving all prime neighborhoods in Pune, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Pune:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pune.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Pune, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Pune for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pune for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Pune?",
-        "a": "We maintain active fleet distribution across Pune with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
     }
   },
   "contact-us": {
@@ -3955,152 +2548,6 @@ export const livePagesContent = {
       "pickupId": "pcmc",
       "pickupName": "Pimpri-Chinchwad (PCMC)",
       "category": "INNOVA_CRYSTA"
-    }
-  },
-  "car-on-rent-in-moshi": {
-    "slug": "car-on-rent-in-moshi",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-moshi/",
-    "h1": "Car on Rent in Moshi, PCMC with Driver",
-    "metaTitle": "Car on Rent in Moshi with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Moshi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-05-27",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Moshi, PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Moshi, PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Spine Road, Alandi Road, and the Pune International Exhibition and Convention Centre (PIECC), we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Moshi"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Moshi:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Moshi.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Moshi"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Moshi, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Moshi for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Moshi for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Moshi?",
-        "a": "We maintain active fleet distribution across Moshi with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "moshi",
-      "pickupName": "Moshi, PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "car-on-rent-in-baner": {
-    "slug": "car-on-rent-in-baner",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-baner/",
-    "h1": "Car on Rent in Baner, Pune with Driver",
-    "metaTitle": "Car on Rent in Baner with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Baner, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-05-27",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Baner, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Baner, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Baner Road, Balewadi High Street, and Pan Card Club Road, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Baner"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Baner:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Baner.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Baner"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Baner, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Baner for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Baner for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Baner?",
-        "a": "We maintain active fleet distribution across Baner with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "baner",
-      "pickupName": "Baner, Pune",
-      "category": "SEDAN"
     }
   },
   "pune-to-ashtavinayak-temples-pickup-and-drop-cab-service": {
@@ -4723,510 +3170,109 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "tempo-traveller-on-rent-in-bavdhan": {
-    "slug": "tempo-traveller-on-rent-in-bavdhan",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bavdhan/",
-    "h1": "Tempo Traveller on Rent in Bavdhan, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Bavdhan | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Bavdhan, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Bavdhan, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Bavdhan, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Bavdhan"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Bavdhan: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Bavdhan"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Bavdhan are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Bavdhan?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bavdhan",
-      "pickupName": "Bavdhan, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "car-on-rent-in-bavdhan": {
-    "slug": "car-on-rent-in-bavdhan",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-bavdhan/",
-    "h1": "Car on Rent in Bavdhan, Pune with Driver",
-    "metaTitle": "Car on Rent in Bavdhan with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Bavdhan, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Bavdhan, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Bavdhan, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Chandani Chowk junction, NDA Road, and Mumbai-Bangalore Bypass, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Bavdhan"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Bavdhan:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Bavdhan.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Bavdhan"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Bavdhan, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Bavdhan for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Bavdhan for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Bavdhan?",
-        "a": "We maintain active fleet distribution across Bavdhan with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bavdhan",
-      "pickupName": "Bavdhan, Pune",
-      "category": "SEDAN"
-    }
-  },
-  "car-on-rent-in-wagholi": {
-    "slug": "car-on-rent-in-wagholi",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-wagholi/",
-    "h1": "Car on Rent in Wagholi, Pune with Driver",
-    "metaTitle": "Car on Rent in Wagholi with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Wagholi, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Wagholi, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Wagholi, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Nagar Road, Kesnand Road, and Pune International Airport corridor, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Wagholi"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Wagholi:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Wagholi.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Wagholi"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Wagholi, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Wagholi for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Wagholi for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Wagholi?",
-        "a": "We maintain active fleet distribution across Wagholi with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "wagholi",
-      "pickupName": "Wagholi, Pune",
-      "category": "SEDAN"
-    }
-  },
-  "car-on-rent-in-kothrud": {
-    "slug": "car-on-rent-in-kothrud",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-kothrud/",
-    "h1": "Car on Rent in Kothrud, Pune with Driver",
-    "metaTitle": "Car on Rent in Kothrud with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Kothrud, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Kothrud, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Kothrud, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Karve Road, Paud Road, and Chandani Chowk, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Kothrud"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Kothrud:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Kothrud.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Kothrud"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Kothrud, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Kothrud for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Kothrud for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Kothrud?",
-        "a": "We maintain active fleet distribution across Kothrud with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "kothrud",
-      "pickupName": "Kothrud, Pune",
-      "category": "SEDAN"
-    }
-  },
-  "tempo-traveller-on-rent-in-aundh": {
-    "slug": "tempo-traveller-on-rent-in-aundh",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-aundh/",
-    "h1": "Tempo Traveller on Rent in Aundh, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Aundh | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Aundh, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Aundh, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Aundh, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Aundh"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Aundh: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Aundh"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Aundh are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Aundh?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "aundh",
-      "pickupName": "Aundh, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "car-on-rent-in-aundh": {
-    "slug": "car-on-rent-in-aundh",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-aundh/",
-    "h1": "Car on Rent in Aundh, Pune with Driver",
-    "metaTitle": "Car on Rent in Aundh with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Aundh, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Aundh, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Aundh, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Parihar Chowk, DP Road, and Bremen Chowk, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Aundh"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Aundh:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Aundh.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Aundh"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Aundh, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Aundh for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Aundh for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Aundh?",
-        "a": "We maintain active fleet distribution across Aundh with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "aundh",
-      "pickupName": "Aundh, Pune",
-      "category": "SEDAN"
-    }
-  },
   "car-on-rent-in-hinjawadi": {
     "slug": "car-on-rent-in-hinjawadi",
     "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-hinjawadi/",
-    "h1": "Car on Rent in Hinjawadi, Pune with Driver",
-    "metaTitle": "Car on Rent in Hinjawadi with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Hinjawadi, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car on Rent in Hinjawadi IT Park (Phases 1, 2 & 3) with Driver",
+    "metaTitle": "Car on Rent in Hinjawadi IT Park | Cab & Airport Hire",
+    "metaDesc": "Book reliable cabs in Hinjawadi Phase 1, 2 & 3 for Mumbai Airport (BOM) transfers, Pune Airport drops, BKC business trips, and weekend cabs with verified drivers.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-06-20",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Hinjawadi, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Dedicated executive cabs and airport taxis serving Rajiv Gandhi Infotech Park (Hinjawadi Phases 1, 2 & 3), Infosys/Wipro Circle, Blue Ridge, and Megapolis.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in Hinjawadi, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Rajiv Gandhi Infotech Park Phase 1, Phase 2, Phase 3, Embassy TechZone, and Megapolis, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Dedicated executive cabs and airport taxis serving Rajiv Gandhi Infotech Park (Hinjawadi Phases 1, 2 & 3), Infosys/Wipro Circle, Blue Ridge, and Megapolis."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Hinjawadi"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Hinjawadi:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Hinjawadi.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "Hinjawadi Phase 1 (Laxmi Chowk / Persistent), Phase 2 (Wipro Circle / Quadron) & Phase 3 (TCS / Tech Mahindra)",
+          "Residential townships: Blue Ridge, Megapolis, Life Republic & Marunji Road",
+          "Fastest Pune exit onto Mumbai–Pune Expressway via Bhumkar Chowk & Wakad Bridge (under 10 mins)"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Popular Travel Corridors from Hinjawadi"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Route from Hinjawadi",
+          "AC Sedan",
+          "6-Seater Ertiga",
+          "Innova Crysta"
+        ],
+        "rows": [
+          [
+            "Hinjawadi to Mumbai Airport (BOM T2)",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Hinjawadi to BKC / Lower Parel Mumbai",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Hinjawadi to Pune Airport (PNQ)",
+            "₹750",
+            "₹1,100",
+            "₹1,550"
+          ],
+          [
+            "Hinjawadi Corporate Day Rental (8hr)",
+            "₹2,100",
+            "₹2,800",
+            "₹3,600"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "From Hinjawadi, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
+        "text": "Used an Innova Crysta from Blue Ridge Hinjawadi Phase 1 to Mumbai T2 Airport—reached in 2 hrs 55 mins with zero toll hassle. — Karthik Nair, Hinjawadi"
       }
     ],
     "faqs": [
       {
-        "q": "Can I hire a car in Hinjawadi for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Hinjawadi for business meetings, shopping, and city duty."
+        "q": "How long does it take from Hinjawadi Phase 2 to Mumbai Airport?",
+        "a": "Because Hinjawadi sits right next to the Mumbai–Pune Expressway entry at Wakad/Kiwale, drive time to BOM Terminal 2 is typically 2 hrs 45 mins to 3 hrs 15 mins off-peak."
       },
       {
-        "q": "How quickly can a cab be dispatched to my address in Hinjawadi?",
-        "a": "We maintain active fleet distribution across Hinjawadi with an average dispatch target of 30 to 45 minutes for confirmed bookings."
+        "q": "Do you cover early-morning 3:00 AM–5:00 AM pickups inside Megapolis and Phase 3?",
+        "a": "Yes, 100% pre-confirmed 24/7 doorstep pickups across Phases 1, 2, 3, and Marunji with driver phone and vehicle plate shared beforehand."
       }
     ],
     "relatedLinks": [
       {
+        "title": "Tempo Traveller in Hinjawadi IT Park",
+        "url": "/tempo-traveller-on-rent-in-hinjawadi/"
+      },
+      {
+        "title": "Car on Rent in Wakad Gateway",
+        "url": "/car-on-rent-in-wakad/"
+      },
+      {
         "title": "Pune to Mumbai Taxi Service",
         "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
       }
     ],
     "bookingDefaults": {
@@ -5239,53 +3285,92 @@ export const livePagesContent = {
   "car-on-rent-in-wakad": {
     "slug": "car-on-rent-in-wakad",
     "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-wakad/",
-    "h1": "Car on Rent in Wakad, Pune with Driver",
-    "metaTitle": "Car on Rent in Wakad with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Wakad, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car on Rent in Wakad, Pune — Mumbai Expressway Pickup Hub",
+    "metaTitle": "Car on Rent in Wakad, Pune | Expressway & Airport Cabs",
+    "metaDesc": "Book chauffeur-driven cabs in Wakad (Bhumkar Chowk, Datta Mandir, Pink City Rd) with fast Mumbai–Pune Expressway entry for BOM Airport, Mumbai & hill stations.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-06-20",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Wakad, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Positioned directly beside the NH 48 Pune–Mumbai Bypass at Bhumkar Chowk and Wakad Bridge for rapid airport runs, corporate commutes, and family weekend cabs.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in Wakad, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Bhumkar Chowk, Datta Mandir Road, and Kaspate Vasti, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Positioned directly beside the NH 48 Pune–Mumbai Bypass at Bhumkar Chowk and Wakad Bridge for rapid airport runs, corporate commutes, and family weekend cabs."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Wakad"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Wakad:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Wakad.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "Bhumkar Chowk, Wakad Bridge Highway Bus Stop, Datta Mandir Road & Shankar Kalat Nagar",
+          "Phoenix Mall of the Millennium, Pink City Road, Tathawade & Punawale borders",
+          "Immediate Mumbai–Pune Expressway entry in under 8 minutes without inner-city delays"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Popular Travel Corridors from Wakad"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Route from Wakad",
+          "AC Sedan",
+          "6-Seater Ertiga",
+          "Innova Crysta"
+        ],
+        "rows": [
+          [
+            "Wakad to Mumbai Airport (BOM T1/T2)",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Wakad to BKC / South Mumbai",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Wakad to Pune Airport (PNQ)",
+            "₹700",
+            "₹1,050",
+            "₹1,500"
+          ],
+          [
+            "Wakad Local City Duty (8hr/80km)",
+            "₹2,100",
+            "₹2,800",
+            "₹3,600"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "From Wakad, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
+        "text": "Caught an early morning BOM flight from Wakad Datta Mandir Rd—cab arrived on dot at 4:15 AM and we crossed Khalapur smoothly. — Neha Gokhale, Wakad"
       }
     ],
     "faqs": [
       {
-        "q": "Can I hire a car in Wakad for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Wakad for business meetings, shopping, and city duty."
+        "q": "Why is Wakad an ideal starting point for Mumbai-bound cabs?",
+        "a": "Pickups near Bhumkar Chowk and Wakad Bridge join the Bangalore–Mumbai Bypass and Mumbai–Pune Expressway almost immediately, giving the fastest travel time across Pune."
       },
       {
-        "q": "How quickly can a cab be dispatched to my address in Wakad?",
-        "a": "We maintain active fleet distribution across Wakad with an average dispatch target of 30 to 45 minutes for confirmed bookings."
+        "q": "Can you pick up passengers waiting right near Wakad Highway Bridge?",
+        "a": "Yes, we provide scheduled society pickups across Wakad, Tathawade, and Punawale, plus coordinated highway pickup points."
       }
     ],
     "relatedLinks": [
@@ -5294,11 +3379,11 @@ export const livePagesContent = {
         "url": "/pune-to-mumbai-taxi/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
+        "title": "Car on Rent in Hinjawadi",
+        "url": "/car-on-rent-in-hinjawadi/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
+        "title": "Car Rental in Pune Hub",
         "url": "/car-rental-in-pune-with-driver/"
       }
     ],
@@ -5306,299 +3391,6 @@ export const livePagesContent = {
       "tripType": "LOCAL",
       "pickupId": "wakad",
       "pickupName": "Wakad, Pune",
-      "category": "SEDAN"
-    }
-  },
-  "car-on-rent-in-nigdi": {
-    "slug": "car-on-rent-in-nigdi",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-nigdi/",
-    "h1": "Car on Rent in Nigdi, PCMC with Driver",
-    "metaTitle": "Car on Rent in Nigdi with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Nigdi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-06-09",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Nigdi, PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Nigdi, PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Pradhikaran, Bhakti Shakti Chowk, and Old Mumbai-Pune Highway entrance, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Nigdi"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Nigdi:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Nigdi.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Nigdi"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Nigdi, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Nigdi for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Nigdi for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Nigdi?",
-        "a": "We maintain active fleet distribution across Nigdi with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "nigdi",
-      "pickupName": "Nigdi, PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "car-on-rent-in-bhosari": {
-    "slug": "car-on-rent-in-bhosari",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-bhosari/",
-    "h1": "Car on Rent in Bhosari, PCMC with Driver",
-    "metaTitle": "Car on Rent in Bhosari with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Bhosari, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-28",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Bhosari, PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Bhosari, PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Bhosari MIDC, Pune-Nashik Highway (NH 60), and Landewadi, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Bhosari"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Bhosari:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Bhosari.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Bhosari"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Bhosari, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Bhosari for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Bhosari for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Bhosari?",
-        "a": "We maintain active fleet distribution across Bhosari with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bhosari",
-      "pickupName": "Bhosari, PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "tempo-traveller-on-rent-in-bhosari": {
-    "slug": "tempo-traveller-on-rent-in-bhosari",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bhosari/",
-    "h1": "Tempo Traveller on Rent in Bhosari, PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Bhosari | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Bhosari, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-28",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Bhosari, PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Bhosari, PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Bhosari"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Bhosari: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Bhosari"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Bhosari are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Bhosari?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "bhosari",
-      "pickupName": "Bhosari, PCMC",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "car-on-rent-in-pimple-saudagar": {
-    "slug": "car-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pimple-saudagar/",
-    "h1": "Car on Rent in Pimple Saudagar, Pune with Driver",
-    "metaTitle": "Car on Rent in Pimple Saudagar with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pimple Saudagar, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-28",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pimple Saudagar, Pune with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Pimple Saudagar, Pune with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving Kunal Icon Road, Roseland Residency, and Linear Garden, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pimple Saudagar"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Pimple Saudagar:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pimple Saudagar.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Pimple Saudagar"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Pimple Saudagar, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Pimple Saudagar for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pimple Saudagar for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Pimple Saudagar?",
-        "a": "We maintain active fleet distribution across Pimple Saudagar with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "pimple-saudagar",
-      "pickupName": "Pimple Saudagar, Pune",
       "category": "SEDAN"
     }
   },
@@ -5675,144 +3467,109 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "tempo-traveller-on-rent-in-baner": {
-    "slug": "tempo-traveller-on-rent-in-baner",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-baner/",
-    "h1": "Tempo Traveller on Rent in Baner, Pune (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Baner | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Baner, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-22",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Baner, Pune with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Baner, Pune? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Baner"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Baner: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Baner"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Baner are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Baner?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "LOCAL",
-      "pickupId": "baner",
-      "pickupName": "Baner, Pune",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
   "car-on-rent-in-kasarwadi": {
     "slug": "car-on-rent-in-kasarwadi",
     "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-kasarwadi/",
-    "h1": "Car on Rent in Kasarwadi, PCMC with Driver",
-    "metaTitle": "Car on Rent in Kasarwadi with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Kasarwadi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car on Rent in Kasarwadi, PCMC — Direct HQ Dispatch Hub",
+    "metaTitle": "Car on Rent in Kasarwadi, PCMC | AJ Travels Dispatch Hub",
+    "metaDesc": "Book chauffeur-driven cabs directly from AJ Travels headquarters at Sagar Corner, Kasarwadi & Nashik Phata. 15-min dispatch for Mumbai Airport, Pune & outstation.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-05-21",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Kasarwadi, PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Headquartered at Sagar Corner, Laxman Krupa Housing Society on the Old Mumbai–Pune Highway at Nashik Phata, Kasarwadi offers our fastest 15-minute vehicle dispatch across PCMC.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in Kasarwadi, PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving AJ Travels Operations Hub, Kasarwadi Junction, and Nashik Phata, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Headquartered at Sagar Corner, Laxman Krupa Housing Society on the Old Mumbai–Pune Highway at Nashik Phata, Kasarwadi offers our fastest 15-minute vehicle dispatch across PCMC."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Kasarwadi"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Kasarwadi:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Kasarwadi.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "AJ Travels Dispatch Office: Sagar Corner, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi",
+          "Kasarwadi Metro Station, Vallabhnagar ST Stand, Sant Tukaram Nagar & Phugewadi",
+          "Direct 5-minute access toward Bhosari MIDC and Sangvi–Aundh bridge"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Popular Travel Corridors from Kasarwadi"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Route from Kasarwadi HQ",
+          "AC Sedan",
+          "6-Seater Ertiga",
+          "Innova Crysta"
+        ],
+        "rows": [
+          [
+            "Kasarwadi to Mumbai Airport (BOM)",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Kasarwadi to Pune Airport (PNQ)",
+            "₹650",
+            "₹950",
+            "₹1,400"
+          ],
+          [
+            "Kasarwadi to Lonavala (1-Day)",
+            "₹2,400",
+            "₹3,200",
+            "₹4,500"
+          ],
+          [
+            "PCMC Local Duty (8hr / 80km)",
+            "₹2,100",
+            "₹2,800",
+            "₹3,600"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "From Kasarwadi, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
+        "text": "Living near Nashik Phata, I always call AJ Travels Kasarwadi desk—cab reaches our society gate in 15 minutes even at 3 AM. — Prasad Patwardhan, Kasarwadi"
       }
     ],
     "faqs": [
       {
-        "q": "Can I hire a car in Kasarwadi for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Kasarwadi for business meetings, shopping, and city duty."
+        "q": "Can I visit AJ Travels office in Kasarwadi for advance corporate or wedding bookings?",
+        "a": "Yes, visit us at Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi (411034), or confirm immediately via phone/WhatsApp at +91 7447443536."
       },
       {
-        "q": "How quickly can a cab be dispatched to my address in Kasarwadi?",
-        "a": "We maintain active fleet distribution across Kasarwadi with an average dispatch target of 30 to 45 minutes for confirmed bookings."
+        "q": "How fast is emergency airport cab dispatch from Kasarwadi?",
+        "a": "Because our staging fleet is parked right at Kasarwadi / Nashik Phata, pickup across Kasarwadi, Pimple Gurav, Bhosari, and Pimpri typically arrives within 15–25 minutes."
       }
     ],
     "relatedLinks": [
+      {
+        "title": "Car on Rent in Pimpri-Chinchwad",
+        "url": "/car-on-rent-in-pimpri-chinchwad/"
+      },
       {
         "title": "Pune to Mumbai Taxi Service",
         "url": "/pune-to-mumbai-taxi/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Contact Kasarwadi Hub",
+        "url": "/contact-us/"
       }
     ],
     "bookingDefaults": {
@@ -5898,67 +3655,106 @@ export const livePagesContent = {
   "car-on-rent-in-pimpri-chinchwad": {
     "slug": "car-on-rent-in-pimpri-chinchwad",
     "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pimpri-chinchwad/",
-    "h1": "Car on Rent in PCMC (Pimpri-Chinchwad) with Driver",
-    "metaTitle": "Car on Rent in Pimpri-Chinchwad with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in PCMC (Pimpri-Chinchwad) with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car on Rent in Pimpri-Chinchwad (PCMC) with Chauffeur",
+    "metaTitle": "Car on Rent in PCMC (Pimpri-Chinchwad) | Cab Hire",
+    "metaDesc": "Hire clean AC sedans, 6-seater Ertiga & Innova Crysta in Pimpri-Chinchwad (PCMC) for Bhosari/Chakan MIDC factory visits, Mumbai Airport drops, and family trips.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-04-10",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in PCMC (Pimpri-Chinchwad) with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Serving Pimpri, Chinchwad, Nigdi, Akurdi, Ravet, Moshi, and Pimple Saudagar from our Kasarwadi HQ with punctual industrial, corporate, and family cab services.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in PCMC (Pimpri-Chinchwad) with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving MIDC manufacturing corridors, Telco Road, and the Old Mumbai-Pune Highway, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Serving Pimpri, Chinchwad, Nigdi, Akurdi, Ravet, Moshi, and Pimple Saudagar from our Kasarwadi HQ with punctual industrial, corporate, and family cab services."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pimpri-Chinchwad"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Pimpri-Chinchwad:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pimpri-Chinchwad.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "Pimpri Central Mall, Chinchwad Station, Empire Estate, Nigdi Bhakti Shakti Chowk & Ravet BRTS",
+          "Bhosari MIDC, Talawade IT Park & Chakan Auto Industrial Belt",
+          "Direct Mumbai–Pune Expressway access via Kiwale / Somatne Phata without entering central Pune traffic"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Popular Travel Corridors from Pimpri-Chinchwad"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Route from PCMC",
+          "AC Sedan",
+          "6-Seater Ertiga",
+          "Innova Crysta"
+        ],
+        "rows": [
+          [
+            "PCMC to Mumbai Airport (BOM T1/T2)",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "PCMC to Pune Airport (Lohegaon)",
+            "₹800",
+            "₹1,150",
+            "₹1,650"
+          ],
+          [
+            "Chakan / Bhosari MIDC Full-Day (8hr)",
+            "₹2,100",
+            "₹2,800",
+            "₹3,600"
+          ],
+          [
+            "PCMC to Mahabaleshwar Round-Trip",
+            "₹12–13 / km",
+            "₹16–18 / km",
+            "₹20–22 / km"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "From Pimpri-Chinchwad, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
+        "text": "We rely on AJ Travels for visiting Japanese engineers traveling between Chakan MIDC, PCMC hotels, and Mumbai T2 Airport. — Rajeshwar Kale, Chinchwad"
       }
     ],
     "faqs": [
       {
-        "q": "Can I hire a car in Pimpri-Chinchwad for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pimpri-Chinchwad for business meetings, shopping, and city duty."
+        "q": "Do PCMC cabs skip Pune city traffic when heading to Mumbai?",
+        "a": "Yes! Pickups from Pimpri, Chinchwad, Nigdi, and Akurdi connect directly onto the Mumbai–Pune Expressway at Kiwale/Somatne, saving 30–40 minutes compared to inner Pune departures."
       },
       {
-        "q": "How quickly can a cab be dispatched to my address in Pimpri-Chinchwad?",
-        "a": "We maintain active fleet distribution across Pimpri-Chinchwad with an average dispatch target of 30 to 45 minutes for confirmed bookings."
+        "q": "Are GST invoices available for Chakan and Bhosari industrial bookings?",
+        "a": "Yes, corporate accounts in PCMC receive itemized digital invoices and priority driver allocation."
       }
     ],
     "relatedLinks": [
       {
+        "title": "Tempo Traveller in Pimpri-Chinchwad",
+        "url": "/tempo-traveller-on-rent-in-pimpri-chinchwad/"
+      },
+      {
+        "title": "Car on Rent in Kasarwadi HQ",
+        "url": "/car-on-rent-in-kasarwadi/"
+      },
+      {
         "title": "Pune to Mumbai Taxi Service",
         "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
       }
     ],
     "bookingDefaults": {
@@ -5971,53 +3767,92 @@ export const livePagesContent = {
   "car-rental-in-pune-with-driver": {
     "slug": "car-rental-in-pune-with-driver",
     "canonicalUrl": "https://www.ajtravelspune.com/car-rental-in-pune-with-driver/",
-    "h1": "Car on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car Rental in Pune & PCMC with Driver — Local & Outstation",
+    "metaTitle": "Car Rental in Pune with Driver | Local & Outstation Cabs",
+    "metaDesc": "Book chauffeur-driven car rental in Pune & PCMC for local 8hr/80km duty, Mumbai airport drops, and outstation tours. Swift Dzire, Ertiga SUV & Innova Crysta.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2026-08-21",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pune & PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Complete chauffeur-driven car rental hub across Pune & Pimpri-Chinchwad for 8hr/80km city packages, corporate meetings, BOM & PNQ airport transfers, and intercity highways.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in Pune & PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving all prime neighborhoods in Pune, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Complete chauffeur-driven car rental hub across Pune & Pimpri-Chinchwad for 8hr/80km city packages, corporate meetings, BOM & PNQ airport transfers, and intercity highways."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pune"
+        "title": "Coverage Landmarks & Dispatch Connectivity"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Pune:",
+        "title": "Primary Pickup Points & Routes:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pune.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "Pune Airport (Lohegaon / PNQ), Koregaon Park, Viman Nagar, and Kharadi EON IT Park",
+          "Kasarwadi Nashik Phata Dispatch Hub, Pimpri-Chinchwad, Hinjawadi IT Park, and Wakad",
+          "Shivajinagar, Deccan, Kothrud, Swargate, and Pune Railway Station pickups"
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Popular Travel Corridors from Pune"
+        "title": "Transparent Fares & Package Rates"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Trip / Package",
+          "AC Sedan (Dzire)",
+          "6-Seater Ertiga",
+          "Innova Crysta"
+        ],
+        "rows": [
+          [
+            "Pune Local 8hr / 80km",
+            "₹2,100",
+            "₹2,800",
+            "₹3,600"
+          ],
+          [
+            "Pune to Mumbai Airport (BOM)",
+            "₹2,300",
+            "₹3,199",
+            "₹4,899"
+          ],
+          [
+            "Pune to Lonavala (Round Trip)",
+            "₹2,400",
+            "₹3,200",
+            "₹4,500"
+          ],
+          [
+            "Pune to Mahabaleshwar / Shirdi",
+            "₹12–13 / km",
+            "₹16–18 / km",
+            "₹20–22 / km"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "Verified Passenger Feedback"
       },
       {
         "type": "paragraph",
-        "text": "From Pune, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
+        "text": "Booked an Ertiga for a family wedding run from Kothrud to Mumbai Airport—driver arrived 15 minutes early at 4:00 AM with a spotless car. — Rohan Kulkarni, Pune"
       }
     ],
     "faqs": [
       {
-        "q": "Can I hire a car in Pune for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pune for business meetings, shopping, and city duty."
+        "q": "What local hourly car rental packages are available in Pune?",
+        "a": "We offer 4hr/40km, 8hr/80km, and 12hr/120km chauffeur-driven city packages across Pune & PCMC, ideal for client visits, wedding shopping, or hospital appointments."
       },
       {
-        "q": "How quickly can a cab be dispatched to my address in Pune?",
-        "a": "We maintain active fleet distribution across Pune with an average dispatch target of 30 to 45 minutes for confirmed bookings."
+        "q": "How are outstation cab charges calculated from Pune?",
+        "a": "Point-to-point expressway drops to Mumbai have fixed toll-inclusive rates starting ₹2,300. Multi-day outstation tours are billed transparently on per-km basis plus standard driver allowance."
       }
     ],
     "relatedLinks": [
@@ -6030,8 +3865,12 @@ export const livePagesContent = {
         "url": "/tempo-traveller-on-rent-in-pune/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Bus & Coach Hire in Pune",
+        "url": "/bus-on-rent-in-pune/"
+      },
+      {
+        "title": "Live Fare Calculator",
+        "url": "/fare/"
       }
     ],
     "bookingDefaults": {

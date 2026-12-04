@@ -108,7 +108,8 @@ function renderContentBlocks(blocks = []) {
         return `<p>${escapeHtml(block.text)}</p>`;
       }
       if (block.type === 'heading') {
-        return `<h2>${escapeHtml(block.text)}</h2>`;
+        const headingText = block.title || block.text;
+        return headingText ? `<h2>${escapeHtml(headingText)}</h2>` : '';
       }
       if (block.type === 'points' && Array.isArray(block.items)) {
         return `<ul>${block.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;

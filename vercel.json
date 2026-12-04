@@ -99,6 +99,31 @@
           "source": "/services/mumbai-to-pune-taxi/",
           "destination": "/mumbai-to-pune-taxi/",
           "permanent": true
+        },
+        {
+          "source": "/car-on-rent-in-pune/",
+          "destination": "/car-rental-in-pune-with-driver/",
+          "permanent": true
+        },
+        {
+          "source": "/car-on-rent-in-:area(aundh|baner|bavdhan|bhosari|kothrud|moshi|nigdi|pimple-saudagar|wagholi)/",
+          "destination": "/car-rental-in-pune-with-driver/",
+          "permanent": true
+        },
+        {
+          "source": "/tempo-traveller-on-rent-in-:area(aundh|baner|bavdhan|bhosari|kothrud|moshi|nigdi|pimple-saudagar|wagholi|wakad)/",
+          "destination": "/tempo-traveller-on-rent-in-pune/",
+          "permanent": true
+        },
+        {
+          "source": "/tempo-traveller-on-rent-in-kasarwadi/",
+          "destination": "/tempo-traveller-on-rent-in-pimpri-chinchwad/",
+          "permanent": true
+        },
+        {
+          "source": "/bus-on-rent-in-:area(aundh|baner|bavdhan|bhosari|hinjawadi|kasarwadi|kothrud|moshi|nigdi|pimple-saudagar|pimpri-chinchwad|wagholi|wakad)/",
+          "destination": "/bus-on-rent-in-pune/",
+          "permanent": true
         }
       ],
       "rewrites": [
@@ -139,19 +164,15 @@
           "destination": "/index.html"
         },
         {
-          "source": "/:slug(7-seater-cabs-on-rent-from-mumbai-to-pune|7-seater-cabs-on-rent-from-pune-to-mumbai|9-seater-cabs-on-rent-from-mumbai-to-pune|9-seater-cabs-on-rent-from-pune-to-mumbai|adventure-trips-in-maharashtra-for-friends-and-families|best-places-to-visit-in-pune|best-waterfalls-to-visit-near-pune-this-summer|best-weekend-getaways-from-pune|bus-on-rent-in-aundh|bus-on-rent-in-baner|bus-on-rent-in-bavdhan|bus-on-rent-in-bhosari|bus-on-rent-in-hinjawadi|bus-on-rent-in-kasarwadi|bus-on-rent-in-kothrud|bus-on-rent-in-moshi|bus-on-rent-in-nigdi|bus-on-rent-in-pimple-saudagar|bus-on-rent-in-pimpri-chinchwad|bus-on-rent-in-pune|bus-on-rent-in-wagholi|bus-on-rent-in-wakad|car-on-rent-in-aundh|car-on-rent-in-baner|car-on-rent-in-bavdhan|car-on-rent-in-bhosari|car-on-rent-in-hinjawadi|car-on-rent-in-kasarwadi|car-on-rent-in-kothrud|car-on-rent-in-moshi|car-on-rent-in-nigdi|car-on-rent-in-pimple-saudagar|car-on-rent-in-pimpri-chinchwad|car-on-rent-in-pune|car-on-rent-in-wagholi)/",
+          "source": "/:slug(7-seater-cabs-on-rent-from-mumbai-to-pune|7-seater-cabs-on-rent-from-pune-to-mumbai|9-seater-cabs-on-rent-from-mumbai-to-pune|9-seater-cabs-on-rent-from-pune-to-mumbai|about-us|adventure-trips-in-maharashtra-for-friends-and-families|best-places-to-visit-in-pune|best-waterfalls-to-visit-near-pune-this-summer|best-weekend-getaways-from-pune|blog|bus-on-rent-in-pune|car-on-rent-in-hinjawadi|car-on-rent-in-kasarwadi|car-on-rent-in-pimpri-chinchwad|car-on-rent-in-wakad|car-rental-in-pune-with-driver|car-rental-tips-for-your-summer-holiday-trip|contact-us|corporate-car-leasing-agency-in-pcmc|corporate-car-leasing-agency-in-pune|corporate-car-leasing-company-in-pcmc|corporate-car-rental-services-in-pune|ertiga-car-on-rent-in-pcmc|ertiga-car-on-rent-in-pune|exploring-the-ajanta-and-ellora-caves|family-friendly-places-to-visit-in-pune|family-weekend-trips-from-pune|famous-beaches-near-pune-for-a-relaxing-weekend-outing|famous-tourist-places-to-visit-near-pune|guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller|hidden-gems-in-maharashtra|how-to-choose-the-best-car-rental-agency-in-pune|how-to-choose-the-best-outstation-cab-service-in-pune|innova-car-on-rent-in-pune|innova-car-on-rent-with-driver-in-pcmc)/",
           "destination": "/index.html"
         },
         {
-          "source": "/:slug(car-on-rent-in-wakad|car-rental-in-pune-with-driver|car-rental-tips-for-your-summer-holiday-trip|corporate-car-leasing-agency-in-pcmc|corporate-car-leasing-agency-in-pune|corporate-car-leasing-company-in-pcmc|corporate-car-rental-services-in-pune|ertiga-car-on-rent-in-pcmc|ertiga-car-on-rent-in-pune|exploring-the-ajanta-and-ellora-caves|family-friendly-places-to-visit-in-pune|family-weekend-trips-from-pune|famous-beaches-near-pune-for-a-relaxing-weekend-outing|famous-tourist-places-to-visit-near-pune|guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller|hidden-gems-in-maharashtra|how-to-choose-the-best-car-rental-agency-in-pune|how-to-choose-the-best-outstation-cab-service-in-pune|innova-car-on-rent-in-pune|innova-car-on-rent-with-driver-in-pcmc|kia-carens-car-on-rent-with-driver-in-pcmc|kia-carens-car-on-rent-with-driver-in-pune|mumbai-to-pune-taxi|must-seen-weekend-getaways-from-pune|one-day-picnic-spots-in-summer-near-pune|pandharpur-palkhi|peaceful-weekend-getaways-near-pune|picnic-spots-near-pune-for-a-one-day-trip|places-to-visit-for-a-one-day-trip-from-pune|places-to-visit-from-pune-for-a-one-day-outing|places-to-visit-in-summer-in-maharashtra|places-to-visit-near-pune-in-monsoon|plan-your-road-trip-to-famous-hill-stations-near-pune|pune-airport-pickup-drop-guide|pune-to-alandi-pickup-and-drop-cab-service)/",
+          "source": "/:slug(kia-carens-car-on-rent-with-driver-in-pcmc|kia-carens-car-on-rent-with-driver-in-pune|mumbai-to-pune-taxi|must-seen-weekend-getaways-from-pune|one-day-picnic-spots-in-summer-near-pune|pandharpur-palkhi|peaceful-weekend-getaways-near-pune|picnic-spots-near-pune-for-a-one-day-trip|places-to-visit-for-a-one-day-trip-from-pune|places-to-visit-from-pune-for-a-one-day-outing|places-to-visit-in-summer-in-maharashtra|places-to-visit-near-pune-in-monsoon|plan-your-road-trip-to-famous-hill-stations-near-pune|pune-airport-pickup-drop-guide|pune-to-alandi-pickup-and-drop-cab-service|pune-to-alibaug-pickup-and-drop-cab-service|pune-to-ashtavinayak-temples-pickup-and-drop-cab-service|pune-to-bhimashankar-pickup-and-drop-cab-service|pune-to-goa-pickup-and-drop-cab-service|pune-to-goa-road-trip|pune-to-imagica-pickup-and-drop-cab-service|pune-to-jejuri-pickup-and-drop-cab-service|pune-to-khadakwasla-pickup-and-drop-cab-service|pune-to-lavasa-pickup-and-drop-cab-service|pune-to-lonavala-pickup-and-drop-cab-service|pune-to-mahabaleshwar-cab|pune-to-mahabaleshwar-pickup-and-drop-cab-service|pune-to-mahabaleshwar-road-trip-guide|pune-to-matheran-pickup-and-drop-cab-service|pune-to-mulshi-dam-pickup-and-drop-cab-service|pune-to-mumbai-taxi|pune-to-mumbai-taxi-guide|pune-to-nashik-pickup-and-drop-cab-service|pune-to-pandharpur-pickup-and-drop-cab-service|pune-to-rajgad-fort-pickup-and-drop-cab-service)/",
           "destination": "/index.html"
         },
         {
-          "source": "/:slug(pune-to-alibaug-pickup-and-drop-cab-service|pune-to-ashtavinayak-temples-pickup-and-drop-cab-service|pune-to-bhimashankar-pickup-and-drop-cab-service|pune-to-goa-pickup-and-drop-cab-service|pune-to-goa-road-trip|pune-to-imagica-pickup-and-drop-cab-service|pune-to-jejuri-pickup-and-drop-cab-service|pune-to-khadakwasla-pickup-and-drop-cab-service|pune-to-lavasa-pickup-and-drop-cab-service|pune-to-lonavala-pickup-and-drop-cab-service|pune-to-mahabaleshwar-cab|pune-to-mahabaleshwar-pickup-and-drop-cab-service|pune-to-mahabaleshwar-road-trip-guide|pune-to-matheran-pickup-and-drop-cab-service|pune-to-mulshi-dam-pickup-and-drop-cab-service|pune-to-mumbai-taxi|pune-to-mumbai-taxi-guide|pune-to-nashik-pickup-and-drop-cab-service|pune-to-pandharpur-pickup-and-drop-cab-service|pune-to-rajgad-fort-pickup-and-drop-cab-service|pune-to-shirdi-pickup-and-drop-cab-service|pune-to-shivneri-fort-pickup-and-drop-cab-service|pune-to-sinhagad-fort-pickup-and-drop-cab-service|pune-to-wet-n-joy-pickup-and-drop-cab-service|reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips|religious-pilgrimage-sites-near-pune|religious-places-to-visit-in-maharashtra|road-trips-from-pune-for-a-weekend-getaways|summer-holiday-destinations-near-pune|swift-dzire-car-on-rent-with-driver-in-pcmc|swift-dzire-car-on-rent-with-driver-in-pune|tempo-traveller-for-a-family-trip-outside-pune)/",
-          "destination": "/index.html"
-        },
-        {
-          "source": "/:slug(tempo-traveller-on-rent-in-aundh|tempo-traveller-on-rent-in-baner|tempo-traveller-on-rent-in-bavdhan|tempo-traveller-on-rent-in-bhosari|tempo-traveller-on-rent-in-hinjawadi|tempo-traveller-on-rent-in-kasarwadi|tempo-traveller-on-rent-in-kothrud|tempo-traveller-on-rent-in-moshi|tempo-traveller-on-rent-in-nigdi|tempo-traveller-on-rent-in-pimple-saudagar|tempo-traveller-on-rent-in-pimpri-chinchwad|tempo-traveller-on-rent-in-pune|tempo-traveller-on-rent-in-wagholi|tempo-traveller-on-rent-in-wakad|things-to-do-in-matheran-for-nature-lovers|top-5-places-to-visit-in-summer-in-maharashtra|top-one-day-picnic-spots-in-monsoon-near-pune|tourist-places-near-pune-within-200-km|trekking-hiking-trail-spots-near-pune|why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel|why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels)/",
+          "source": "/:slug(pune-to-shirdi-pickup-and-drop-cab-service|pune-to-shivneri-fort-pickup-and-drop-cab-service|pune-to-sinhagad-fort-pickup-and-drop-cab-service|pune-to-wet-n-joy-pickup-and-drop-cab-service|reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips|religious-pilgrimage-sites-near-pune|religious-places-to-visit-in-maharashtra|road-trips-from-pune-for-a-weekend-getaways|summer-holiday-destinations-near-pune|swift-dzire-car-on-rent-with-driver-in-pcmc|swift-dzire-car-on-rent-with-driver-in-pune|tempo-traveller-for-a-family-trip-outside-pune|tempo-traveller-on-rent-in-hinjawadi|tempo-traveller-on-rent-in-pimpri-chinchwad|tempo-traveller-on-rent-in-pune|things-to-do-in-matheran-for-nature-lovers|top-5-places-to-visit-in-summer-in-maharashtra|top-one-day-picnic-spots-in-monsoon-near-pune|tourist-places-near-pune-within-200-km|trekking-hiking-trail-spots-near-pune|why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel|why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels)/",
           "destination": "/index.html"
         }
       ]
