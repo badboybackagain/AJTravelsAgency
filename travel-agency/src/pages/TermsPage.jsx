@@ -16,7 +16,7 @@ export function TermsPage() {
     'terms',
     'Terms & Conditions | Booking Policies - AJ Travels',
     'Terms of service and booking conditions for AJ Travels Pune. Details on transparent all-inclusive toll pricing, cancellation terms, and chauffeur standards.',
-    'https://ajtravelsagency.vercel.app/terms/'
+    'https://www.ajtravelspune.com/terms/'
   );
 
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);

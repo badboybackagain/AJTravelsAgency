@@ -928,7 +928,7 @@ export const FarePage = () => {
   }
 
   // Reactive Page SEO hook
-  usePageSeo('fare', seoPageTitle, undefined, 'https://ajtravelsagency.vercel.app/fare');
+  usePageSeo('fare', seoPageTitle, undefined, 'https://www.ajtravelspune.com/fare');
 
   return (
     <div className="fare-page-wrapper">

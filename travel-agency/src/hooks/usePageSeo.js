@@ -23,18 +23,26 @@ async function getSeoMetadata(pageKey) {
   return pages.find(p => p.pageKey === pageKey);
 }
 
+function normalizeCanonicalUrl(url) {
+  if (!url || typeof url !== 'string') return url;
+  return url
+    .replace(/^https?:\/\/ajtravelsagency\.vercel\.app/i, 'https://www.ajtravelspune.com')
+    .replace(/^https?:\/\/ajtravelspune\.com/i, 'https://www.ajtravelspune.com');
+}
+
 function updateCanonicalTag(canonicalUrl) {
-  if (!canonicalUrl) return;
+  const normalized = normalizeCanonicalUrl(canonicalUrl);
+  if (!normalized) return;
   const canonicalTags = document.querySelectorAll('link[rel="canonical"]');
   if (canonicalTags.length > 0) {
-    canonicalTags[0].setAttribute('href', canonicalUrl);
+    canonicalTags[0].setAttribute('href', normalized);
     for (let i = 1; i < canonicalTags.length; i++) {
       canonicalTags[i].remove();
     }
   } else {
     const canonicalTag = document.createElement('link');
     canonicalTag.setAttribute('rel', 'canonical');
-    canonicalTag.setAttribute('href', canonicalUrl);
+    canonicalTag.setAttribute('href', normalized);
     document.head.appendChild(canonicalTag);
   }
 }

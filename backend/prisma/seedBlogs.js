@@ -61,7 +61,7 @@ async function seedBlogs() {
 
   for (let i = 0; i < blogPosts.length; i++) {
     const post = blogPosts[i];
-    const canonical = `https://ajtravelspune.com/${post.slug}/`;
+    const canonical = `https://www.ajtravelspune.com/${post.slug}/`;
     const publishedAt = parsePublishedDate(post.publishedDate);
 
     // Check if article already exists in DB

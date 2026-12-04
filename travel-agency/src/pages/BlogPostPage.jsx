@@ -96,7 +96,7 @@ export function BlogPostPage({ isRootFallback = false }) {
     post ? `post_${post.slug}` : 'post_not_found',
     post ? (post.metaTitle || `${post.title} | AJ Travels`) : 'Article Not Found | AJ Travels Blog',
     post ? (post.metaDesc || post.summary) : 'Travel guide and intercity cab advice from AJ Travels.',
-    post ? `https://ajtravelsagency.vercel.app/${post.slug}/` : undefined
+    post ? `https://www.ajtravelspune.com/${post.slug}/` : undefined
   );
 
   // Structured Data (BlogPosting, BreadcrumbList, and conditional FAQPage)
@@ -116,10 +116,10 @@ export function BlogPostPage({ isRootFallback = false }) {
       document.head.appendChild(scriptTag);
     }
 
-    const postCanonical = `https://ajtravelsagency.vercel.app/${post.slug}/`;
+    const postCanonical = `https://www.ajtravelspune.com/${post.slug}/`;
     const imageUrl = post.featuredImage?.startsWith('http')
       ? post.featuredImage
-      : `https://ajtravelsagency.vercel.app${post.featuredImage}`;
+      : `https://www.ajtravelspune.com${post.featuredImage}`;
 
     const schemaData = {
       '@context': 'https://schema.org',
@@ -136,7 +136,7 @@ export function BlogPostPage({ isRootFallback = false }) {
         'name': 'AJ Travels',
         'logo': {
           '@type': 'ImageObject',
-          'url': 'https://ajtravelsagency.vercel.app/assets/aj-travels-logo.png',
+          'url': 'https://www.ajtravelspune.com/assets/aj-travels-logo.png',
         },
       },
       'datePublished': post.publishedAt ? post.publishedAt.split('T')[0] : '2026-03-15',
@@ -165,13 +165,13 @@ export function BlogPostPage({ isRootFallback = false }) {
           '@type': 'ListItem',
           'position': 1,
           'name': 'Home',
-          'item': 'https://ajtravelsagency.vercel.app/',
+          'item': 'https://www.ajtravelspune.com/',
         },
         {
           '@type': 'ListItem',
           'position': 2,
           'name': 'Blog',
-          'item': 'https://ajtravelsagency.vercel.app/blog/',
+          'item': 'https://www.ajtravelspune.com/blog/',
         },
         {
           '@type': 'ListItem',

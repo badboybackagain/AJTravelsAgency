@@ -7,7 +7,7 @@
 export const livePagesContent = {
   "ertiga-car-on-rent-in-pcmc": {
     "slug": "ertiga-car-on-rent-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/ertiga-car-on-rent-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/ertiga-car-on-rent-in-pcmc/",
     "h1": "Maruti Ertiga on Rent in Pimpri-Chinchwad (PCMC) with Driver",
     "metaTitle": "Ertiga on Rent in PCMC with Driver | 6-Seater SUV - AJ Travels",
     "metaDesc": "Hire 6-seater Maruti Ertiga SUV on rent in Pimpri-Chinchwad (PCMC) with driver. Comfortable family car hire for outstation tours, airport drops, and weekend vacations.",
@@ -80,7 +80,7 @@ export const livePagesContent = {
   },
   "ertiga-car-on-rent-in-pune": {
     "slug": "ertiga-car-on-rent-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/ertiga-car-on-rent-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/ertiga-car-on-rent-in-pune/",
     "h1": "Maruti Ertiga on Rent in Pune & PCMC with Driver",
     "metaTitle": "Ertiga on Rent in Pune with Driver | 6-Seater SUV - AJ Travels",
     "metaDesc": "Hire 6-seater Maruti Ertiga SUV on rent in Pune & PCMC with driver. Comfortable family car hire for outstation tours, airport drops, and weekend vacations.",
@@ -153,7 +153,7 @@ export const livePagesContent = {
   },
   "innova-car-on-rent-in-pune": {
     "slug": "innova-car-on-rent-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/innova-car-on-rent-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/innova-car-on-rent-in-pune/",
     "h1": "Toyota Innova Crysta on Rent in Pune & PCMC with Driver",
     "metaTitle": "Innova Crysta on Rent in Pune with Driver | Luxury Cab - AJ Travels",
     "metaDesc": "Rent Toyota Innova Crysta in Pune & PCMC with executive chauffeur. 7-seater luxury cab hire for corporate travel, VIP airport transfers, and family tours.",
@@ -226,7 +226,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-hinjawadi": {
     "slug": "tempo-traveller-on-rent-in-hinjawadi",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-hinjawadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-hinjawadi/",
     "h1": "Tempo Traveller on Rent in Hinjawadi, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Hinjawadi | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Hinjawadi, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -300,7 +300,7 @@ export const livePagesContent = {
   },
   "innova-car-on-rent-with-driver-in-pcmc": {
     "slug": "innova-car-on-rent-with-driver-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/innova-car-on-rent-with-driver-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/innova-car-on-rent-with-driver-in-pcmc/",
     "h1": "Toyota Innova Crysta on Rent in Pimpri-Chinchwad (PCMC) with Driver",
     "metaTitle": "Innova Crysta on Rent in PCMC with Driver | Luxury Cab - AJ Travels",
     "metaDesc": "Rent Toyota Innova Crysta in Pimpri-Chinchwad (PCMC) with executive chauffeur. 7-seater luxury cab hire for corporate travel, VIP airport transfers, and family tours.",
@@ -373,7 +373,7 @@ export const livePagesContent = {
   },
   "pune-to-shivneri-fort-pickup-and-drop-cab-service": {
     "slug": "pune-to-shivneri-fort-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-shivneri-fort-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-shivneri-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Shivneri Fort Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Shivneri Fort Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Shivneri Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -446,7 +446,7 @@ export const livePagesContent = {
   },
   "pune-to-rajgad-fort-pickup-and-drop-cab-service": {
     "slug": "pune-to-rajgad-fort-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-rajgad-fort-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-rajgad-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Rajgad Fort Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Rajgad Fort Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Rajgad Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -519,7 +519,7 @@ export const livePagesContent = {
   },
   "pune-to-sinhagad-fort-pickup-and-drop-cab-service": {
     "slug": "pune-to-sinhagad-fort-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-sinhagad-fort-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-sinhagad-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Sinhagad Fort Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Sinhagad Fort Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Sinhagad Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -592,7 +592,7 @@ export const livePagesContent = {
   },
   "pune-to-khadakwasla-pickup-and-drop-cab-service": {
     "slug": "pune-to-khadakwasla-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-khadakwasla-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-khadakwasla-pickup-and-drop-cab-service/",
     "h1": "Pune to Khadakwasla Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Khadakwasla Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Khadakwasla. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -665,7 +665,7 @@ export const livePagesContent = {
   },
   "pune-to-mulshi-dam-pickup-and-drop-cab-service": {
     "slug": "pune-to-mulshi-dam-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mulshi-dam-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mulshi-dam-pickup-and-drop-cab-service/",
     "h1": "Pune to Mulshi Dam Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Mulshi Dam Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Mulshi Dam. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -738,7 +738,7 @@ export const livePagesContent = {
   },
   "pune-to-lavasa-pickup-and-drop-cab-service": {
     "slug": "pune-to-lavasa-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-lavasa-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-lavasa-pickup-and-drop-cab-service/",
     "h1": "Pune to Lavasa Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Lavasa Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Lavasa. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -811,7 +811,7 @@ export const livePagesContent = {
   },
   "pune-to-alandi-pickup-and-drop-cab-service": {
     "slug": "pune-to-alandi-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-alandi-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-alandi-pickup-and-drop-cab-service/",
     "h1": "Pune to Alandi Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Alandi Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Alandi. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -884,7 +884,7 @@ export const livePagesContent = {
   },
   "pune-to-imagica-pickup-and-drop-cab-service": {
     "slug": "pune-to-imagica-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-imagica-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-imagica-pickup-and-drop-cab-service/",
     "h1": "Pune to Imagica Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Imagica Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Imagica. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -957,7 +957,7 @@ export const livePagesContent = {
   },
   "pune-to-jejuri-pickup-and-drop-cab-service": {
     "slug": "pune-to-jejuri-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-jejuri-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-jejuri-pickup-and-drop-cab-service/",
     "h1": "Pune to Jejuri Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Jejuri Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Jejuri. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1030,7 +1030,7 @@ export const livePagesContent = {
   },
   "pune-to-lonavala-pickup-and-drop-cab-service": {
     "slug": "pune-to-lonavala-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-lonavala-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-lonavala-pickup-and-drop-cab-service/",
     "h1": "Pune to Lonavala Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Lonavala Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Lonavala. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1103,7 +1103,7 @@ export const livePagesContent = {
   },
   "pune-to-mahabaleshwar-pickup-and-drop-cab-service": {
     "slug": "pune-to-mahabaleshwar-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mahabaleshwar-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mahabaleshwar-pickup-and-drop-cab-service/",
     "h1": "Pune to Mahabaleshwar Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Mahabaleshwar Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Mahabaleshwar. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1176,7 +1176,7 @@ export const livePagesContent = {
   },
   "pune-to-matheran-pickup-and-drop-cab-service": {
     "slug": "pune-to-matheran-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-matheran-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-matheran-pickup-and-drop-cab-service/",
     "h1": "Pune to Matheran Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Matheran Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Matheran. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1249,7 +1249,7 @@ export const livePagesContent = {
   },
   "pune-to-mumbai-pickup-and-drop-cab-service": {
     "slug": "pune-to-mumbai-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mumbai-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-pickup-and-drop-cab-service/",
     "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
     "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
@@ -1322,7 +1322,7 @@ export const livePagesContent = {
   },
   "pune-to-nashik-pickup-and-drop-cab-service": {
     "slug": "pune-to-nashik-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-nashik-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-nashik-pickup-and-drop-cab-service/",
     "h1": "Pune to Nashik Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Nashik Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Nashik. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1395,7 +1395,7 @@ export const livePagesContent = {
   },
   "pune-to-pandharpur-pickup-and-drop-cab-service": {
     "slug": "pune-to-pandharpur-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-pandharpur-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-pandharpur-pickup-and-drop-cab-service/",
     "h1": "Pune to Pandharpur Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Pandharpur Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Pandharpur. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1468,7 +1468,7 @@ export const livePagesContent = {
   },
   "pune-to-shirdi-pickup-and-drop-cab-service": {
     "slug": "pune-to-shirdi-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-shirdi-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-shirdi-pickup-and-drop-cab-service/",
     "h1": "Pune to Shirdi Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Shirdi Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Shirdi. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1541,7 +1541,7 @@ export const livePagesContent = {
   },
   "pune-to-wet-n-joy-pickup-and-drop-cab-service": {
     "slug": "pune-to-wet-n-joy-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-wet-n-joy-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-wet-n-joy-pickup-and-drop-cab-service/",
     "h1": "Pune to Wet N Joy Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Wet N Joy Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Wet N Joy. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -1614,7 +1614,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-aundh": {
     "slug": "bus-on-rent-in-aundh",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-aundh/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-aundh/",
     "h1": "Bus on Rent in Aundh, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Aundh | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Aundh, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -1687,7 +1687,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-wakad": {
     "slug": "bus-on-rent-in-wakad",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-wakad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-wakad/",
     "h1": "Bus on Rent in Wakad, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Wakad | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Wakad, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -1760,7 +1760,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-wagholi": {
     "slug": "bus-on-rent-in-wagholi",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-wagholi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-wagholi/",
     "h1": "Bus on Rent in Wagholi, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Wagholi | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Wagholi, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -1833,7 +1833,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-pimpri-chinchwad": {
     "slug": "bus-on-rent-in-pimpri-chinchwad",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-pimpri-chinchwad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pimpri-chinchwad/",
     "h1": "Bus on Rent in PCMC (Pimpri-Chinchwad) | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Pimpri-Chinchwad | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in PCMC (Pimpri-Chinchwad) for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -1906,7 +1906,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-pimple-saudagar": {
     "slug": "bus-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-pimple-saudagar/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pimple-saudagar/",
     "h1": "Bus on Rent in Pimple Saudagar, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Pimple Saudagar | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Pimple Saudagar, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -1979,7 +1979,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-nigdi": {
     "slug": "bus-on-rent-in-nigdi",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-nigdi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-nigdi/",
     "h1": "Bus on Rent in Nigdi, PCMC | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Nigdi | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Nigdi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2052,7 +2052,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-moshi": {
     "slug": "bus-on-rent-in-moshi",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-moshi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-moshi/",
     "h1": "Bus on Rent in Moshi, PCMC | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Moshi | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Moshi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2125,7 +2125,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-kothrud": {
     "slug": "bus-on-rent-in-kothrud",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-kothrud/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-kothrud/",
     "h1": "Bus on Rent in Kothrud, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Kothrud | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Kothrud, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2198,7 +2198,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-kasarwadi": {
     "slug": "bus-on-rent-in-kasarwadi",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-kasarwadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-kasarwadi/",
     "h1": "Bus on Rent in Kasarwadi, PCMC | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Kasarwadi | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Kasarwadi, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2271,7 +2271,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-hinjawadi": {
     "slug": "bus-on-rent-in-hinjawadi",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-hinjawadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-hinjawadi/",
     "h1": "Bus on Rent in Hinjawadi, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Hinjawadi | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Hinjawadi, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2344,7 +2344,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-bhosari": {
     "slug": "bus-on-rent-in-bhosari",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-bhosari/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-bhosari/",
     "h1": "Bus on Rent in Bhosari, PCMC | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Bhosari | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Bhosari, PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2417,7 +2417,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-bavdhan": {
     "slug": "bus-on-rent-in-bavdhan",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-bavdhan/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-bavdhan/",
     "h1": "Bus on Rent in Bavdhan, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Bavdhan | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Bavdhan, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2490,7 +2490,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-baner": {
     "slug": "bus-on-rent-in-baner",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-baner/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-baner/",
     "h1": "Bus on Rent in Baner, Pune | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Baner | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Baner, Pune for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2563,7 +2563,7 @@ export const livePagesContent = {
   },
   "bus-on-rent-in-pune": {
     "slug": "bus-on-rent-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/bus-on-rent-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/bus-on-rent-in-pune/",
     "h1": "Bus on Rent in Pune & PCMC | 20 to 50 Seater Luxury Coaches",
     "metaTitle": "Bus on Rent in Pune | 20 to 50 Seater Coaches - AJ Travels",
     "metaDesc": "Book 20 to 50 seater luxury AC buses on rent in Pune & PCMC for corporate events, weddings, and outstation tours. Professional drivers and transparent rates.",
@@ -2636,7 +2636,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-wakad": {
     "slug": "tempo-traveller-on-rent-in-wakad",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-wakad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wakad/",
     "h1": "Tempo Traveller on Rent in Wakad, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Wakad | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Wakad, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -2710,7 +2710,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-kasarwadi": {
     "slug": "tempo-traveller-on-rent-in-kasarwadi",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-kasarwadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kasarwadi/",
     "h1": "Tempo Traveller on Rent in Kasarwadi, PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Kasarwadi | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Kasarwadi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -2784,7 +2784,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-kothrud": {
     "slug": "tempo-traveller-on-rent-in-kothrud",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-kothrud/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-kothrud/",
     "h1": "Tempo Traveller on Rent in Kothrud, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Kothrud | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Kothrud, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -2858,7 +2858,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-moshi": {
     "slug": "tempo-traveller-on-rent-in-moshi",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-moshi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-moshi/",
     "h1": "Tempo Traveller on Rent in Moshi, PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Moshi | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Moshi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -2932,7 +2932,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-nigdi": {
     "slug": "tempo-traveller-on-rent-in-nigdi",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-nigdi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-nigdi/",
     "h1": "Tempo Traveller on Rent in Nigdi, PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Nigdi | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Nigdi, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -3006,7 +3006,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-pimple-saudagar": {
     "slug": "tempo-traveller-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-pimple-saudagar/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimple-saudagar/",
     "h1": "Tempo Traveller on Rent in Pimple Saudagar, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pimple Saudagar | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pimple Saudagar, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -3080,7 +3080,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-pimpri-chinchwad": {
     "slug": "tempo-traveller-on-rent-in-pimpri-chinchwad",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-pimpri-chinchwad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pimpri-chinchwad/",
     "h1": "Tempo Traveller on Rent in PCMC (Pimpri-Chinchwad) (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pimpri-Chinchwad | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in PCMC (Pimpri-Chinchwad) with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -3154,7 +3154,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-wagholi": {
     "slug": "tempo-traveller-on-rent-in-wagholi",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-wagholi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-wagholi/",
     "h1": "Tempo Traveller on Rent in Wagholi, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Wagholi | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Wagholi, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -3228,7 +3228,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-pune": {
     "slug": "tempo-traveller-on-rent-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-pune/",
     "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -3302,7 +3302,7 @@ export const livePagesContent = {
   },
   "swift-dzire-car-on-rent-with-driver-in-pcmc": {
     "slug": "swift-dzire-car-on-rent-with-driver-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pcmc/",
     "h1": "Swift Dzire on Rent in Pimpri-Chinchwad (PCMC) with Driver",
     "metaTitle": "Swift Dzire on Rent in PCMC with Driver | Sedan Cab - AJ Travels",
     "metaDesc": "Rent Swift Dzire in Pimpri-Chinchwad (PCMC) with experienced driver. AC sedan cab hire for Pune to Mumbai one-way, airport pickup/drop, and outstation travel.",
@@ -3375,7 +3375,7 @@ export const livePagesContent = {
   },
   "swift-dzire-car-on-rent-with-driver-in-pune": {
     "slug": "swift-dzire-car-on-rent-with-driver-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pune/",
     "h1": "Swift Dzire on Rent in Pune & PCMC with Driver",
     "metaTitle": "Swift Dzire on Rent in Pune with Driver | Sedan Cab - AJ Travels",
     "metaDesc": "Rent Swift Dzire in Pune & PCMC with experienced driver. AC sedan cab hire for Pune to Mumbai one-way, airport pickup/drop, and outstation travel.",
@@ -3448,7 +3448,7 @@ export const livePagesContent = {
   },
   "kia-carens-car-on-rent-with-driver-in-pcmc": {
     "slug": "kia-carens-car-on-rent-with-driver-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pcmc/",
     "h1": "Kia Carens on Rent in Pimpri-Chinchwad (PCMC) with Driver",
     "metaTitle": "Kia Carens on Rent in PCMC with Driver | 6-Seater SUV - AJ Travels",
     "metaDesc": "Rent Kia Carens 6-seater SUV in Pimpri-Chinchwad (PCMC) with driver. Modern family car hire with plush seating, dual AC, and ample luggage space for outstation trips.",
@@ -3521,7 +3521,7 @@ export const livePagesContent = {
   },
   "kia-carens-car-on-rent-with-driver-in-pune": {
     "slug": "kia-carens-car-on-rent-with-driver-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pune/",
     "h1": "Kia Carens on Rent in Pune & PCMC with Driver",
     "metaTitle": "Kia Carens on Rent in Pune with Driver | 6-Seater SUV - AJ Travels",
     "metaDesc": "Rent Kia Carens 6-seater SUV in Pune & PCMC with driver. Modern family car hire with plush seating, dual AC, and ample luggage space for outstation trips.",
@@ -3594,7 +3594,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-pune": {
     "slug": "car-on-rent-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pune/",
     "h1": "Car on Rent in Pune & PCMC with Driver",
     "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -3667,7 +3667,7 @@ export const livePagesContent = {
   },
   "contact-us": {
     "slug": "contact-us",
-    "canonicalUrl": "https://ajtravelspune.com/contact-us/",
+    "canonicalUrl": "https://www.ajtravelspune.com/contact-us/",
     "h1": "Contact AJ Travels Pune | 24/7 Car Rental Support Desk",
     "metaTitle": "Contact Us | AJ Travels Pune - 24/7 Cab Booking Desk",
     "metaDesc": "Contact AJ Travels Pune. Call +91 91561 83915 or reach us via WhatsApp for instant car hire with driver, outstation cabs, and airport transfers.",
@@ -3740,7 +3740,7 @@ export const livePagesContent = {
   },
   "corporate-car-rental-services-in-pune": {
     "slug": "corporate-car-rental-services-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/corporate-car-rental-services-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-rental-services-in-pune/",
     "h1": "Car on Rent in Pune & PCMC with Driver",
     "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -3813,7 +3813,7 @@ export const livePagesContent = {
   },
   "corporate-car-leasing-company-in-pcmc": {
     "slug": "corporate-car-leasing-company-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/corporate-car-leasing-company-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-company-in-pcmc/",
     "h1": "Corporate Car Rental & Leasing in Pimpri-Chinchwad (PCMC) | Executive Fleet",
     "metaTitle": "Corporate Car Rental in PCMC | B2B Fleet Leasing - AJ Travels",
     "metaDesc": "Executive corporate car rental and employee transport leasing in Pimpri-Chinchwad (PCMC). Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
@@ -3886,7 +3886,7 @@ export const livePagesContent = {
   },
   "corporate-car-leasing-agency-in-pune": {
     "slug": "corporate-car-leasing-agency-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/corporate-car-leasing-agency-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-agency-in-pune/",
     "h1": "Corporate Car Rental & Leasing in Pune & PCMC | Executive Fleet",
     "metaTitle": "Corporate Car Rental in Pune | B2B Fleet Leasing - AJ Travels",
     "metaDesc": "Executive corporate car rental and employee transport leasing in Pune & PCMC. Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
@@ -3959,7 +3959,7 @@ export const livePagesContent = {
   },
   "corporate-car-leasing-agency-in-pcmc": {
     "slug": "corporate-car-leasing-agency-in-pcmc",
-    "canonicalUrl": "https://ajtravelspune.com/corporate-car-leasing-agency-in-pcmc/",
+    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-agency-in-pcmc/",
     "h1": "Corporate Car Rental & Leasing in Pimpri-Chinchwad (PCMC) | Executive Fleet",
     "metaTitle": "Corporate Car Rental in PCMC | B2B Fleet Leasing - AJ Travels",
     "metaDesc": "Executive corporate car rental and employee transport leasing in Pimpri-Chinchwad (PCMC). Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
@@ -4032,7 +4032,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-moshi": {
     "slug": "car-on-rent-in-moshi",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-moshi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-moshi/",
     "h1": "Car on Rent in Moshi, PCMC with Driver",
     "metaTitle": "Car on Rent in Moshi with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Moshi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -4105,7 +4105,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-baner": {
     "slug": "car-on-rent-in-baner",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-baner/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-baner/",
     "h1": "Car on Rent in Baner, Pune with Driver",
     "metaTitle": "Car on Rent in Baner with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Baner, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -4178,7 +4178,7 @@ export const livePagesContent = {
   },
   "pune-to-ashtavinayak-temples-pickup-and-drop-cab-service": {
     "slug": "pune-to-ashtavinayak-temples-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-ashtavinayak-temples-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-ashtavinayak-temples-pickup-and-drop-cab-service/",
     "h1": "Pune to Ashtavinayak Temples Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Ashtavinayak Temples Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Ashtavinayak Temples. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -4251,7 +4251,7 @@ export const livePagesContent = {
   },
   "9-seater-cabs-on-rent-from-mumbai-to-pune": {
     "slug": "9-seater-cabs-on-rent-from-mumbai-to-pune",
-    "canonicalUrl": "https://ajtravelspune.com/9-seater-cabs-on-rent-from-mumbai-to-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/9-seater-cabs-on-rent-from-mumbai-to-pune/",
     "h1": "9-Seater Cab on Rent from Mumbai to Pune (Luxury Tempo Traveller)",
     "metaTitle": "9-Seater Cab on Rent from Mumbai to Pune | Tempo Traveller - AJ Travels",
     "metaDesc": "Hire 9-seater luxury cabs and Force Tempo Travellers from Mumbai to Pune. Direct pickup from Mumbai Airport BOM, BKC, and suburbs with experienced highway drivers.",
@@ -4333,7 +4333,7 @@ export const livePagesContent = {
   },
   "7-seater-cabs-on-rent-from-pune-to-mumbai": {
     "slug": "7-seater-cabs-on-rent-from-pune-to-mumbai",
-    "canonicalUrl": "https://ajtravelspune.com/7-seater-cabs-on-rent-from-pune-to-mumbai/",
+    "canonicalUrl": "https://www.ajtravelspune.com/7-seater-cabs-on-rent-from-pune-to-mumbai/",
     "h1": "7-Seater Cab on Rent from Pune to Mumbai (Ertiga & Innova Crysta)",
     "metaTitle": "7-Seater Cab on Rent from Pune to Mumbai | SUV & Crysta Hire - AJ Travels",
     "metaDesc": "Hire 7-seater cabs from Pune to Mumbai with driver. Clean AC Maruti Ertiga & Toyota Innova Crysta for family trips, airport drops, and group expressway travel.",
@@ -4415,7 +4415,7 @@ export const livePagesContent = {
   },
   "7-seater-cabs-on-rent-from-mumbai-to-pune": {
     "slug": "7-seater-cabs-on-rent-from-mumbai-to-pune",
-    "canonicalUrl": "https://ajtravelspune.com/7-seater-cabs-on-rent-from-mumbai-to-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/7-seater-cabs-on-rent-from-mumbai-to-pune/",
     "h1": "7-Seater Cab on Rent from Mumbai to Pune (Airport & City Pickup)",
     "metaTitle": "7-Seater Cab on Rent from Mumbai to Pune | BOM Airport & City Taxi - AJ Travels",
     "metaDesc": "Book 7-seater cabs from Mumbai to Pune with driver. Spacious Innova Crysta & Ertiga SUVs for airport pickup from BOM T1/T2 and Mumbai city to all Pune areas.",
@@ -4497,7 +4497,7 @@ export const livePagesContent = {
   },
   "9-seater-cabs-on-rent-from-pune-to-mumbai": {
     "slug": "9-seater-cabs-on-rent-from-pune-to-mumbai",
-    "canonicalUrl": "https://ajtravelspune.com/9-seater-cabs-on-rent-from-pune-to-mumbai/",
+    "canonicalUrl": "https://www.ajtravelspune.com/9-seater-cabs-on-rent-from-pune-to-mumbai/",
     "h1": "9-Seater Cab on Rent from Pune to Mumbai (Luxury Tempo Traveller)",
     "metaTitle": "9-Seater Cab on Rent from Pune to Mumbai | Tempo Traveller Hire - AJ Travels",
     "metaDesc": "Rent 9-seater luxury cabs and Force Tempo Travellers from Pune to Mumbai. Pushback AC seats, dedicated luggage hold, and all-inclusive fares with driver.",
@@ -4579,7 +4579,7 @@ export const livePagesContent = {
   },
   "pune-to-goa-pickup-and-drop-cab-service": {
     "slug": "pune-to-goa-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-goa-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-goa-pickup-and-drop-cab-service/",
     "h1": "Pune to Goa Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Goa Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Goa. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -4652,7 +4652,7 @@ export const livePagesContent = {
   },
   "pune-to-bhimashankar-pickup-and-drop-cab-service": {
     "slug": "pune-to-bhimashankar-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-bhimashankar-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-bhimashankar-pickup-and-drop-cab-service/",
     "h1": "Pune to Bhimashankar Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Bhimashankar Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Bhimashankar. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -4725,7 +4725,7 @@ export const livePagesContent = {
   },
   "pune-to-alibaug-pickup-and-drop-cab-service": {
     "slug": "pune-to-alibaug-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-alibaug-pickup-and-drop-cab-service/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-alibaug-pickup-and-drop-cab-service/",
     "h1": "Pune to Alibaug Cab Service: Doorstep Pickup & Drop",
     "metaTitle": "Pune to Alibaug Cab Service | Outstation Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab service from Pune to Alibaug. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
@@ -4798,7 +4798,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-bavdhan": {
     "slug": "tempo-traveller-on-rent-in-bavdhan",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-bavdhan/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bavdhan/",
     "h1": "Tempo Traveller on Rent in Bavdhan, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Bavdhan | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Bavdhan, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -4872,7 +4872,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-bavdhan": {
     "slug": "car-on-rent-in-bavdhan",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-bavdhan/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-bavdhan/",
     "h1": "Car on Rent in Bavdhan, Pune with Driver",
     "metaTitle": "Car on Rent in Bavdhan with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Bavdhan, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -4945,7 +4945,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-wagholi": {
     "slug": "car-on-rent-in-wagholi",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-wagholi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-wagholi/",
     "h1": "Car on Rent in Wagholi, Pune with Driver",
     "metaTitle": "Car on Rent in Wagholi with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Wagholi, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5018,7 +5018,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-kothrud": {
     "slug": "car-on-rent-in-kothrud",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-kothrud/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-kothrud/",
     "h1": "Car on Rent in Kothrud, Pune with Driver",
     "metaTitle": "Car on Rent in Kothrud with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Kothrud, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5091,7 +5091,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-aundh": {
     "slug": "tempo-traveller-on-rent-in-aundh",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-aundh/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-aundh/",
     "h1": "Tempo Traveller on Rent in Aundh, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Aundh | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Aundh, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -5165,7 +5165,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-aundh": {
     "slug": "car-on-rent-in-aundh",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-aundh/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-aundh/",
     "h1": "Car on Rent in Aundh, Pune with Driver",
     "metaTitle": "Car on Rent in Aundh with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Aundh, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5238,7 +5238,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-hinjawadi": {
     "slug": "car-on-rent-in-hinjawadi",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-hinjawadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-hinjawadi/",
     "h1": "Car on Rent in Hinjawadi, Pune with Driver",
     "metaTitle": "Car on Rent in Hinjawadi with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Hinjawadi, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5311,7 +5311,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-wakad": {
     "slug": "car-on-rent-in-wakad",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-wakad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-wakad/",
     "h1": "Car on Rent in Wakad, Pune with Driver",
     "metaTitle": "Car on Rent in Wakad with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Wakad, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5384,7 +5384,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-nigdi": {
     "slug": "car-on-rent-in-nigdi",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-nigdi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-nigdi/",
     "h1": "Car on Rent in Nigdi, PCMC with Driver",
     "metaTitle": "Car on Rent in Nigdi with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Nigdi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5457,7 +5457,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-bhosari": {
     "slug": "car-on-rent-in-bhosari",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-bhosari/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-bhosari/",
     "h1": "Car on Rent in Bhosari, PCMC with Driver",
     "metaTitle": "Car on Rent in Bhosari with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Bhosari, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5530,7 +5530,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-bhosari": {
     "slug": "tempo-traveller-on-rent-in-bhosari",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-bhosari/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-bhosari/",
     "h1": "Tempo Traveller on Rent in Bhosari, PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Bhosari | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Bhosari, PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -5604,7 +5604,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-pimple-saudagar": {
     "slug": "car-on-rent-in-pimple-saudagar",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-pimple-saudagar/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pimple-saudagar/",
     "h1": "Car on Rent in Pimple Saudagar, Pune with Driver",
     "metaTitle": "Car on Rent in Pimple Saudagar with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pimple Saudagar, Pune with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5677,7 +5677,7 @@ export const livePagesContent = {
   },
   "about-us": {
     "slug": "about-us",
-    "canonicalUrl": "https://ajtravelspune.com/about-us/",
+    "canonicalUrl": "https://www.ajtravelspune.com/about-us/",
     "h1": "About AJ Travels Pune | Premier Car Rental & Outstation Cabs",
     "metaTitle": "About Us | AJ Travels Pune - Chauffeur-Driven Car Rental",
     "metaDesc": "Learn about AJ Travels, Pune’s trusted travel agency for chauffeur-driven car rentals, outstation cabs, airport transfers, and luxury Tempo Travellers.",
@@ -5750,7 +5750,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-on-rent-in-baner": {
     "slug": "tempo-traveller-on-rent-in-baner",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-on-rent-in-baner/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-on-rent-in-baner/",
     "h1": "Tempo Traveller on Rent in Baner, Pune (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Baner | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Baner, Pune with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -5824,7 +5824,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-kasarwadi": {
     "slug": "car-on-rent-in-kasarwadi",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-kasarwadi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-kasarwadi/",
     "h1": "Car on Rent in Kasarwadi, PCMC with Driver",
     "metaTitle": "Car on Rent in Kasarwadi with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Kasarwadi, PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -5897,7 +5897,7 @@ export const livePagesContent = {
   },
   "blog": {
     "slug": "blog",
-    "canonicalUrl": "https://ajtravelspune.com/blog/",
+    "canonicalUrl": "https://www.ajtravelspune.com/blog/",
     "h1": "AJ Travels Travel Blog: Road Trips & Cab Rental Guides",
     "metaTitle": "Travel Blog & Highway Guides | AJ Travels Pune",
     "metaDesc": "Read Maharashtra road trip guides, Pune to Mumbai cab travel tips, Tempo Traveller advice, and weekend getaway itineraries from AJ Travels.",
@@ -5970,7 +5970,7 @@ export const livePagesContent = {
   },
   "car-on-rent-in-pimpri-chinchwad": {
     "slug": "car-on-rent-in-pimpri-chinchwad",
-    "canonicalUrl": "https://ajtravelspune.com/car-on-rent-in-pimpri-chinchwad/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-on-rent-in-pimpri-chinchwad/",
     "h1": "Car on Rent in PCMC (Pimpri-Chinchwad) with Driver",
     "metaTitle": "Car on Rent in Pimpri-Chinchwad with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in PCMC (Pimpri-Chinchwad) with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -6043,7 +6043,7 @@ export const livePagesContent = {
   },
   "car-rental-in-pune-with-driver": {
     "slug": "car-rental-in-pune-with-driver",
-    "canonicalUrl": "https://ajtravelspune.com/car-rental-in-pune-with-driver/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-rental-in-pune-with-driver/",
     "h1": "Car on Rent in Pune & PCMC with Driver",
     "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -6116,7 +6116,7 @@ export const livePagesContent = {
   },
   "pune-to-mumbai-one-way-cab": {
     "slug": "pune-to-mumbai-one-way-cab",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mumbai-one-way-cab/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-one-way-cab/",
     "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
     "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
@@ -6189,7 +6189,7 @@ export const livePagesContent = {
   },
   "pune-to-mahabaleshwar-cab": {
     "slug": "pune-to-mahabaleshwar-cab",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mahabaleshwar-cab/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mahabaleshwar-cab/",
     "h1": "Pune To Mahabaleshwar Cab",
     "metaTitle": "Pune To Mahabaleshwar Cab | Travel Guide - AJ Travels",
     "metaDesc": "Explore Pune To Mahabaleshwar Cab. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6264,7 +6264,7 @@ export const livePagesContent = {
   },
   "pune-airport-pickup-drop-guide": {
     "slug": "pune-airport-pickup-drop-guide",
-    "canonicalUrl": "https://ajtravelspune.com/pune-airport-pickup-drop-guide/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-airport-pickup-drop-guide/",
     "h1": "Pune Airport (PNQ) & Mumbai Airport (BOM) Cab Travel Guide",
     "metaTitle": "Pune to Mumbai Airport Cab Guide | Airport Taxi Tips - AJ Travels",
     "metaDesc": "Complete guide for Pune Airport (PNQ) and Mumbai Airport (BOM) cab transfers. Recommended travel times, terminal pickup points, vehicle options, and flat fares.",
@@ -6337,7 +6337,7 @@ export const livePagesContent = {
   },
   "pune-to-mumbai-taxi-guide": {
     "slug": "pune-to-mumbai-taxi-guide",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mumbai-taxi-guide/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-taxi-guide/",
     "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
     "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
@@ -6410,7 +6410,7 @@ export const livePagesContent = {
   },
   "best-weekend-getaways-from-pune": {
     "slug": "best-weekend-getaways-from-pune",
-    "canonicalUrl": "https://ajtravelspune.com/best-weekend-getaways-from-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/best-weekend-getaways-from-pune/",
     "h1": "Best Weekend Getaways From Pune",
     "metaTitle": "Best Weekend Getaways From Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Best Weekend Getaways From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6483,7 +6483,7 @@ export const livePagesContent = {
   },
   "exploring-the-ajanta-and-ellora-caves": {
     "slug": "exploring-the-ajanta-and-ellora-caves",
-    "canonicalUrl": "https://ajtravelspune.com/exploring-the-ajanta-and-ellora-caves/",
+    "canonicalUrl": "https://www.ajtravelspune.com/exploring-the-ajanta-and-ellora-caves/",
     "h1": "Exploring The Ajanta And Ellora Caves",
     "metaTitle": "Exploring The Ajanta And Ellora Caves | Travel Guide - AJ Travels",
     "metaDesc": "Explore Exploring The Ajanta And Ellora Caves. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6556,7 +6556,7 @@ export const livePagesContent = {
   },
   "pune-to-goa-road-trip": {
     "slug": "pune-to-goa-road-trip",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-goa-road-trip/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-goa-road-trip/",
     "h1": "Pune To Goa Road Trip",
     "metaTitle": "Pune To Goa Road Trip | Travel Guide - AJ Travels",
     "metaDesc": "Explore Pune To Goa Road Trip. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6631,7 +6631,7 @@ export const livePagesContent = {
   },
   "hidden-gems-in-maharashtra": {
     "slug": "hidden-gems-in-maharashtra",
-    "canonicalUrl": "https://ajtravelspune.com/hidden-gems-in-maharashtra/",
+    "canonicalUrl": "https://www.ajtravelspune.com/hidden-gems-in-maharashtra/",
     "h1": "Hidden Gems In Maharashtra",
     "metaTitle": "Hidden Gems In Maharashtra | Travel Guide - AJ Travels",
     "metaDesc": "Explore Hidden Gems In Maharashtra. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6704,7 +6704,7 @@ export const livePagesContent = {
   },
   "adventure-trips-in-maharashtra-for-friends-and-families": {
     "slug": "adventure-trips-in-maharashtra-for-friends-and-families",
-    "canonicalUrl": "https://ajtravelspune.com/adventure-trips-in-maharashtra-for-friends-and-families/",
+    "canonicalUrl": "https://www.ajtravelspune.com/adventure-trips-in-maharashtra-for-friends-and-families/",
     "h1": "Adventure Trips In Maharashtra For Friends And Families",
     "metaTitle": "Adventure Trips In Maharashtra For Friends And Families | Travel Guide - AJ Travels",
     "metaDesc": "Explore Adventure Trips In Maharashtra For Friends And Families. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6777,7 +6777,7 @@ export const livePagesContent = {
   },
   "picnic-spots-near-pune-for-a-one-day-trip": {
     "slug": "picnic-spots-near-pune-for-a-one-day-trip",
-    "canonicalUrl": "https://ajtravelspune.com/picnic-spots-near-pune-for-a-one-day-trip/",
+    "canonicalUrl": "https://www.ajtravelspune.com/picnic-spots-near-pune-for-a-one-day-trip/",
     "h1": "Picnic Spots Near Pune For A One Day Trip",
     "metaTitle": "Picnic Spots Near Pune For A One Day Trip | Travel Guide - AJ Travels",
     "metaDesc": "Explore Picnic Spots Near Pune For A One Day Trip. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -6850,7 +6850,7 @@ export const livePagesContent = {
   },
   "top-5-places-to-visit-in-summer-in-maharashtra": {
     "slug": "top-5-places-to-visit-in-summer-in-maharashtra",
-    "canonicalUrl": "https://ajtravelspune.com/top-5-places-to-visit-in-summer-in-maharashtra/",
+    "canonicalUrl": "https://www.ajtravelspune.com/top-5-places-to-visit-in-summer-in-maharashtra/",
     "h1": "Top 5 Places To Visit In Summer In Maharashtra: Cool Hill Stations & Weekend Escapes",
     "metaTitle": "Top 5 Places To Visit In Summer In Maharashtra | Summer Holiday Road Trips - AJ Travels",
     "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
@@ -6923,7 +6923,7 @@ export const livePagesContent = {
   },
   "guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller": {
     "slug": "guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller",
-    "canonicalUrl": "https://ajtravelspune.com/guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller/",
+    "canonicalUrl": "https://www.ajtravelspune.com/guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller/",
     "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -6997,7 +6997,7 @@ export const livePagesContent = {
   },
   "how-to-choose-the-best-outstation-cab-service-in-pune": {
     "slug": "how-to-choose-the-best-outstation-cab-service-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/how-to-choose-the-best-outstation-cab-service-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/how-to-choose-the-best-outstation-cab-service-in-pune/",
     "h1": "How To Choose The Best Outstation Cab Service In Pune",
     "metaTitle": "How To Choose The Best Outstation Cab Service In Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore How To Choose The Best Outstation Cab Service In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7070,7 +7070,7 @@ export const livePagesContent = {
   },
   "pandharpur-palkhi": {
     "slug": "pandharpur-palkhi",
-    "canonicalUrl": "https://ajtravelspune.com/pandharpur-palkhi/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pandharpur-palkhi/",
     "h1": "Pandharpur Palkhi",
     "metaTitle": "Pandharpur Palkhi | Travel Guide - AJ Travels",
     "metaDesc": "Explore Pandharpur Palkhi. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7143,7 +7143,7 @@ export const livePagesContent = {
   },
   "religious-places-to-visit-in-maharashtra": {
     "slug": "religious-places-to-visit-in-maharashtra",
-    "canonicalUrl": "https://ajtravelspune.com/religious-places-to-visit-in-maharashtra/",
+    "canonicalUrl": "https://www.ajtravelspune.com/religious-places-to-visit-in-maharashtra/",
     "h1": "Religious Places To Visit In Maharashtra",
     "metaTitle": "Religious Places To Visit In Maharashtra | Travel Guide - AJ Travels",
     "metaDesc": "Explore Religious Places To Visit In Maharashtra. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7216,7 +7216,7 @@ export const livePagesContent = {
   },
   "religious-pilgrimage-sites-near-pune": {
     "slug": "religious-pilgrimage-sites-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/religious-pilgrimage-sites-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/religious-pilgrimage-sites-near-pune/",
     "h1": "Religious Pilgrimage Sites Near Pune",
     "metaTitle": "Religious Pilgrimage Sites Near Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Religious Pilgrimage Sites Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7289,7 +7289,7 @@ export const livePagesContent = {
   },
   "best-places-to-visit-in-pune": {
     "slug": "best-places-to-visit-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/best-places-to-visit-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/best-places-to-visit-in-pune/",
     "h1": "Best Places To Visit In Pune",
     "metaTitle": "Best Places To Visit In Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Best Places To Visit In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7362,7 +7362,7 @@ export const livePagesContent = {
   },
   "how-to-choose-the-best-car-rental-agency-in-pune": {
     "slug": "how-to-choose-the-best-car-rental-agency-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/how-to-choose-the-best-car-rental-agency-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/how-to-choose-the-best-car-rental-agency-in-pune/",
     "h1": "Car on Rent in Pune & PCMC with Driver",
     "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -7435,7 +7435,7 @@ export const livePagesContent = {
   },
   "family-friendly-places-to-visit-in-pune": {
     "slug": "family-friendly-places-to-visit-in-pune",
-    "canonicalUrl": "https://ajtravelspune.com/family-friendly-places-to-visit-in-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/family-friendly-places-to-visit-in-pune/",
     "h1": "Family Friendly Places To Visit In Pune",
     "metaTitle": "Family Friendly Places To Visit In Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Family Friendly Places To Visit In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7508,7 +7508,7 @@ export const livePagesContent = {
   },
   "tourist-places-near-pune-within-200-km": {
     "slug": "tourist-places-near-pune-within-200-km",
-    "canonicalUrl": "https://ajtravelspune.com/tourist-places-near-pune-within-200-km/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tourist-places-near-pune-within-200-km/",
     "h1": "Tourist Places Near Pune Within 200 Km",
     "metaTitle": "Tourist Places Near Pune Within 200 Km | Travel Guide - AJ Travels",
     "metaDesc": "Explore Tourist Places Near Pune Within 200 Km. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7581,7 +7581,7 @@ export const livePagesContent = {
   },
   "summer-holiday-destinations-near-pune": {
     "slug": "summer-holiday-destinations-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/summer-holiday-destinations-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/summer-holiday-destinations-near-pune/",
     "h1": "Summer Holiday Destinations Near Pune: Cool Hill Stations & Weekend Escapes",
     "metaTitle": "Summer Holiday Destinations Near Pune | Summer Holiday Road Trips - AJ Travels",
     "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
@@ -7654,7 +7654,7 @@ export const livePagesContent = {
   },
   "trekking-hiking-trail-spots-near-pune": {
     "slug": "trekking-hiking-trail-spots-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/trekking-hiking-trail-spots-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/trekking-hiking-trail-spots-near-pune/",
     "h1": "Trekking Hiking Trail Spots Near Pune",
     "metaTitle": "Trekking Hiking Trail Spots Near Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Trekking Hiking Trail Spots Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7727,7 +7727,7 @@ export const livePagesContent = {
   },
   "places-to-visit-in-summer-in-maharashtra": {
     "slug": "places-to-visit-in-summer-in-maharashtra",
-    "canonicalUrl": "https://ajtravelspune.com/places-to-visit-in-summer-in-maharashtra/",
+    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-in-summer-in-maharashtra/",
     "h1": "Places To Visit In Summer In Maharashtra: Cool Hill Stations & Weekend Escapes",
     "metaTitle": "Places To Visit In Summer In Maharashtra | Summer Holiday Road Trips - AJ Travels",
     "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
@@ -7800,7 +7800,7 @@ export const livePagesContent = {
   },
   "peaceful-weekend-getaways-near-pune": {
     "slug": "peaceful-weekend-getaways-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/peaceful-weekend-getaways-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/peaceful-weekend-getaways-near-pune/",
     "h1": "Peaceful Weekend Getaways Near Pune",
     "metaTitle": "Peaceful Weekend Getaways Near Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Peaceful Weekend Getaways Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7873,7 +7873,7 @@ export const livePagesContent = {
   },
   "famous-tourist-places-to-visit-near-pune": {
     "slug": "famous-tourist-places-to-visit-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/famous-tourist-places-to-visit-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/famous-tourist-places-to-visit-near-pune/",
     "h1": "Famous Tourist Places To Visit Near Pune",
     "metaTitle": "Famous Tourist Places To Visit Near Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Famous Tourist Places To Visit Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -7946,7 +7946,7 @@ export const livePagesContent = {
   },
   "one-day-picnic-spots-in-summer-near-pune": {
     "slug": "one-day-picnic-spots-in-summer-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/one-day-picnic-spots-in-summer-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/one-day-picnic-spots-in-summer-near-pune/",
     "h1": "One Day Picnic Spots In Summer Near Pune: Cool Hill Stations & Weekend Escapes",
     "metaTitle": "One Day Picnic Spots In Summer Near Pune | Summer Holiday Road Trips - AJ Travels",
     "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
@@ -8019,7 +8019,7 @@ export const livePagesContent = {
   },
   "things-to-do-in-matheran-for-nature-lovers": {
     "slug": "things-to-do-in-matheran-for-nature-lovers",
-    "canonicalUrl": "https://ajtravelspune.com/things-to-do-in-matheran-for-nature-lovers/",
+    "canonicalUrl": "https://www.ajtravelspune.com/things-to-do-in-matheran-for-nature-lovers/",
     "h1": "Things To Do In Matheran For Nature Lovers",
     "metaTitle": "Things To Do In Matheran For Nature Lovers | Travel Guide - AJ Travels",
     "metaDesc": "Explore Things To Do In Matheran For Nature Lovers. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -8094,7 +8094,7 @@ export const livePagesContent = {
   },
   "best-waterfalls-to-visit-near-pune-this-summer": {
     "slug": "best-waterfalls-to-visit-near-pune-this-summer",
-    "canonicalUrl": "https://ajtravelspune.com/best-waterfalls-to-visit-near-pune-this-summer/",
+    "canonicalUrl": "https://www.ajtravelspune.com/best-waterfalls-to-visit-near-pune-this-summer/",
     "h1": "Best Waterfalls To Visit Near Pune This Summer: Cool Hill Stations & Weekend Escapes",
     "metaTitle": "Best Waterfalls To Visit Near Pune This Summer | Summer Holiday Road Trips - AJ Travels",
     "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
@@ -8167,7 +8167,7 @@ export const livePagesContent = {
   },
   "why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel": {
     "slug": "why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel",
-    "canonicalUrl": "https://ajtravelspune.com/why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel/",
+    "canonicalUrl": "https://www.ajtravelspune.com/why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel/",
     "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -8241,7 +8241,7 @@ export const livePagesContent = {
   },
   "top-one-day-picnic-spots-in-monsoon-near-pune": {
     "slug": "top-one-day-picnic-spots-in-monsoon-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/top-one-day-picnic-spots-in-monsoon-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/top-one-day-picnic-spots-in-monsoon-near-pune/",
     "h1": "Top One Day Picnic Spots In Monsoon Near Pune: Scenic Western Ghat Road Trips",
     "metaTitle": "Top One Day Picnic Spots In Monsoon Near Pune | Monsoon Road Trips - AJ Travels",
     "metaDesc": "Discover the best monsoon getaways and waterfall road trips near Pune. Safe mountain chauffeurs, scenic ghat routes, and vehicle rental tips.",
@@ -8314,7 +8314,7 @@ export const livePagesContent = {
   },
   "pune-to-mumbai-the-best-cab-service-for-your-journey": {
     "slug": "pune-to-mumbai-the-best-cab-service-for-your-journey",
-    "canonicalUrl": "https://ajtravelspune.com/pune-to-mumbai-the-best-cab-service-for-your-journey/",
+    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-the-best-cab-service-for-your-journey/",
     "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
     "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
@@ -8387,7 +8387,7 @@ export const livePagesContent = {
   },
   "why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels": {
     "slug": "why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels",
-    "canonicalUrl": "https://ajtravelspune.com/why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels/",
+    "canonicalUrl": "https://www.ajtravelspune.com/why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels/",
     "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
     "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
     "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
@@ -8460,7 +8460,7 @@ export const livePagesContent = {
   },
   "places-to-visit-near-pune-in-monsoon": {
     "slug": "places-to-visit-near-pune-in-monsoon",
-    "canonicalUrl": "https://ajtravelspune.com/places-to-visit-near-pune-in-monsoon/",
+    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-near-pune-in-monsoon/",
     "h1": "Places To Visit Near Pune In Monsoon: Scenic Western Ghat Road Trips",
     "metaTitle": "Places To Visit Near Pune In Monsoon | Monsoon Road Trips - AJ Travels",
     "metaDesc": "Discover the best monsoon getaways and waterfall road trips near Pune. Safe mountain chauffeurs, scenic ghat routes, and vehicle rental tips.",
@@ -8533,7 +8533,7 @@ export const livePagesContent = {
   },
   "places-to-visit-from-pune-for-a-one-day-outing": {
     "slug": "places-to-visit-from-pune-for-a-one-day-outing",
-    "canonicalUrl": "https://ajtravelspune.com/places-to-visit-from-pune-for-a-one-day-outing/",
+    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-from-pune-for-a-one-day-outing/",
     "h1": "Places To Visit From Pune For A One Day Outing",
     "metaTitle": "Places To Visit From Pune For A One Day Outing | Travel Guide - AJ Travels",
     "metaDesc": "Explore Places To Visit From Pune For A One Day Outing. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -8606,7 +8606,7 @@ export const livePagesContent = {
   },
   "road-trips-from-pune-for-a-weekend-getaways": {
     "slug": "road-trips-from-pune-for-a-weekend-getaways",
-    "canonicalUrl": "https://ajtravelspune.com/road-trips-from-pune-for-a-weekend-getaways/",
+    "canonicalUrl": "https://www.ajtravelspune.com/road-trips-from-pune-for-a-weekend-getaways/",
     "h1": "Road Trips From Pune For A Weekend Getaways",
     "metaTitle": "Road Trips From Pune For A Weekend Getaways | Travel Guide - AJ Travels",
     "metaDesc": "Explore Road Trips From Pune For A Weekend Getaways. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -8679,7 +8679,7 @@ export const livePagesContent = {
   },
   "family-weekend-trips-from-pune": {
     "slug": "family-weekend-trips-from-pune",
-    "canonicalUrl": "https://ajtravelspune.com/family-weekend-trips-from-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/family-weekend-trips-from-pune/",
     "h1": "Family Weekend Trips From Pune",
     "metaTitle": "Family Weekend Trips From Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Family Weekend Trips From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -8752,7 +8752,7 @@ export const livePagesContent = {
   },
   "car-rental-tips-for-your-summer-holiday-trip": {
     "slug": "car-rental-tips-for-your-summer-holiday-trip",
-    "canonicalUrl": "https://ajtravelspune.com/car-rental-tips-for-your-summer-holiday-trip/",
+    "canonicalUrl": "https://www.ajtravelspune.com/car-rental-tips-for-your-summer-holiday-trip/",
     "h1": "Car on Rent in Pune & PCMC with Driver",
     "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
     "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
@@ -8825,7 +8825,7 @@ export const livePagesContent = {
   },
   "tempo-traveller-for-a-family-trip-outside-pune": {
     "slug": "tempo-traveller-for-a-family-trip-outside-pune",
-    "canonicalUrl": "https://ajtravelspune.com/tempo-traveller-for-a-family-trip-outside-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-for-a-family-trip-outside-pune/",
     "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -8899,7 +8899,7 @@ export const livePagesContent = {
   },
   "plan-your-road-trip-to-famous-hill-stations-near-pune": {
     "slug": "plan-your-road-trip-to-famous-hill-stations-near-pune",
-    "canonicalUrl": "https://ajtravelspune.com/plan-your-road-trip-to-famous-hill-stations-near-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/plan-your-road-trip-to-famous-hill-stations-near-pune/",
     "h1": "Plan Your Road Trip To Famous Hill Stations Near Pune",
     "metaTitle": "Plan Your Road Trip To Famous Hill Stations Near Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Plan Your Road Trip To Famous Hill Stations Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -8972,7 +8972,7 @@ export const livePagesContent = {
   },
   "reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips": {
     "slug": "reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips",
-    "canonicalUrl": "https://ajtravelspune.com/reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips/",
+    "canonicalUrl": "https://www.ajtravelspune.com/reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips/",
     "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
     "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
     "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
@@ -9046,7 +9046,7 @@ export const livePagesContent = {
   },
   "famous-beaches-near-pune-for-a-relaxing-weekend-outing": {
     "slug": "famous-beaches-near-pune-for-a-relaxing-weekend-outing",
-    "canonicalUrl": "https://ajtravelspune.com/famous-beaches-near-pune-for-a-relaxing-weekend-outing/",
+    "canonicalUrl": "https://www.ajtravelspune.com/famous-beaches-near-pune-for-a-relaxing-weekend-outing/",
     "h1": "Famous Beaches Near Pune For A Relaxing Weekend Outing",
     "metaTitle": "Famous Beaches Near Pune For A Relaxing Weekend Outing | Travel Guide - AJ Travels",
     "metaDesc": "Explore Famous Beaches Near Pune For A Relaxing Weekend Outing. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -9119,7 +9119,7 @@ export const livePagesContent = {
   },
   "must-seen-weekend-getaways-from-pune": {
     "slug": "must-seen-weekend-getaways-from-pune",
-    "canonicalUrl": "https://ajtravelspune.com/must-seen-weekend-getaways-from-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/must-seen-weekend-getaways-from-pune/",
     "h1": "Must Seen Weekend Getaways From Pune",
     "metaTitle": "Must Seen Weekend Getaways From Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Must Seen Weekend Getaways From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
@@ -9192,7 +9192,7 @@ export const livePagesContent = {
   },
   "places-to-visit-for-a-one-day-trip-from-pune": {
     "slug": "places-to-visit-for-a-one-day-trip-from-pune",
-    "canonicalUrl": "https://ajtravelspune.com/places-to-visit-for-a-one-day-trip-from-pune/",
+    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-for-a-one-day-trip-from-pune/",
     "h1": "Places To Visit For A One Day Trip From Pune",
     "metaTitle": "Places To Visit For A One Day Trip From Pune | Travel Guide - AJ Travels",
     "metaDesc": "Explore Places To Visit For A One Day Trip From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
