@@ -207,6 +207,15 @@ export function ContactPage() {
                     <span className="channel-lbl">Primary Operating Base</span>
                     <p className="channel-address-txt">{businessConfig.address}</p>
                     <span className="channel-sub">Fleet dispatch hubs across Pune, PCMC & Mumbai</span>
+                    <a
+                      href={businessConfig.googleReviewUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="channel-sub"
+                      style={{ display: 'inline-block', marginTop: '0.35rem', color: '#2563EB', fontWeight: 600, textDecoration: 'none' }}
+                    >
+                      Open Kasarwadi Hub &amp; 4.9★ Google Reviews →
+                    </a>
                   </div>
                 </div>
               </div>

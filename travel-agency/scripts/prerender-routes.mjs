@@ -7,6 +7,7 @@ import { servicesData } from '../src/data/servicesData.js';
 import { vehiclesData } from '../src/data/vehiclesData.js';
 import { blogPosts } from '../src/data/blogData.js';
 import { livePagesContent } from '../src/data/livePagesContent.js';
+import { googleRatingSummary, verifiedCustomerReviews } from '../src/data/reviewsData.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -124,6 +125,28 @@ function renderContentBlocks(blocks = []) {
       return '';
     })
     .join('\n');
+}
+
+function renderReviewsTrustHtml() {
+  const reviewItems =
+    verifiedCustomerReviews.length > 0
+      ? `<ul>${verifiedCustomerReviews
+          .map(
+            (r) =>
+              `<li><strong>${escapeHtml(r.reviewerName)}</strong> (${escapeHtml(r.rating || 5)}/5${r.route ? ` — ${escapeHtml(r.route)}` : ''}): ${escapeHtml(r.text)}</li>`
+          )
+          .join('')}</ul>`
+      : `<ul>${googleRatingSummary.highlights
+          .map((h) => `<li><strong>${escapeHtml(h.title)}:</strong> ${escapeHtml(h.detail)}</li>`)
+          .join('')}</ul>`;
+
+  return `
+    <section aria-label="Verified Google Rating">
+      <h2>Rated ${escapeHtml(googleRatingSummary.rating)}★ on Google (${escapeHtml(googleRatingSummary.reviewCount)} Verified Reviews)</h2>
+      <p><a href="${escapeHtml(googleRatingSummary.profileUrl)}">View AJ Travels Google Business Profile &amp; Kasarwadi Dispatch Reviews</a></p>
+      ${reviewItems}
+    </section>
+  `;
 }
 
 function renderFaqSection(faqs = []) {
@@ -381,6 +404,7 @@ function collectRoutes() {
               .join('')}
           </ul>
         </section>
+        ${renderReviewsTrustHtml()}
       `,
       faqs: homepageContent.faqs,
     },
@@ -574,7 +598,11 @@ function collectRoutes() {
       ${
         Array.isArray(service.highlights)
           ? `<h2>Service Highlights</h2><ul>${service.highlights
-              .map((h) => `<li><strong>${escapeHtml(h.title)}:</strong> ${escapeHtml(h.desc)}</li>`)
+              .map((h) =>
+                typeof h === 'string'
+                  ? `<li>${escapeHtml(h)}</li>`
+                  : `<li><strong>${escapeHtml(h.title)}:</strong> ${escapeHtml(h.desc)}</li>`
+              )
               .join('')}</ul>`
           : ''
       }
@@ -585,6 +613,7 @@ function collectRoutes() {
               .join('')}</ul>`
           : ''
       }
+      ${service.slug === 'pune-to-mumbai-taxi' || service.slug === 'mumbai-to-pune-taxi' ? renderReviewsTrustHtml() : ''}
     `;
 
     const graphNodes = [

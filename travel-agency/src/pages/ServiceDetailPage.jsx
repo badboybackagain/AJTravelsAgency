@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useLocation, Link, useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
+import { CustomerReviewsSection } from '../components/CustomerReviewsSection';
 import { EnquiryModal } from '../components/EnquiryModal';
 import { MobileStickyBar } from '../components/MobileStickyBar';
 import { usePageSeo } from '../hooks/usePageSeo';
@@ -330,6 +331,10 @@ export function ServiceDetailPage() {
             </div>
           </div>
         </section>
+      )}
+
+      {(service.slug === 'pune-to-mumbai-taxi' || service.slug === 'mumbai-to-pune-taxi') && (
+        <CustomerReviewsSection compact routeLabel={service.title} />
       )}
 
       {/* Route Bottom CTA Strip */}

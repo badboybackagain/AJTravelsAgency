@@ -11,6 +11,7 @@ import { OneWayRoundTripSection } from './components/OneWayRoundTripSection';
 import { VehicleDiscovery } from './components/VehicleDiscovery';
 import { BlogSection } from './components/BlogSection';
 import { FAQSection } from './components/FAQSection';
+import { CustomerReviewsSection } from './components/CustomerReviewsSection';
 import { Footer } from './components/Footer';
 import { MobileStickyBar } from './components/MobileStickyBar';
 import { EnquiryModal } from './components/EnquiryModal';
@@ -139,6 +140,11 @@ function MainWebsite() {
       {/* 11. Curated Travel Guides & Route Advice */}
       <div className="reveal">
         <BlogSection />
+      </div>
+
+      {/* 11.5 Verified Google Reviews & Kasarwadi Trust Hub */}
+      <div className="reveal">
+        <CustomerReviewsSection />
       </div>
 
       {/* 12. Frequently Asked Questions */}
