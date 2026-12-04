@@ -209,14 +209,11 @@ function ScrollToTop() {
       return () => clearTimeout(timer);
     }
 
-    // Immediately reset window and body scroll before browser paint
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-    if (document.documentElement) document.documentElement.scrollTop = 0;
-    if (document.body) document.body.scrollTop = 0;
-
-    // Safety check after Suspense lazy chunks or layouts resolve
+    // Reset scroll cleanly in next animation frame only if actually scrolled (avoids forced reflow on initial load)
     const rAF = requestAnimationFrame(() => {
-      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      if (window.scrollY > 0 || document.documentElement?.scrollTop > 0) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      }
     });
     return () => cancelAnimationFrame(rAF);
   }, [pathname, hash]);

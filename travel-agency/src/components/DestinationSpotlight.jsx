@@ -49,17 +49,20 @@ export const DestinationSpotlight = () => {
     });
   }, [destinations]);
 
-  // Position at the start of middle set on mount
+  // Position at the start of middle set on mount without forcing synchronous reflow
   useEffect(() => {
     const strip = stripRef.current;
     if (!strip) return;
-    if (strip.scrollWidth > strip.clientWidth + 10) {
-      const initialCard = strip.children[destCount];
-      if (initialCard) {
-        const initialLeft = initialCard.offsetLeft - (strip.clientWidth - initialCard.clientWidth) / 2;
-        strip.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+    const rafId = requestAnimationFrame(() => {
+      if (strip.scrollWidth > strip.clientWidth + 10) {
+        const initialCard = strip.children[destCount];
+        if (initialCard) {
+          const initialLeft = initialCard.offsetLeft - (strip.clientWidth - initialCard.clientWidth) / 2;
+          strip.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+        }
       }
-    }
+    });
+    return () => cancelAnimationFrame(rafId);
   }, [destCount]);
 
   // Dedicated helper to smoothly scroll to a target index without triggering onScroll fight

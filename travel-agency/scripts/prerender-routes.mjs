@@ -854,6 +854,17 @@ function collectRoutes() {
   return routes;
 }
 
+function inlineCriticalCss(html) {
+  const cssLinkRegex = /<link\s+[^>]*rel=["']stylesheet["'][^>]*href=["'](\/assets\/index-[^"']+\.css)["'][^>]*>/i;
+  const cssMatch = html.match(cssLinkRegex);
+  if (!cssMatch) return html;
+  const cssRelPath = cssMatch[1].replace(/^\/+/, '');
+  const cssAbsPath = path.join(distDir, cssRelPath);
+  if (!fs.existsSync(cssAbsPath)) return html;
+  const cssText = fs.readFileSync(cssAbsPath, 'utf8').replace(/<\/style>/gi, '<\\/style>');
+  return html.replace(cssLinkRegex, `<style data-inlined-vite-css="true">${cssText}</style>`);
+}
+
 function main() {
   if (!fs.existsSync(distIndexPath)) {
     console.error('prerender-routes: dist/index.html not found.');
@@ -861,7 +872,8 @@ function main() {
   }
 
   const startMs = Date.now();
-  const templateHtml = fs.readFileSync(distIndexPath, 'utf8');
+  const rawTemplateHtml = fs.readFileSync(distIndexPath, 'utf8');
+  const templateHtml = inlineCriticalCss(rawTemplateHtml);
   const businessNode = extractBaseBusinessNode(templateHtml);
   const routes = collectRoutes();
 

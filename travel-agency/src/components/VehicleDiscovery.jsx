@@ -146,17 +146,20 @@ export const VehicleDiscovery = () => {
   const autoScrollTimerRef = useRef(null);
   const isInitialVisibilityKickRef = useRef(true);
 
-  // Position at the start of middle set on mount
+  // Position at the start of middle set on mount without forcing synchronous reflow
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-    if (container.scrollWidth > container.clientWidth + 10) {
-      const initialCard = container.children[vehCount];
-      if (initialCard) {
-        const initialLeft = initialCard.offsetLeft - (container.clientWidth - initialCard.clientWidth) / 2;
-        container.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+    const rafId = requestAnimationFrame(() => {
+      if (container.scrollWidth > container.clientWidth + 10) {
+        const initialCard = container.children[vehCount];
+        if (initialCard) {
+          const initialLeft = initialCard.offsetLeft - (container.clientWidth - initialCard.clientWidth) / 2;
+          container.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+        }
       }
-    }
+    });
+    return () => cancelAnimationFrame(rafId);
   }, [vehCount]);
 
   // Section visibility & re-entry observer:
