@@ -115,6 +115,7 @@ const getAllBlogs = async (req, res, next) => {
     const isDefaultRequest = (!category || category === 'ALL') && (!search || !search.trim()) && pageNum === 1;
     const now = Date.now();
     if (isDefaultRequest && publicBlogsCache && (now - publicBlogsCacheTime < BLOGS_CACHE_TTL)) {
+      res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
       return res.json(publicBlogsCache);
     }
 
@@ -164,6 +165,7 @@ const getAllBlogs = async (req, res, next) => {
       publicBlogsCacheTime = Date.now();
     }
 
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json(responsePayload);
   } catch (err) {
     next(err);
@@ -195,6 +197,7 @@ const getBlogCategories = async (req, res, next) => {
       categoryMap.set(b.category, current);
     });
 
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({
       success: true,
       data: Array.from(categoryMap.values()),
@@ -226,6 +229,7 @@ const getBlogBySlug = async (req, res, next) => {
       return next(new AppError('The requested article was not found or is currently unavailable.', 404));
     }
 
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({
       success: true,
       data: blog,
@@ -324,6 +328,7 @@ const adminGetBlogById = async (req, res, next) => {
       return next(new AppError('Blog article not found.', 404));
     }
 
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({
       success: true,
       data: blog,

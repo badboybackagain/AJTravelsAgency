@@ -194,7 +194,7 @@ export const vehicleApi = {
       return sharedVehiclesPromise;
     }
     sharedVehiclesPromise = api
-      .get('/vehicles', config)
+      .get('/vehicles', { timeout: 6000, ...config })
       .then((res) => {
         sharedVehiclesCache = res.data?.data || [];
         return res;
@@ -210,7 +210,7 @@ export const vehicleApi = {
     sharedAdminVehiclesCache = null;
     sharedAdminVehiclesPromise = null;
   },
-  getById: (id) => api.get(`/vehicles/${id}`),
+  getById: (id) => api.get(`/vehicles/${id}`, { timeout: 6000 }),
   adminGetAll: (config = {}) => {
     if (config?.forceRefresh) {
       sharedAdminVehiclesCache = null;
@@ -358,7 +358,7 @@ export const seoApi = {
   getPage: (pageKey) => api.get(`/admin/seo/pages/${pageKey}`),
   updatePage: (pageKey, data) => api.put(`/admin/seo/pages/${pageKey}`, data),
   batchAutoFix: () => api.post('/admin/seo/pages/batch-auto-fix'),
-  getPublicPages: () => api.get('/seo/public'),
+  getPublicPages: () => api.get('/seo/public', { timeout: 6000 }),
   getAnalyzerOverview: () => api.get('/admin/seo/analyzer/overview', { timeout: 60000 }),
   analyzeAll: () => api.post('/admin/seo/analyzer/analyze-all'),
   analyzePage: (pageKey) => api.post('/admin/seo/analyzer/analyze-page', { pageKey }),
@@ -473,7 +473,7 @@ export const blogApi = {
         return sharedBlogsPromise;
       }
       sharedBlogsPromise = api
-        .get('/blogs')
+        .get('/blogs', { timeout: 6000 })
         .then((res) => {
           if (res.data?.success && Array.isArray(res.data?.data)) {
             sharedBlogsCache = res.data.data;
@@ -487,10 +487,10 @@ export const blogApi = {
         });
       return sharedBlogsPromise;
     }
-    return api.get('/blogs', { params, ...config });
+    return api.get('/blogs', { timeout: 6000, params, ...config });
   },
-  getCategories: () => api.get('/blogs/categories'),
-  getBySlug: (slug) => api.get('/blogs/' + slug),
+  getCategories: () => api.get('/blogs/categories', { timeout: 6000 }),
+  getBySlug: (slug) => api.get('/blogs/' + slug, { timeout: 6000 }),
   clearCache: () => {
     sharedBlogsCache = null;
     sharedBlogsPromise = null;

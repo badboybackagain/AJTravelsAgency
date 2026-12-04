@@ -93,27 +93,17 @@ function LiveMigratedContent({ currentSlug }) {
       document.head.appendChild(scriptTag);
     }
 
+    const isGuide = page.category === 'Travel Guide';
     const schemaData = {
       '@context': 'https://schema.org',
-      '@type': page.category === 'Travel Guide' ? 'BlogPosting' : 'Service',
+      '@type': isGuide ? 'BlogPosting' : 'Service',
       'headline': page.h1,
       'name': page.h1,
       'description': page.metaDesc,
       'url': page.canonicalUrl,
-      'provider': {
-        '@type': 'TravelAgency',
-        'name': businessConfig.businessName,
-        'telephone': businessConfig.phone,
-        'email': businessConfig.email,
-        'address': {
-          '@type': 'PostalAddress',
-          'streetAddress': 'Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi',
-          'addressLocality': 'Pimpri-Chinchwad',
-          'postalCode': '411034',
-          'addressRegion': 'Maharashtra',
-          'addressCountry': 'IN'
-        }
-      }
+      ...(isGuide
+        ? { 'publisher': { '@id': 'https://www.ajtravelspune.com/#business' } }
+        : { 'provider': { '@id': 'https://www.ajtravelspune.com/#business' } }),
     };
 
     scriptTag.text = JSON.stringify(schemaData);

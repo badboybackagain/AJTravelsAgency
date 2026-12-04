@@ -132,12 +132,7 @@ export function BlogPostPage({ isRootFallback = false }) {
         'name': post.author || 'AJ Travels Editorial Team',
       },
       'publisher': {
-        '@type': 'Organization',
-        'name': 'AJ Travels',
-        'logo': {
-          '@type': 'ImageObject',
-          'url': 'https://www.ajtravelspune.com/assets/aj-travels-logo.png',
-        },
+        '@id': 'https://www.ajtravelspune.com/#business',
       },
       'datePublished': post.publishedAt ? post.publishedAt.split('T')[0] : '2026-03-15',
       'dateModified': post.updatedAt ? post.updatedAt.split('T')[0] : '2026-03-15',

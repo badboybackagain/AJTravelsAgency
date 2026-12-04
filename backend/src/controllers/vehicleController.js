@@ -58,6 +58,7 @@ const getAllVehicles = async (req, res, next) => {
 
     vehiclesCache = data;
     vehiclesCacheTime = Date.now();
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({ success: true, data });
   } catch (err) {
     next(err);
@@ -96,6 +97,7 @@ const getVehicle = async (req, res, next) => {
         : null;
 
     const { fares, ...vehicleProps } = vehicle;
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({
       success: true,
       data: {

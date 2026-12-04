@@ -1116,6 +1116,7 @@ const getPublicPages = async (req, res) => {
       }));
     }
 
+    res.set('Cache-Control', 'public, max-age=60, s-maxage=300, stale-while-revalidate=600');
     res.json({ success: true, data: pages });
   } catch (err) {
     console.error('[SEO] getPublicPages error:', err);

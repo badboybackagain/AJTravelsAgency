@@ -65,47 +65,16 @@ function MainWebsite() {
 
     const schemaData = {
       '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'TravelAgency',
-          '@id': 'https://www.ajtravelspune.com/#agency',
-          'name': 'AJ Travels',
-          'alternateName': 'AJ Tours & Travels Pune',
-          'url': 'https://www.ajtravelspune.com/',
-          'telephone': '+917447443536',
-          'email': 'ajtravelpune@gmail.com',
-          'priceRange': '₹₹',
-          'address': {
-            '@type': 'PostalAddress',
-            'streetAddress': 'Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi',
-            'addressLocality': 'Pimpri-Chinchwad',
-            'addressRegion': 'Maharashtra',
-            'postalCode': '411034',
-            'addressCountry': 'IN'
-          },
-          'areaServed': [
-            'Pune',
-            'Mumbai',
-            'Mahabaleshwar',
-            'Shirdi',
-            'Nashik',
-            'Lonavala',
-            'Goa'
-          ]
-        },
-        {
-          '@type': 'FAQPage',
-          '@id': 'https://www.ajtravelspune.com/#faq',
-          'mainEntity': homepageContent.faqs.map(faq => ({
-            '@type': 'Question',
-            'name': faq.q,
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': faq.a
-            }
-          }))
+      '@type': 'FAQPage',
+      '@id': 'https://www.ajtravelspune.com/#faq',
+      'mainEntity': homepageContent.faqs.map(faq => ({
+        '@type': 'Question',
+        'name': faq.q,
+        'acceptedAnswer': {
+          '@type': 'Answer',
+          'text': faq.a
         }
-      ]
+      }))
     };
 
     scriptTag.text = JSON.stringify(schemaData);
