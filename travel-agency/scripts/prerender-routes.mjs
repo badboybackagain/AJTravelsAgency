@@ -163,10 +163,11 @@ function renderFaqSection(faqs = []) {
   `;
 }
 
-function buildPrerenderShell({ h1, subtitle, eyebrow, bodyHtml, faqs = [], relatedLinks = [] }) {
+function buildPrerenderShell({ routePath = '/', h1, subtitle, eyebrow, bodyHtml, faqs = [], relatedLinks = [] }) {
+  const isHome = routePath === '/';
   const relatedSection =
     Array.isArray(relatedLinks) && relatedLinks.length > 0
-      ? `<nav aria-label="Related Routes"><h2>Related Routes &amp; Guides</h2><ul>${relatedLinks
+      ? `<nav aria-label="Related Routes" class="aj-pre-card"><h2>Related Routes &amp; Guides</h2><ul>${relatedLinks
           .map((link) => {
             const href = link.slug ? `/${String(link.slug).replace(/^\/+|\/+$/g, '')}/` : link.href || '/';
             const label = link.title || link.label || href;
@@ -175,38 +176,127 @@ function buildPrerenderShell({ h1, subtitle, eyebrow, bodyHtml, faqs = [], relat
           .join('')}</ul></nav>`
       : '';
 
-  return `
-    <div data-prerender-seo="true" style="max-width:960px;margin:0 auto;padding:24px 16px;font-family:Inter,system-ui,-apple-system,sans-serif;color:#0F172A;line-height:1.65;">
-      <header style="border-bottom:1px solid #E2E8F0;padding-bottom:12px;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;">
-        <a href="/" style="font-weight:700;font-size:1.125rem;color:#0F172A;text-decoration:none;">${escapeHtml(NAP.name)} — Pune</a>
-        <nav aria-label="Main Navigation" style="display:flex;flex-wrap:wrap;gap:14px;">
+  const scopedStyles = `
+    <style>
+      [data-prerender-seo="true"]{font-family:Inter,system-ui,-apple-system,sans-serif;color:#0F172A;background:#F8F7F4;line-height:1.65;min-height:100vh}
+      [data-prerender-seo="true"] *{box-sizing:border-box}
+      .aj-pre-nav-wrap{position:sticky;top:0;z-index:20;padding:12px 16px;background:transparent}
+      .aj-pre-nav{max-width:1180px;margin:0 auto;padding:10px 20px;border-radius:999px;background:rgba(15,23,42,.72);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+      .aj-pre-brand{display:inline-flex;align-items:center;gap:10px;color:#FFFFFF;font-weight:700;font-size:1rem;text-decoration:none}
+      .aj-pre-brand img{height:34px;width:auto;object-fit:contain}
+      .aj-pre-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+      .aj-pre-links a{color:#E2E8F0;font-size:.9rem;font-weight:500;text-decoration:none}
+      .aj-pre-links a:hover{color:#FFFFFF}
+      .aj-pre-hero-home{position:relative;min-height:92vh;display:flex;align-items:center;padding:88px 16px 64px;margin-top:-78px;background:linear-gradient(125deg,rgba(10,18,36,.88) 0%,rgba(23,50,77,.80) 55%,rgba(11,22,45,.86) 100%),url('/assets/hero-luxury-cars.webp') center/cover no-repeat;color:#FFFFFF}
+      @media(max-width:768px){.aj-pre-hero-home{background:linear-gradient(180deg,rgba(10,18,36,.88) 0%,rgba(23,50,77,.84) 100%),url('/assets/hero-luxury-cars-mobile.webp') center/cover no-repeat;min-height:85vh;padding:96px 16px 48px}.aj-pre-links{display:none}}
+      .aj-pre-hero-inner{max-width:1180px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+      @media(max-width:900px){.aj-pre-hero-inner{grid-template-columns:1fr}}
+      .aj-pre-eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.04em;background:rgba(37,99,235,.22);border:1px solid rgba(96,165,250,.4);color:#BFDBFE;margin-bottom:14px}
+      .aj-pre-hero-home h1{font-family:Outfit,Inter,sans-serif;font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.15;margin:0 0 14px;color:#FFFFFF;font-weight:800}
+      .aj-pre-hero-home .aj-pre-sub{font-size:1.05rem;color:#CBD5E1;margin:0 0 22px}
+      .aj-pre-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+      .aj-pre-chip{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);color:#F8FAFC;font-size:.82rem;font-weight:600;padding:6px 12px;border-radius:999px}
+      .aj-pre-cta-box{background:rgba(255,255,255,.97);color:#0F172A;border-radius:22px;padding:24px;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+      .aj-pre-cta-box h2{font-size:1.15rem;margin:0 0 8px;color:#17324D}
+      .aj-pre-cta-box p{font-size:.9rem;color:#475569;margin:0 0 16px}
+      .aj-pre-btn-row{display:flex;flex-wrap:wrap;gap:10px}
+      .aj-pre-btn-primary{display:inline-block;padding:11px 18px;border-radius:12px;background:#2563EB;color:#FFFFFF;font-weight:700;font-size:.9rem;text-decoration:none}
+      .aj-pre-btn-ghost{display:inline-block;padding:11px 16px;border-radius:12px;background:#EFF6FF;color:#1D4ED8;font-weight:700;font-size:.9rem;text-decoration:none}
+      .aj-pre-subhero{background:linear-gradient(180deg,#F8FAFC 0%,#EFF6FF 100%);border-bottom:1px solid #E2E8F0;padding:42px 16px 32px}
+      .aj-pre-subhero-inner,.aj-pre-body,.aj-pre-footer-inner{max-width:1080px;margin:0 auto}
+      .aj-pre-subhero h1{font-family:Outfit,Inter,sans-serif;font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.2;margin:0 0 10px;color:#0F172A;font-weight:800}
+      .aj-pre-subhero .aj-pre-sub{font-size:1.02rem;color:#475569;margin:0}
+      .aj-pre-body{padding:32px 16px}
+      .aj-pre-card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:16px;padding:22px 24px;margin-bottom:20px}
+      .aj-pre-body h2{font-size:1.3rem;color:#17324D;margin:20px 0 10px}
+      .aj-pre-body ul{padding-left:20px;margin:10px 0}
+      .aj-pre-body li{margin-bottom:6px;color:#334155}
+      .aj-pre-body a{color:#2563EB;text-decoration:none;font-weight:600}
+      .aj-pre-body table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.92rem;background:#FFFFFF;border:1px solid #E2E8F0}
+      .aj-pre-body th,.aj-pre-body td{padding:10px 12px;border-bottom:1px solid #E2E8F0;text-align:left}
+      .aj-pre-body th{background:#F8FAFC;color:#0F172A}
+      .aj-pre-body details{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:12px 16px;margin-bottom:10px}
+      .aj-pre-footer{background:#0B162D;color:#CBD5E1;padding:28px 16px;font-size:.88rem}
+      .aj-pre-footer a{color:#93C5FD;text-decoration:none}
+    </style>
+  `;
+
+  const navHeader = `
+    <div class="aj-pre-nav-wrap">
+      <header class="aj-pre-nav">
+        <a href="/" class="aj-pre-brand" aria-label="AJ Travels Home">
+          <img src="/assets/aj-travels-logo.png" alt="AJ Travels Pune" />
+        </a>
+        <nav aria-label="Main Navigation" class="aj-pre-links">
+          <a href="/">Home</a>
+          <a href="/about-us/">About Us</a>
           <a href="/services/">Services</a>
           <a href="/vehicles/">Fleet</a>
-          <a href="/fare/">Fare Calculator</a>
-          <a href="/booking/">Book a Cab</a>
+          <a href="/fare/">Fares</a>
           <a href="/blog/">Travel Guides</a>
-          <a href="/about-us/">About Us</a>
-          <a href="/contact-us/">Contact Us</a>
+          <a href="/contact-us/">Contact</a>
         </nav>
       </header>
+    </div>
+  `;
+
+  const heroSection = isHome
+    ? `
+      <section class="aj-pre-hero-home">
+        <div class="aj-pre-hero-inner">
+          <div>
+            ${eyebrow ? `<span class="aj-pre-eyebrow">${escapeHtml(eyebrow)}</span>` : ''}
+            <h1>${escapeHtml(h1)}</h1>
+            ${subtitle ? `<p class="aj-pre-sub">${escapeHtml(subtitle)}</p>` : ''}
+            <div class="aj-pre-chips">
+              <span class="aj-pre-chip">★ 4.9 Google Rated (130+ Reviews)</span>
+              <span class="aj-pre-chip">Expressway Tolls Included</span>
+              <span class="aj-pre-chip">24/7 Doorstep Pickup</span>
+            </div>
+          </div>
+          <div class="aj-pre-cta-box">
+            <h2>Instant Intercity Cab &amp; Airport Fare Desk</h2>
+            <p>Check fixed Pune ↔ Mumbai cabs, BOM &amp; PNQ airport transfers, and outstation packages with zero advance required.</p>
+            <div class="aj-pre-btn-row">
+              <a href="/fare/" class="aj-pre-btn-primary">Check Live Fares</a>
+              <a href="/booking/" class="aj-pre-btn-ghost">Book Cab Online</a>
+              <a href="${NAP.phoneHref}" class="aj-pre-btn-ghost">Call ${escapeHtml(NAP.phoneDisplay)}</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    `
+    : `
+      <section class="aj-pre-subhero">
+        <div class="aj-pre-subhero-inner">
+          ${eyebrow ? `<p style="font-size:0.8rem;font-weight:700;color:#2563EB;text-transform:uppercase;letter-spacing:0.04em;margin:0 0 8px;">${escapeHtml(eyebrow)}</p>` : ''}
+          <h1>${escapeHtml(h1)}</h1>
+          ${subtitle ? `<p class="aj-pre-sub">${escapeHtml(subtitle)}</p>` : ''}
+        </div>
+      </section>
+    `;
+
+  return `
+    <div data-prerender-seo="true">
+      ${scopedStyles}
+      ${navHeader}
       <main>
-        ${eyebrow ? `<p style="font-size:0.875rem;font-weight:600;color:#475569;margin-bottom:8px;">${escapeHtml(eyebrow)}</p>` : ''}
-        <h1 style="font-size:2rem;line-height:1.25;margin:0 0 12px;">${escapeHtml(h1)}</h1>
-        ${subtitle ? `<p style="font-size:1.05rem;color:#334155;margin-bottom:20px;">${escapeHtml(subtitle)}</p>` : ''}
-        ${bodyHtml || ''}
-        ${renderFaqSection(faqs)}
-        <p style="margin-top:24px;">
-          <a href="/fare/" style="font-weight:600;">Check Live Intercity Cab Fares</a> |
-          <a href="/booking/" style="font-weight:600;">Book Chauffeur-Driven Cab</a> |
-          <a href="${NAP.phoneHref}">Call ${escapeHtml(NAP.phoneDisplay)}</a>
-        </p>
-        ${relatedSection}
+        ${heroSection}
+        <div class="aj-pre-body">
+          <div class="aj-pre-card">
+            ${bodyHtml || ''}
+          </div>
+          ${renderFaqSection(faqs)}
+          ${relatedSection}
+        </div>
       </main>
-      <footer style="border-top:1px solid #E2E8F0;margin-top:32px;padding-top:16px;font-size:0.9rem;color:#475569;">
-        <p><strong>${escapeHtml(NAP.name)}</strong> (${escapeHtml(NAP.legalName)})</p>
-        <p>${escapeHtml(NAP.address)}</p>
-        <p>Phone: <a href="${NAP.phoneHref}">${escapeHtml(NAP.phoneDisplay)}</a> | Secondary: ${escapeHtml(NAP.secondaryPhoneDisplay)} | Email: <a href="mailto:${NAP.email}">${escapeHtml(NAP.email)}</a> | <a href="${NAP.mapsUrl}">Google Maps Location</a></p>
-        <p><a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms &amp; Conditions</a> | <a href="/sitemap/">HTML Sitemap</a></p>
+      <footer class="aj-pre-footer">
+        <div class="aj-pre-footer-inner">
+          <p><strong>${escapeHtml(NAP.name)}</strong> (${escapeHtml(NAP.legalName)})</p>
+          <p>${escapeHtml(NAP.address)}</p>
+          <p>Phone: <a href="${NAP.phoneHref}">${escapeHtml(NAP.phoneDisplay)}</a> | Secondary: ${escapeHtml(NAP.secondaryPhoneDisplay)} | Email: <a href="mailto:${NAP.email}">${escapeHtml(NAP.email)}</a> | <a href="${NAP.mapsUrl}">Google Maps Location</a></p>
+          <p><a href="/privacy-policy/">Privacy Policy</a> | <a href="/terms/">Terms &amp; Conditions</a> | <a href="/sitemap/">HTML Sitemap</a></p>
+        </div>
       </footer>
     </div>
   `.trim();
@@ -261,7 +351,7 @@ function buildHtmlDocument(templateHtml, businessNode, pageSpec) {
     html = html.replace('</head>', `    ${extraScriptTags}\n  </head>`);
   }
 
-  const innerHtml = buildPrerenderShell(pageSpec.body);
+  const innerHtml = buildPrerenderShell({ ...pageSpec.body, routePath: pageSpec.routePath });
   html = html.replace(/<div\s+id=["']root["']><\/div>/i, `<div id="root">${innerHtml}</div>`);
 
   return html;
