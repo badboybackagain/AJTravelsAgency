@@ -4,56 +4,6 @@
 
 export const servicesData = [
   {
-    slug: 'pune-to-mumbai-cab',
-    title: 'Pune to Mumbai Cab Service',
-    badge: 'FLAGSHIP EXPRESS CORRIDOR',
-    metaTitle: 'Pune to Mumbai Cab Service | One-Way & Round-Trip - AJ Travels',
-    metaDesc: 'Book Pune to Mumbai cab service with doorstep pickup across Pune & PCMC. All-inclusive fares with toll included. Sedans, Ertiga SUV, Innova Crysta & Tempo Traveller.',
-    heroImg: '/assets/pune-to-mumbai-premium-travel-banner.webp',
-    distance: '150 km',
-    duration: '3 hrs 15 mins',
-    route: 'Mumbai-Pune Expressway (NH 48)',
-    tagline: 'Chauffeured intercity travel guide, route planning, and comfortable transfers along the Mumbai-Pune Expressway.',
-    pickupDefault: 'pune',
-    dropDefault: 'mumbai',
-    overview: 'The 150 km Pune–Mumbai corridor via the Yashwantrao Chavan Expressway (NH 48) is Western India’s most traveled intercity highway. AJ Travels provides dedicated chauffeured cab service designed for seamless city-to-city travel without the inflexibility of train timetables or crowded public transport. Whether planning an early corporate transit to Mumbai’s business districts, scheduled international flights at Chhatrapati Shivaji Maharaj International Airport (BOM), or leisure travel to South Mumbai, our chauffeured service offers scheduled pickups, dedicated luggage space, and professional highway navigation. Our experienced drivers are familiar with Expressway traffic patterns, monsoon ghat conditions, and peak congestion entry points into Mumbai.',
-    highlights: [
-      'Expressway Highway Expertise: Drivers skilled in expressway cruising, ghat safety, and safe monsoon transit.',
-      'Flexible Travel Options: Dedicated one-way drops, same-day return cabs, and multi-day round trips.',
-      'Airport Departure Support: Route scheduling planned with buffer time for international and domestic flight check-ins.',
-      'Sanitized, Air-Conditioned Comfort: Well-maintained private cabins with dual AC and ample boot capacity for luggage.',
-      'Planned Highway Refreshment Stops: Clean rest stops at verified highway food courts upon passenger request.'
-    ],
-    popularStops: [
-      'Food Mall Khalapur (KM 64) — Multi-brand food court, clean washrooms, and EV/fuel facilities',
-      'Lonavala Ghat viewpoints & Chikki outlets — Available for quick passenger stops on request',
-      'CBD Belapur & Vashi — Designated passenger drop corridors for Navi Mumbai and Thane'
-    ],
-    faqs: [
-      {
-        q: 'What is the best time of day to start a road journey from Pune to Mumbai?',
-        a: 'Early morning departures (between 5:00 AM and 7:00 AM) generally offer the smoothest journey, avoiding morning rush hour at the expressway exit tolls and Mumbai entry corridors (Vashi and Chembur). Afternoon departures after 1:00 PM also avoid peak corporate commuter traffic.'
-      },
-      {
-        q: 'How long does the journey take via the Mumbai-Pune Expressway?',
-        a: 'Under normal traffic conditions, driving time between Pune and Mumbai is approximately 3 hours to 3 hours and 30 minutes (around 150 km). Actual time may vary depending on your starting locality in Pune and final drop point in Mumbai, especially during evening peak hours.'
-      },
-      {
-        q: 'Can we stop for breakfast or tea along the Mumbai-Pune Expressway?',
-        a: 'Yes. Our chauffeurs gladly halt at designated food malls such as Khalapur Food Mall or Urse Food Plaza for refreshments and clean restroom breaks at no additional charge.'
-      },
-      {
-        q: 'Does AJ Travels offer both one-way drops and round-trip cab bookings?',
-        a: 'Yes, we provide one-way intercity cab drops as well as same-day and multi-day round-trip bookings with transparent pricing and driver allowances clearly outlined.'
-      }
-    ],
-    contextualLink: {
-      text: 'Need an instant one-way rate card with vehicle selection and direct online reservation?',
-      url: '/pune-to-mumbai-taxi',
-      linkText: 'Check our Pune to Mumbai Taxi Fare & Vehicle Options'
-    }
-  },
-  {
     slug: 'pune-to-mumbai-taxi',
     title: 'Pune to Mumbai Taxi Service',
     badge: 'HIGH-INTENT EXPRESS ROUTE',
@@ -98,9 +48,9 @@ export const servicesData = [
       }
     ],
     contextualLink: {
-      text: 'Looking for in-depth corridor travel advice, highway route tips, and planning guidelines?',
-      url: '/services/pune-to-mumbai-cab',
-      linkText: 'Explore our Pune to Mumbai Cab Service Guide'
+      text: 'Looking for expressway food stops, optimal departure times, and ghat safety tips?',
+      url: '/pune-to-mumbai-taxi-guide/',
+      linkText: 'Read our Pune to Mumbai Expressway Travel Guide'
     }
   },
   {
@@ -148,59 +98,9 @@ export const servicesData = [
       }
     ],
     contextualLink: {
-      text: 'Need comprehensive planning guidance for your return journey or multi-stop travel to Pune?',
-      url: '/services/mumbai-to-pune-cab',
-      linkText: 'Read our Mumbai to Pune Return Cab Service Guide'
-    }
-  },
-  {
-    slug: 'mumbai-to-pune-cab',
-    title: 'Mumbai to Pune Return Cab Service',
-    badge: 'AIRPORT & CITY EXPRESS',
-    metaTitle: 'Mumbai to Pune Cab Service | BOM Airport & City Taxi - AJ Travels',
-    metaDesc: 'Reliable Mumbai to Pune cab service with direct terminal pickup from Mumbai Airport (BOM T1 & T2), BKC, and Western Suburbs to all Pune & PCMC destinations.',
-    heroImg: '/assets/pune-mumbai-travel-banner.webp',
-    distance: '150 km',
-    duration: '3 hrs 15 mins',
-    route: 'Mumbai-Pune Expressway (NH 48)',
-    tagline: 'Chauffeured return cab service, highway travel planning, and smooth intercity transport from Mumbai to Pune.',
-    pickupDefault: 'mumbai',
-    dropDefault: 'pune',
-    overview: 'Returning to Pune after corporate assignments, leisure stays, or international travel through Mumbai? AJ Travels operates dedicated chauffeured return cab services connecting all Mumbai zones to Pune. Navigating out of Mumbai through the Eastern Freeway and Chembur onto the Expressway requires route familiarity and timing. Our professional highway drivers manage Mumbai traffic transitions effortlessly, giving you a relaxing space to rest, catch up on work, or travel comfortably with family. We cater to corporate transfers from BKC and Lower Parel, family pickups from suburban residences, and airport connections with ample boot space for check-in baggage.',
-    highlights: [
-      'Citywide Mumbai Pickup Coverage: Timely pickup from South Mumbai hotels, BKC offices, and suburban residences.',
-      'Luggage-Friendly Vehicles: Generous trunk space accommodating international check-in bags and family luggage.',
-      'Bhor Ghat Ascent Safety: Highway-tested vehicles and drivers experienced with ghat weather and traffic management.',
-      'Comfort-First Cabins: Reclining seating, air conditioning, and quiet cabin environment for post-travel relaxation.',
-      'Round-the-Clock Dispatch: Flexible departure scheduling accommodating early morning or late night travel.'
-    ],
-    popularStops: [
-      'Chembur / Vashi Highway Junctions — Smooth transition onto the Sion-Panvel Expressway',
-      'Urse Food Court — Clean highway rest area just after the expressway tolls',
-      'Somatne & Dehu Road Junction — Convenient northern bypass for PCMC travelers'
-    ],
-    faqs: [
-      {
-        q: 'How do I plan my departure time from Mumbai to avoid traffic bottlenecks?',
-        a: 'Leaving Mumbai either before 7:30 AM or between 1:00 PM and 4:00 PM helps avoid heavy city traffic on the Sion-Panvel Expressway and Vashi bridge. During evening rush hours (5:30 PM to 8:30 PM), travel times within Mumbai city limits can add 30 to 45 minutes.'
-      },
-      {
-        q: 'Can the cab pick up passengers from both BKC and Mumbai Airport on the same trip?',
-        a: 'Yes, multi-stop pickups within Mumbai can be arranged prior to departure. Simply inform our dispatch desk when requesting your quote so your route is planned smoothly.'
-      },
-      {
-        q: 'What vehicle type is recommended for 4 passengers with international luggage?',
-        a: 'For 4 passengers traveling with large international luggage bags (2 check-in bags per person), we recommend our 6-seater Maruti Ertiga or luxury Toyota Innova Crysta, which offer foldable third-row seating to expand luggage capacity.'
-      },
-      {
-        q: 'Are one-way cab bookings confirmed in advance with driver details?',
-        a: 'Yes. Once your booking is confirmed, driver and vehicle details are shared well ahead of your scheduled pickup time for smooth coordination.'
-      }
-    ],
-    contextualLink: {
-      text: 'Looking for immediate one-way taxi fares, vehicle options, and quick online booking?',
-      url: '/mumbai-to-pune-taxi',
-      linkText: 'Check our Mumbai to Pune Taxi Rates & Instant Booking'
+      text: 'Flying into Chhatrapati Shivaji Maharaj International Airport (BOM) or Pune Airport (PNQ)?',
+      url: '/services/airport-transfers/',
+      linkText: 'Explore Flight-Tracked Airport Transfers (BOM & PNQ)'
     }
   },
   {

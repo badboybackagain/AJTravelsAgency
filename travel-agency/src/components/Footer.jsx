@@ -75,8 +75,8 @@ export const Footer = () => {
           <div className="footer-links-col">
             <h4 className="footer-col-title">Our Corridors</h4>
             <ul className="footer-links-list">
-              <li><Link to="/services/pune-to-mumbai-cab">Pune to Mumbai Cab</Link></li>
-              <li><Link to="/services/mumbai-to-pune-cab">Mumbai to Pune Cab</Link></li>
+              <li><Link to="/pune-to-mumbai-taxi/">Pune to Mumbai Taxi</Link></li>
+              <li><Link to="/mumbai-to-pune-taxi/">Mumbai to Pune Taxi</Link></li>
               <li><Link to="/services/airport-transfers">Airport Transfers (BOM / PNQ)</Link></li>
               <li><Link to="/services/outstation-cabs">Outstation Travel</Link></li>
               <li><Link to="/services/corporate-car-rental">Corporate Car Rental</Link></li>

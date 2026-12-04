@@ -59,8 +59,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -132,8 +132,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -205,8 +205,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -279,8 +279,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -352,8 +352,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -425,8 +425,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -498,8 +498,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -571,8 +571,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -644,8 +644,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -717,8 +717,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -790,8 +790,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -863,8 +863,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -936,8 +936,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1009,8 +1009,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1082,8 +1082,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1155,8 +1155,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1228,8 +1228,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1244,79 +1244,6 @@ export const livePagesContent = {
       "tripType": "ONE_WAY",
       "pickupId": "pune",
       "dropId": "matheran",
-      "category": "SEDAN"
-    }
-  },
-  "pune-to-mumbai-pickup-and-drop-cab-service": {
-    "slug": "pune-to-mumbai-pickup-and-drop-cab-service",
-    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-pickup-and-drop-cab-service/",
-    "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
-    "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
-    "category": "Pickup & Drop Corridors",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-20",
-    "readTime": "5 min read",
-    "heroImg": "/assets/pune-to-mumbai-premium-travel-banner.webp",
-    "summary": "Direct doorstep cab service from Pune to Mumbai. Clean sedans, SUVs, and Tempo Travellers with all expressway tolls included and verified chauffeurs.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Travel seamlessly between Pune and Mumbai with AJ Travels dedicated chauffeured cab service. Avoid crowded public buses, train waitlists, and the exhaustion of driving through steep highway ghats. We provide door-to-door pickup across Pune and PCMC with guaranteed punctual departures."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Service Highlights: Pune to Mumbai"
-      },
-      {
-        "type": "points",
-        "title": "Corridor Features:",
-        "items": [
-          "100% Private Cab: Dedicated sanitized vehicle reserved exclusively for you and your family.",
-          "All-Inclusive Pricing: Highway tolls, state taxes, and driver allowances included with zero surprises.",
-          "Versatile Fleet Options: AC Sedans (Dzire), 6-seater SUVs (Ertiga), Innova Crysta, and 13-20 Seater Tempo Travellers.",
-          "Experienced Highway Chauffeur: Trained in safe expressway driving, ghat navigation, and defensive techniques."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel Guidance & Highway Route"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our vehicles are maintained to the highest mechanical standards to ensure smooth performance along Maharashtra's arterial highways and Western Ghat corridors. Enjoy convenient en-route refreshment breaks at hygienic food plazas upon request."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the estimated driving time from Pune to Mumbai?",
-        "a": "Travel time typically depends on traffic and route conditions, but our experienced drivers choose the optimal highway corridors to ensure safe, punctual arrival."
-      },
-      {
-        "q": "Are highway toll taxes included in the fare for Mumbai?",
-        "a": "Yes, AJ Travels quotes feature 100% transparent pricing where expressway toll plaza charges and driver allowances are fully accounted for."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
       "category": "SEDAN"
     }
   },
@@ -1374,8 +1301,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1447,8 +1374,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1520,8 +1447,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1593,8 +1520,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1666,8 +1593,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1739,8 +1666,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1812,8 +1739,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1885,8 +1812,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -1958,8 +1885,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2031,8 +1958,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2104,8 +2031,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2177,8 +2104,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2250,8 +2177,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2323,8 +2250,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2396,8 +2323,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2469,8 +2396,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2542,8 +2469,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2615,8 +2542,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2689,8 +2616,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2763,8 +2690,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2837,8 +2764,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2911,8 +2838,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -2985,8 +2912,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3059,8 +2986,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3133,8 +3060,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3207,8 +3134,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3281,8 +3208,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3354,8 +3281,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3427,8 +3354,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3500,8 +3427,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3573,8 +3500,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3646,8 +3573,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3719,8 +3646,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3792,8 +3719,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3865,8 +3792,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -3938,8 +3865,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4011,8 +3938,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4084,8 +4011,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4157,8 +4084,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4230,8 +4157,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4631,8 +4558,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4704,8 +4631,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4777,8 +4704,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4851,8 +4778,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4924,8 +4851,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -4997,8 +4924,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5070,8 +4997,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5144,8 +5071,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5217,8 +5144,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5290,8 +5217,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5363,8 +5290,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5436,8 +5363,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5509,8 +5436,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5583,8 +5510,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5656,8 +5583,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5729,8 +5656,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5803,8 +5730,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5876,8 +5803,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -5949,8 +5876,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6022,8 +5949,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6095,8 +6022,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6111,79 +6038,6 @@ export const livePagesContent = {
       "tripType": "LOCAL",
       "pickupId": "pune",
       "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "pune-to-mumbai-one-way-cab": {
-    "slug": "pune-to-mumbai-one-way-cab",
-    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-one-way-cab/",
-    "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
-    "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
-    "category": "Pickup & Drop Corridors",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2026-08-21",
-    "readTime": "5 min read",
-    "heroImg": "/assets/pune-to-mumbai-premium-travel-banner.webp",
-    "summary": "Direct doorstep cab service from Pune to Mumbai. Clean sedans, SUVs, and Tempo Travellers with all expressway tolls included and verified chauffeurs.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Travel seamlessly between Pune and Mumbai with AJ Travels dedicated chauffeured cab service. Avoid crowded public buses, train waitlists, and the exhaustion of driving through steep highway ghats. We provide door-to-door pickup across Pune and PCMC with guaranteed punctual departures."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Service Highlights: Pune to Mumbai"
-      },
-      {
-        "type": "points",
-        "title": "Corridor Features:",
-        "items": [
-          "100% Private Cab: Dedicated sanitized vehicle reserved exclusively for you and your family.",
-          "All-Inclusive Pricing: Highway tolls, state taxes, and driver allowances included with zero surprises.",
-          "Versatile Fleet Options: AC Sedans (Dzire), 6-seater SUVs (Ertiga), Innova Crysta, and 13-20 Seater Tempo Travellers.",
-          "Experienced Highway Chauffeur: Trained in safe expressway driving, ghat navigation, and defensive techniques."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel Guidance & Highway Route"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our vehicles are maintained to the highest mechanical standards to ensure smooth performance along Maharashtra's arterial highways and Western Ghat corridors. Enjoy convenient en-route refreshment breaks at hygienic food plazas upon request."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the estimated driving time from Pune to Mumbai?",
-        "a": "Travel time typically depends on traffic and route conditions, but our experienced drivers choose the optimal highway corridors to ensure safe, punctual arrival."
-      },
-      {
-        "q": "Are highway toll taxes included in the fare for Mumbai?",
-        "a": "Yes, AJ Travels quotes feature 100% transparent pricing where expressway toll plaza charges and driver allowances are fully accounted for."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
       "category": "SEDAN"
     }
   },
@@ -6241,8 +6095,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6316,8 +6170,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6332,79 +6186,6 @@ export const livePagesContent = {
       "tripType": "OUTSTATION",
       "pickupId": "pune",
       "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "pune-to-mumbai-taxi-guide": {
-    "slug": "pune-to-mumbai-taxi-guide",
-    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-taxi-guide/",
-    "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
-    "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
-    "category": "Pickup & Drop Corridors",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2026-04-08",
-    "readTime": "5 min read",
-    "heroImg": "/assets/pune-to-mumbai-premium-travel-banner.webp",
-    "summary": "Direct doorstep cab service from Pune to Mumbai. Clean sedans, SUVs, and Tempo Travellers with all expressway tolls included and verified chauffeurs.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Travel seamlessly between Pune and Mumbai with AJ Travels dedicated chauffeured cab service. Avoid crowded public buses, train waitlists, and the exhaustion of driving through steep highway ghats. We provide door-to-door pickup across Pune and PCMC with guaranteed punctual departures."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Service Highlights: Pune to Mumbai"
-      },
-      {
-        "type": "points",
-        "title": "Corridor Features:",
-        "items": [
-          "100% Private Cab: Dedicated sanitized vehicle reserved exclusively for you and your family.",
-          "All-Inclusive Pricing: Highway tolls, state taxes, and driver allowances included with zero surprises.",
-          "Versatile Fleet Options: AC Sedans (Dzire), 6-seater SUVs (Ertiga), Innova Crysta, and 13-20 Seater Tempo Travellers.",
-          "Experienced Highway Chauffeur: Trained in safe expressway driving, ghat navigation, and defensive techniques."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel Guidance & Highway Route"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our vehicles are maintained to the highest mechanical standards to ensure smooth performance along Maharashtra's arterial highways and Western Ghat corridors. Enjoy convenient en-route refreshment breaks at hygienic food plazas upon request."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the estimated driving time from Pune to Mumbai?",
-        "a": "Travel time typically depends on traffic and route conditions, but our experienced drivers choose the optimal highway corridors to ensure safe, punctual arrival."
-      },
-      {
-        "q": "Are highway toll taxes included in the fare for Mumbai?",
-        "a": "Yes, AJ Travels quotes feature 100% transparent pricing where expressway toll plaza charges and driver allowances are fully accounted for."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
       "category": "SEDAN"
     }
   },
@@ -6462,8 +6243,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6535,8 +6316,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6608,8 +6389,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6683,8 +6464,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6756,8 +6537,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6829,8 +6610,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6902,8 +6683,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -6976,8 +6757,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7049,8 +6830,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7122,8 +6903,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7195,8 +6976,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7268,8 +7049,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7341,8 +7122,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7414,8 +7195,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7487,8 +7268,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7560,8 +7341,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7633,8 +7414,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7706,8 +7487,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7779,8 +7560,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7852,8 +7633,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7925,8 +7706,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -7998,8 +7779,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8071,8 +7852,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8146,8 +7927,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8220,8 +8001,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8293,8 +8074,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8312,119 +8093,46 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "pune-to-mumbai-the-best-cab-service-for-your-journey": {
-    "slug": "pune-to-mumbai-the-best-cab-service-for-your-journey",
-    "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mumbai-the-best-cab-service-for-your-journey/",
-    "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
-    "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
-    "category": "Pickup & Drop Corridors",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-07-24",
-    "readTime": "5 min read",
-    "heroImg": "/assets/pune-to-mumbai-premium-travel-banner.webp",
-    "summary": "Direct doorstep cab service from Pune to Mumbai. Clean sedans, SUVs, and Tempo Travellers with all expressway tolls included and verified chauffeurs.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Travel seamlessly between Pune and Mumbai with AJ Travels dedicated chauffeured cab service. Avoid crowded public buses, train waitlists, and the exhaustion of driving through steep highway ghats. We provide door-to-door pickup across Pune and PCMC with guaranteed punctual departures."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Service Highlights: Pune to Mumbai"
-      },
-      {
-        "type": "points",
-        "title": "Corridor Features:",
-        "items": [
-          "100% Private Cab: Dedicated sanitized vehicle reserved exclusively for you and your family.",
-          "All-Inclusive Pricing: Highway tolls, state taxes, and driver allowances included with zero surprises.",
-          "Versatile Fleet Options: AC Sedans (Dzire), 6-seater SUVs (Ertiga), Innova Crysta, and 13-20 Seater Tempo Travellers.",
-          "Experienced Highway Chauffeur: Trained in safe expressway driving, ghat navigation, and defensive techniques."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel Guidance & Highway Route"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our vehicles are maintained to the highest mechanical standards to ensure smooth performance along Maharashtra's arterial highways and Western Ghat corridors. Enjoy convenient en-route refreshment breaks at hygienic food plazas upon request."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the estimated driving time from Pune to Mumbai?",
-        "a": "Travel time typically depends on traffic and route conditions, but our experienced drivers choose the optimal highway corridors to ensure safe, punctual arrival."
-      },
-      {
-        "q": "Are highway toll taxes included in the fare for Mumbai?",
-        "a": "Yes, AJ Travels quotes feature 100% transparent pricing where expressway toll plaza charges and driver allowances are fully accounted for."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
-      "category": "SEDAN"
-    }
-  },
   "why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels": {
     "slug": "why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels",
     "canonicalUrl": "https://www.ajtravelspune.com/why-you-should-hire-aj-travels-for-your-pune-to-mumbai-travels/",
-    "h1": "Pune to Mumbai Cab Service: Express Pickup & Drop",
-    "metaTitle": "Pune to Mumbai Cab Service | Expressway Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab from Pune to Mumbai via Mumbai-Pune Expressway. Transparent flat rates with tolls included. Swift Dzire, Ertiga SUV, and Innova Crysta.",
-    "category": "Pickup & Drop Corridors",
+    "h1": "Why Book AJ Travels for Your Pune to Mumbai Expressway Trip",
+    "metaTitle": "Why Choose AJ Travels for Pune to Mumbai | Travel Guide",
+    "metaDesc": "Compare highway safety, all-inclusive toll billing, luggage space, and verified chauffeurs when choosing a Pune to Mumbai cab with AJ Travels.",
+    "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-14",
-    "readTime": "5 min read",
+    "readTime": "4 min read",
     "heroImg": "/assets/pune-to-mumbai-premium-travel-banner.webp",
-    "summary": "Direct doorstep cab service from Pune to Mumbai. Clean sedans, SUVs, and Tempo Travellers with all expressway tolls included and verified chauffeurs.",
+    "summary": "Key operational, safety, and transparent pricing advantages that separate a verified intercity fleet from unverified aggregators on the Pune–Mumbai Expressway.",
     "content": [
       {
         "type": "intro",
-        "text": "Travel seamlessly between Pune and Mumbai with AJ Travels dedicated chauffeured cab service. Avoid crowded public buses, train waitlists, and the exhaustion of driving through steep highway ghats. We provide door-to-door pickup across Pune and PCMC with guaranteed punctual departures."
+        "text": "Choosing the right intercity transport between Pune and Mumbai goes well beyond the headline base rate. Airport flights, tight corporate schedules in BKC, and monsoon crossings through the Bhor Ghat demand predictable driver dispatch, well-maintained vehicles, and clear upfront toll billing."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Service Highlights: Pune to Mumbai"
-      },
-      {
-        "type": "points",
-        "title": "Corridor Features:",
-        "items": [
-          "100% Private Cab: Dedicated sanitized vehicle reserved exclusively for you and your family.",
-          "All-Inclusive Pricing: Highway tolls, state taxes, and driver allowances included with zero surprises.",
-          "Versatile Fleet Options: AC Sedans (Dzire), 6-seater SUVs (Ertiga), Innova Crysta, and 13-20 Seater Tempo Travellers.",
-          "Experienced Highway Chauffeur: Trained in safe expressway driving, ghat navigation, and defensive techniques."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel Guidance & Highway Route"
+        "title": "1. Zero Surge Pricing & Clear Expressway Toll Inclusion"
       },
       {
         "type": "paragraph",
-        "text": "Our vehicles are maintained to the highest mechanical standards to ensure smooth performance along Maharashtra's arterial highways and Western Ghat corridors. Enjoy convenient en-route refreshment breaks at hygienic food plazas upon request."
+        "text": "Many app aggregators apply surge multipliers during early morning airport slots, weekend peaks, or rainy evenings while tacking on tolls and waiting surcharges later. Every one-way fare on AJ Travels covers the Mumbai–Pune Expressway toll charges cleanly upfront."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "title": "2. Dedicated Highway Chauffeurs & Commercial Fleet Standards"
+      },
+      {
+        "type": "points",
+        "title": "What Every Booking Includes:",
+        "items": [
+          "Highway-experienced drivers familiar with expressway lanes, Khandala ghat fog/rain driving, and Mumbai entry bottlenecks.",
+          "Flight-tracked pickups aligned with CSMIA Mumbai (BOM Terminal 1 & 2) arrivals and departures.",
+          "Sanitized commercial-permit vehicles inspected across sedans (Dzire/Etios), Ertiga/Carens 6-seaters, and Innova Crysta.",
+          "24/7 direct dispatch support over phone and WhatsApp (+91 7447443536)."
+        ]
       }
     ],
     "faqs": [
@@ -8439,16 +8147,20 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service (Fares & Booking)",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
+        "title": "Mumbai to Pune Return Taxi Service",
+        "url": "/mumbai-to-pune-taxi/"
       },
       {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
+        "title": "Pune to Mumbai Expressway Travel Guide",
+        "url": "/pune-to-mumbai-taxi-guide/"
+      },
+      {
+        "title": "Check Live Fare Calculator",
+        "url": "/fare/"
       }
     ],
     "bookingDefaults": {
@@ -8512,8 +8224,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8585,8 +8297,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8658,8 +8370,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8731,8 +8443,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8804,8 +8516,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8878,8 +8590,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -8951,8 +8663,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -9025,8 +8737,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -9098,8 +8810,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -9171,8 +8883,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",
@@ -9244,8 +8956,8 @@ export const livePagesContent = {
     ],
     "relatedLinks": [
       {
-        "title": "Pune to Mumbai Cab Service",
-        "url": "/pune-to-mumbai-one-way-cab/"
+        "title": "Pune to Mumbai Taxi Service",
+        "url": "/pune-to-mumbai-taxi/"
       },
       {
         "title": "Tempo Traveller on Rent in Pune",

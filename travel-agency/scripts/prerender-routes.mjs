@@ -317,6 +317,13 @@ function createBlogPageSpec(post, routePath = `/${post.slug}/`) {
       subtitle: post.summary,
       bodyHtml: renderContentBlocks(post.content),
       faqs: post.faqs || [],
+      relatedLinks:
+        post.slug.includes('pune-to-mumbai') || post.slug.includes('pune-airport')
+          ? [
+              { title: 'Pune to Mumbai Taxi Service', slug: 'pune-to-mumbai-taxi' },
+              { title: 'Mumbai to Pune Taxi Service', slug: 'mumbai-to-pune-taxi' },
+            ]
+          : [],
     },
   };
 }
@@ -614,9 +621,6 @@ function collectRoutes() {
     };
 
     addRoute(canonicalPath, spec);
-    if (isRootTaxi) {
-      addRoute(`/services/${service.slug}/`, spec);
-    }
   }
 
   // 4. Vehicles (/vehicles/<slug>/)

@@ -151,7 +151,7 @@ export const homepageContent = {
         desc: "Maharashtra's busiest travel corridor. Enjoy smooth, stress-free travel via the Mumbai-Pune Expressway with doorstep pickup in Hinjawadi, Baner, Kothrud, or Viman Nagar straight to your Mumbai destination or airport departure terminal.",
         popularRoute: "Pune City / Airport → Mumbai (BKC / Airport / South Mumbai)",
         estTime: "3 Hours 15 Mins",
-        url: "/pune-to-mumbai-one-way-cab/",
+        url: "/pune-to-mumbai-taxi/",
         pickupKey: "pune",
         dropKey: "mumbai"
       }
@@ -186,7 +186,7 @@ export const homepageContent = {
               "Doorstep Pickup Across Pune & PCMC",
               "Clean AC Sedan with Professional Chauffeur"
             ],
-            link: "/pune-to-mumbai-one-way-cab/"
+            link: "/pune-to-mumbai-taxi/"
           },
           {
             from: "PUNE",
@@ -246,7 +246,7 @@ export const homepageContent = {
               "Doorstep Pickup & Luggage Loading Assist",
               "All Mumbai Expressway Tolls Included"
             ],
-            link: "/pune-to-mumbai-airport-cab/"
+            link: "/services/airport-transfers/"
           },
           {
             from: "PUNE",
@@ -366,7 +366,7 @@ export const homepageContent = {
       ],
       ctaText: "CALCULATE EXPRESS FARE",
       ctaUrl: "/fare?tripType=ONE_WAY&pickupId=pune&dropId=mumbai&pickupName=Pune+(All+Areas)&dropName=Mumbai+(All+Areas)",
-      articleUrl: "/pune-to-mumbai-one-way-cab/"
+      articleUrl: "/pune-to-mumbai-taxi-guide/"
     },
     outstationHolidays: {
       id: "outstation-holidays",

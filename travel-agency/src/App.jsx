@@ -295,6 +295,16 @@ function App() {
           <Route path="/pune-to-mumbai-taxi" element={<ServiceDetailPage />} />
           <Route path="/mumbai-to-pune-taxi" element={<ServiceDetailPage />} />
 
+          {/* Step 6 Canonical Consolidation Redirects (Issue 3.1) */}
+          <Route path="/services/pune-to-mumbai-cab" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/services/pune-to-mumbai-taxi" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/pune-to-mumbai-one-way-cab" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/blog/pune-to-mumbai-one-way-cab" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/pune-to-mumbai-pickup-and-drop-cab-service" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/pune-to-mumbai-the-best-cab-service-for-your-journey" element={<Navigate to="/pune-to-mumbai-taxi/" replace />} />
+          <Route path="/services/mumbai-to-pune-cab" element={<Navigate to="/mumbai-to-pune-taxi/" replace />} />
+          <Route path="/services/mumbai-to-pune-taxi" element={<Navigate to="/mumbai-to-pune-taxi/" replace />} />
+
           {/* Specialized Services & Corridors Architecture */}
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />

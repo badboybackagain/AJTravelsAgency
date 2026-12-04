@@ -136,7 +136,12 @@ export function getSitemapSections() {
   const coreServices = [
     getItem('/services/', '', 'Our Services Overview', 'Core Services'),
     ...servicesData.map(s =>
-      getItem('/services/' + s.slug + '/', s.slug, s.title, 'Core Services')
+      getItem(
+        s.slug.endsWith('-taxi') ? '/' + s.slug + '/' : '/services/' + s.slug + '/',
+        s.slug,
+        s.title,
+        'Core Services'
+      )
     )
   ].filter(Boolean);
 

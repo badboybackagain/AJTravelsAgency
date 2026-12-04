@@ -561,6 +561,13 @@ export function BlogPostPage({ isRootFallback = false }) {
                   <h3>Planning a Trip on this Corridor?</h3>
                   <p>Check transparent vehicle rates with all expressway tolls included. Pay only what you see.</p>
                   <div className="cta-fleet-links">
+                    {isPuneMumbaiCorridor && (
+                      <>
+                        <span>Corridors: </span>
+                        <Link to="/pune-to-mumbai-taxi/">Pune to Mumbai Taxi</Link> •{' '}
+                        <Link to="/mumbai-to-pune-taxi/">Mumbai to Pune Taxi</Link> •{' '}
+                      </>
+                    )}
                     <span>Recommended: </span>
                     <Link to="/vehicles/sedan">Sedan (Dzire)</Link> • 
                     <Link to="/vehicles/ertiga-suv">6-Seater SUV</Link> • 

@@ -5,110 +5,6 @@
 
 export const blogPosts = [
   {
-    slug: 'pune-to-mumbai-one-way-cab',
-    title: 'Pune to Mumbai One-Way Cab: Complete Travel Guide & Fares (2026)',
-    metaTitle: 'Pune to Mumbai One-Way Cab | Rates, Routes & Booking - AJ Travels',
-    metaDesc: 'Looking for a reliable Pune to Mumbai one-way cab? Discover transparent fares with tolls included, door-to-door pickup, travel times via expressway, and easy online booking.',
-    category: 'Pune-Mumbai Routes',
-    categorySlug: 'pune-mumbai',
-    author: 'AJ Travels Editorial Team',
-    publishedDate: 'March 15, 2026',
-    readTime: '6 min read',
-    featuredImage: '/assets/pune-to-mumbai-premium-travel-banner.webp',
-    summary: 'A complete guide to booking private one-way cabs between Pune and Mumbai. Learn about expressway toll policies, luggage capacities, travel times, and how to avoid hidden charges.',
-    pickupDefault: 'pune',
-    dropDefault: 'mumbai',
-    content: [
-      {
-        type: 'intro',
-        text: 'Traveling from Pune to Mumbai is one of the busiest and most frequent intercity journeys in Western India. Whether you are catching an international flight from Mumbai Terminal 2, attending corporate meetings in Bandra-Kurla Complex (BKC), or visiting family, booking a dedicated one-way private cab offers unmatched convenience, flexibility, and privacy compared to shared transport or scheduled trains.'
-      },
-      {
-        type: 'heading',
-        level: 2,
-        title: 'Why Choose a Dedicated One-Way Cab Over Shared Cabs or Trains?'
-      },
-      {
-        type: 'paragraph',
-        text: 'Unlike shared taxis where you must wait for other passengers and endure multiple drop-offs across congested city junctions, a dedicated private one-way cab gives you complete control over your schedule. Your chauffeur arrives directly at your doorstep in Pune—whether in Hinjawadi, Wakad, Kothrud, Viman Nagar, or Hadapsar—and takes you straight to your destination in Mumbai.'
-      },
-      {
-        type: 'points',
-        title: 'Key Advantages of AJ Travels One-Way Cab Service:',
-        items: [
-          '100% Doorstep Pickup & Drop: No navigating crowded railway platforms or lugging heavy suitcases across footbridges.',
-          'All-Inclusive Fixed Pricing: Transparent fares that include all expressway toll plaza charges, driver allowances, and state taxes.',
-          'Zero Return Fare Penalty: Pay only for the distance you travel—never pay for the vehicle’s return journey.',
-          'Flight-Tracked Airport Transfers: Reliable 24/7 service ensuring you reach Chhatrapati Shivaji Maharaj International Airport (BOM) well ahead of your departure gate check-in.',
-          'Sanitized, Air-Conditioned Fleet: Dedicated private sedans, family SUVs, and executive cars maintained to the highest hygiene standards.'
-        ]
-      },
-      {
-        type: 'heading',
-        level: 2,
-        title: 'Pune to Mumbai Route, Expressway Tolls & Travel Times'
-      },
-      {
-        type: 'paragraph',
-        text: 'The standard route follows the Yashwantrao Chavan Mumbai–Pune Expressway (NH 48), spanning approximately 150 km to 170 km depending on your exact origin and destination. Typical drive times range from 3 to 3.5 hours during normal traffic flow.'
-      },
-      {
-        type: 'table',
-        headers: ['Origin (Pune)', 'Destination (Mumbai)', 'Est. Distance', 'Average Travel Time'],
-        rows: [
-          ['Hinjawadi Infotech Park', 'Bandra Kurla Complex (BKC)', '142 km', '3 hrs 10 mins'],
-          ['Wakad / Baner', 'Mumbai Airport (BOM T2)', '148 km', '3 hrs 15 mins'],
-          ['Kothrud / Deccan', 'South Mumbai (Marine Drive / Fort)', '162 km', '3 hrs 45 mins'],
-          ['Viman Nagar / Kharadi', 'Andheri / Powai', '168 km', '3 hrs 40 mins'],
-          ['Pune Railway Station', 'Dadar / Lower Parel', '155 km', '3 hrs 30 mins']
-        ]
-      },
-      {
-        type: 'heading',
-        level: 2,
-        title: 'Vehicle Options for Pune–Mumbai One-Way Travel'
-      },
-      {
-        type: 'paragraph',
-        text: 'Depending on your party size and luggage requirements, AJ Travels offers tailored vehicles:'
-      },
-      {
-        type: 'points',
-        title: 'Choose the Right Vehicle:',
-        items: [
-          'Sedan (Swift Dzire / Toyota Etios / Honda Amaze): Perfect for 1 to 4 passengers with up to 2 medium suitcases and hand bags. Highly economical for solo executives and couples.',
-          'Spacious SUV (Maruti Ertiga / Kia Carens): Seats 4 to 6 passengers comfortably with dual AC blowers and generous luggage room for airport journeys.',
-          'Executive Luxury (Toyota Innova Crysta): The gold standard for business delegations and long-distance comfort, offering plush captain seats and extra legroom.',
-          'Group Tempo Traveller (13, 17 & 20 Seaters): The premier option for wedding parties, extended family tours, and corporate outings.'
-        ]
-      },
-      {
-        type: 'heading',
-        level: 2,
-        title: 'Important Travel Tips for the Mumbai–Pune Expressway'
-      },
-      {
-        type: 'paragraph',
-        text: 'To ensure a smooth journey, keep these recommendations in mind: Plan early morning departures (between 5:00 AM and 7:00 AM) if traveling on Monday mornings or preceding holiday long weekends to bypass Ghat section bottlenecks near Khandala. Always schedule at least 4.5 hours of buffer when heading to Mumbai Airport for international flights.'
-      }
-    ],
-    faqs: [
-      {
-        q: 'Are expressway toll charges included in the Pune to Mumbai one-way fare?',
-        a: 'Yes, with AJ Travels, all one-way fixed fares explicitly include Mumbai–Pune Expressway toll charges. You will never encounter hidden surcharges on arrival.'
-      },
-      {
-        q: 'Can I request multiple pickups or drop-offs in Pune or Mumbai?',
-        a: 'Yes. While standard bookings cover point-to-point service, additional pickups or drop-offs along the route can easily be accommodated with advance notice for a nominal distance supplement.'
-      },
-      {
-        q: 'How far in advance should I book my one-way cab?',
-        a: 'While we dispatch cars with as little as 60 to 90 minutes notice across key Pune hubs, advance reservations 24 hours prior are recommended for airport flights and weekend travel.'
-      }
-    ],
-    relatedPosts: ['pune-to-mumbai-taxi-guide', 'pune-airport-pickup-drop-guide', 'tempo-traveller-on-rent-in-pune']
-  },
-  {
     slug: 'pune-to-mumbai-taxi-guide',
     title: 'Pune to Mumbai Taxi Guide: Routes, Expressway Tips & Travel Times',
     metaTitle: 'Pune to Mumbai Taxi Guide | Expressway Advice & Fares - AJ Travels',
@@ -174,7 +70,7 @@ export const blogPosts = [
         a: 'Absolutely. All private taxi bookings allow passengers to pause at designated Food Malls on the expressway for refreshments at your leisure.'
       }
     ],
-    relatedPosts: ['pune-to-mumbai-one-way-cab', 'best-weekend-getaways-from-pune', 'car-rental-in-pune-with-driver']
+    relatedPosts: ['pune-airport-pickup-drop-guide', 'best-weekend-getaways-from-pune', 'car-rental-in-pune-with-driver']
   },
   {
     slug: 'tempo-traveller-on-rent-in-pune',
@@ -305,7 +201,7 @@ export const blogPosts = [
         a: 'Yes, our round-trip packages allow you to keep the car and chauffeur with you in Mumbai for meetings or shopping, returning to Pune that evening.'
       }
     ],
-    relatedPosts: ['tempo-traveller-on-rent-in-pune', 'pune-to-mumbai-one-way-cab', 'how-to-choose-the-best-outstation-cab-service-in-pune']
+    relatedPosts: ['tempo-traveller-on-rent-in-pune', 'pune-to-mumbai-taxi-guide', 'how-to-choose-the-best-outstation-cab-service-in-pune']
   },
   {
     slug: 'best-weekend-getaways-from-pune',
@@ -424,7 +320,7 @@ export const blogPosts = [
         a: 'Standard drop-offs at the departure ramps have zero parking fees. For terminal arrival pickups, standard airport parking receipts are billed at actuals.'
       }
     ],
-    relatedPosts: ['pune-to-mumbai-one-way-cab', 'pune-to-mumbai-taxi-guide', 'car-rental-in-pune-with-driver']
+    relatedPosts: ['pune-to-mumbai-taxi-guide', 'car-rental-in-pune-with-driver']
   },
   {
     slug: 'pune-to-mahabaleshwar-cab',
@@ -505,7 +401,7 @@ export const blogPosts = [
         a: 'Unverified operators often operate as commission brokers with zero fleet accountability, leading to sudden vehicle swaps or driver no-shows.'
       }
     ],
-    relatedPosts: ['pune-to-mumbai-one-way-cab', 'car-rental-in-pune-with-driver', 'tempo-traveller-on-rent-in-pune']
+    relatedPosts: ['pune-to-mumbai-taxi-guide', 'car-rental-in-pune-with-driver', 'tempo-traveller-on-rent-in-pune']
   },
   {
     id: 9,

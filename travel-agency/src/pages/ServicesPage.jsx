@@ -78,7 +78,9 @@ export function ServicesPage() {
       <section className="services-main-section">
         <div className="container">
           <div className="services-stack">
-            {servicesData.map((svc, idx) => (
+            {servicesData.map((svc, idx) => {
+              const serviceUrl = svc.slug.endsWith('-taxi') ? `/${svc.slug}/` : `/services/${svc.slug}/`;
+              return (
               <div key={svc.slug} className={`service-showcase-card ${idx % 2 === 1 ? 'reverse-grid' : ''}`}>
                 <div className="svc-img-side">
                   <img 
@@ -98,7 +100,7 @@ export function ServicesPage() {
                   </div>
 
                   <h2 className="svc-card-title">
-                    <Link to={`/services/${svc.slug}`}>{svc.title}</Link>
+                    <Link to={serviceUrl}>{svc.title}</Link>
                   </h2>
 
                   <p className="svc-tagline">{svc.tagline}</p>
@@ -130,14 +132,15 @@ export function ServicesPage() {
                       <Car size={15} />
                       <span>Book Corridor</span>
                     </button>
-                    <Link to={`/services/${svc.slug}`} className="btn-view-details">
+                    <Link to={serviceUrl} className="btn-view-details">
                       <span>Route Details</span>
                       <ArrowRight size={14} />
                     </Link>
                   </div>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

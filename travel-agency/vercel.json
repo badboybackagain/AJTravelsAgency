@@ -41,6 +41,46 @@
       "source": "/admin/dashboard/",
       "destination": "/admin/",
       "permanent": true
+    },
+    {
+      "source": "/services/pune-to-mumbai-cab/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/services/pune-to-mumbai-taxi/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/pune-to-mumbai-one-way-cab/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pune-to-mumbai-one-way-cab/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/pune-to-mumbai-pickup-and-drop-cab-service/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/pune-to-mumbai-the-best-cab-service-for-your-journey/",
+      "destination": "/pune-to-mumbai-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/services/mumbai-to-pune-cab/",
+      "destination": "/mumbai-to-pune-taxi/",
+      "permanent": true
+    },
+    {
+      "source": "/services/mumbai-to-pune-taxi/",
+      "destination": "/mumbai-to-pune-taxi/",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -53,7 +93,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/services/:slug(pune-to-mumbai-cab|pune-to-mumbai-taxi|mumbai-to-pune-taxi|mumbai-to-pune-cab|airport-transfers|outstation-cabs|corporate-car-rental)/",
+      "source": "/services/:slug(airport-transfers|outstation-cabs|corporate-car-rental)/",
       "destination": "/index.html"
     },
     {
@@ -89,7 +129,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/:slug(pune-to-alibaug-pickup-and-drop-cab-service|pune-to-ashtavinayak-temples-pickup-and-drop-cab-service|pune-to-bhimashankar-pickup-and-drop-cab-service|pune-to-goa-pickup-and-drop-cab-service|pune-to-goa-road-trip|pune-to-imagica-pickup-and-drop-cab-service|pune-to-jejuri-pickup-and-drop-cab-service|pune-to-khadakwasla-pickup-and-drop-cab-service|pune-to-lavasa-pickup-and-drop-cab-service|pune-to-lonavala-pickup-and-drop-cab-service|pune-to-mahabaleshwar-cab|pune-to-mahabaleshwar-pickup-and-drop-cab-service|pune-to-mahabaleshwar-road-trip-guide|pune-to-matheran-pickup-and-drop-cab-service|pune-to-mulshi-dam-pickup-and-drop-cab-service|pune-to-mumbai-one-way-cab|pune-to-mumbai-pickup-and-drop-cab-service|pune-to-mumbai-taxi|pune-to-mumbai-taxi-guide|pune-to-mumbai-the-best-cab-service-for-your-journey|pune-to-nashik-pickup-and-drop-cab-service|pune-to-pandharpur-pickup-and-drop-cab-service|pune-to-rajgad-fort-pickup-and-drop-cab-service|pune-to-shirdi-pickup-and-drop-cab-service|pune-to-shivneri-fort-pickup-and-drop-cab-service|pune-to-sinhagad-fort-pickup-and-drop-cab-service|pune-to-wet-n-joy-pickup-and-drop-cab-service|reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips|religious-pilgrimage-sites-near-pune|religious-places-to-visit-in-maharashtra|road-trips-from-pune-for-a-weekend-getaways|summer-holiday-destinations-near-pune|swift-dzire-car-on-rent-with-driver-in-pcmc|swift-dzire-car-on-rent-with-driver-in-pune|tempo-traveller-for-a-family-trip-outside-pune)/",
+      "source": "/:slug(pune-to-alibaug-pickup-and-drop-cab-service|pune-to-ashtavinayak-temples-pickup-and-drop-cab-service|pune-to-bhimashankar-pickup-and-drop-cab-service|pune-to-goa-pickup-and-drop-cab-service|pune-to-goa-road-trip|pune-to-imagica-pickup-and-drop-cab-service|pune-to-jejuri-pickup-and-drop-cab-service|pune-to-khadakwasla-pickup-and-drop-cab-service|pune-to-lavasa-pickup-and-drop-cab-service|pune-to-lonavala-pickup-and-drop-cab-service|pune-to-mahabaleshwar-cab|pune-to-mahabaleshwar-pickup-and-drop-cab-service|pune-to-mahabaleshwar-road-trip-guide|pune-to-matheran-pickup-and-drop-cab-service|pune-to-mulshi-dam-pickup-and-drop-cab-service|pune-to-mumbai-taxi|pune-to-mumbai-taxi-guide|pune-to-nashik-pickup-and-drop-cab-service|pune-to-pandharpur-pickup-and-drop-cab-service|pune-to-rajgad-fort-pickup-and-drop-cab-service|pune-to-shirdi-pickup-and-drop-cab-service|pune-to-shivneri-fort-pickup-and-drop-cab-service|pune-to-sinhagad-fort-pickup-and-drop-cab-service|pune-to-wet-n-joy-pickup-and-drop-cab-service|reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips|religious-pilgrimage-sites-near-pune|religious-places-to-visit-in-maharashtra|road-trips-from-pune-for-a-weekend-getaways|summer-holiday-destinations-near-pune|swift-dzire-car-on-rent-with-driver-in-pcmc|swift-dzire-car-on-rent-with-driver-in-pune|tempo-traveller-for-a-family-trip-outside-pune)/",
       "destination": "/index.html"
     },
     {

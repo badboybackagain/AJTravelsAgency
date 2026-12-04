@@ -903,6 +903,14 @@ const ALIAS_CANONICAL_PATHS = new Set([
   '/privacy',
   '/terms-and-conditions',
   '/fleet',
+  '/services/pune-to-mumbai-cab',
+  '/services/pune-to-mumbai-taxi',
+  '/services/mumbai-to-pune-cab',
+  '/services/mumbai-to-pune-taxi',
+  '/pune-to-mumbai-one-way-cab',
+  '/blog/pune-to-mumbai-one-way-cab',
+  '/pune-to-mumbai-pickup-and-drop-cab-service',
+  '/pune-to-mumbai-the-best-cab-service-for-your-journey',
 ]);
 
 function normalizeSitemapLoc(rawUrlOrPath, domain) {
@@ -1000,6 +1008,9 @@ const getSitemap = async (req, res) => {
     for (const blog of dbBlogs) {
       if (!blog || !blog.slug) continue;
       const { loc, normPath } = normalizeSitemapLoc(blog.canonicalUrl || `/${blog.slug}/`, domain);
+      if (ALIAS_CANONICAL_PATHS.has(normPath) || ALIAS_CANONICAL_PATHS.has(`/${blog.slug}`) || ALIAS_CANONICAL_PATHS.has(`/blog/${blog.slug}`)) {
+        continue;
+      }
       if (!urlMap.has(loc)) {
         const lm = blog.updatedAt
           ? new Date(blog.updatedAt).toISOString().split('T')[0]
