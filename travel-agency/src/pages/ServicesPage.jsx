@@ -22,8 +22,8 @@ import {
 export function ServicesPage() {
   usePageSeo(
     'services',
-    'Car Rental Services in Pune | Intercity Cabs & Airport Transfers - AJ Travels',
-    'Explore chauffeur-driven car rental services in Pune: Pune to Mumbai cabs, 24/7 airport transfers (BOM & PNQ), outstation tours, and corporate car rentals with AJ Travels.',
+    'Car Rental & Intercity Cab Services Pune | AJ Travels',
+    'Explore chauffeur-driven car rental in Pune: Pune to Mumbai taxis, 24/7 airport transfers (BOM & PNQ), outstation tours, and corporate cabs.',
     'https://www.ajtravelspune.com/services/'
   );
 

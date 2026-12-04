@@ -390,9 +390,9 @@ function collectRoutes() {
   const staticPages = [
     {
       path: '/about-us/',
-      title: 'About AJ Travels | Car Rental & Outstation Cab Service in Pune',
+      title: 'About AJ Travels Pune | Chauffeur Car & Cab Agency',
       description:
-        'Discover AJ Travels, Pune’s trusted agency for chauffeur-driven car rental, intercity outstation cabs, and group Tempo Traveller rentals with transparent pricing.',
+        'Discover AJ Travels, Pune’s trusted agency for chauffeur-driven car rental, intercity outstation cabs, and Tempo Travellers with transparent pricing.',
       h1: 'About AJ Travels — Trusted Car Rental Agency in Pune',
       subtitle:
         'Operating 24/7 from Kasarwadi, Pimpri-Chinchwad, AJ Travels delivers reliable chauffeur-driven cabs, expressway transfers, and Tempo Travellers across Maharashtra.',
@@ -401,18 +401,18 @@ function collectRoutes() {
     },
     {
       path: '/contact-us/',
-      title: 'Contact AJ Travels Pune | 24/7 Car Rental & Cab Booking Desk',
+      title: 'Contact AJ Travels Pune | 24/7 Cab Dispatch Desk',
       description:
-        'Contact AJ Travels Pune. Call +91 7447443536 / +91 8421051299 or WhatsApp for instant car rental with driver, outstation cabs, and airport transfer bookings.',
+        'Call +91 7447443536 or WhatsApp AJ Travels Pune for 24/7 car rental with driver, airport pickups (BOM/PNQ), outstation cabs, and Tempo Travellers.',
       h1: 'Contact AJ Travels Pune — 24/7 Cab & Fleet Dispatch',
       subtitle: 'Instant booking support via phone, WhatsApp, and online fare reservation.',
       bodyHtml: `<p>Visit our Kasarwadi dispatch office at ${escapeHtml(NAP.address)} or call ${escapeHtml(NAP.phoneDisplay)} anytime for Sedan, Ertiga, Innova Crysta, or Tempo Traveller reservations.</p>`,
     },
     {
       path: '/services/',
-      title: 'Car Rental Services in Pune | Intercity Cabs & Airport Transfers - AJ Travels',
+      title: 'Car Rental & Intercity Cab Services Pune | AJ Travels',
       description:
-        'Explore chauffeur-driven car rental services in Pune: Pune to Mumbai cabs, 24/7 airport transfers (BOM & PNQ), outstation tours, and corporate car rentals with AJ Travels.',
+        'Explore chauffeur-driven car rental in Pune: Pune to Mumbai taxis, 24/7 airport transfers (BOM & PNQ), outstation tours, and corporate cabs.',
       h1: 'Chauffeur-Driven Car Rental & Intercity Cab Services in Pune',
       subtitle: 'All-inclusive toll pricing, punctual doorstep pickups, and 24/7 highway dispatch.',
       bodyHtml: `<ul>${servicesData
@@ -424,9 +424,9 @@ function collectRoutes() {
     },
     {
       path: '/vehicles/',
-      title: 'Rental Cars & Tempo Travellers in Pune | Fleet Options - AJ Travels',
+      title: 'Rental Cars, SUVs & Tempo Travellers Pune | AJ Travels',
       description:
-        'Hire rental cars with driver in Pune: Swift Dzire, 6-seater Ertiga, Toyota Innova Crysta, and luxury 13 to 20-seater Force Tempo Travellers for outstation & airport trips.',
+        'Hire chauffeur-driven cars in Pune: Swift Dzire, 6-seater Ertiga, Innova Crysta, and 13–20 seater Force Tempo Travellers for outstation & airport trips.',
       h1: 'Executive Rental Cars, SUVs & Tempo Travellers in Pune',
       subtitle: 'Commercial-permit AC vehicles inspected before every highway departure.',
       bodyHtml: `<ul>${vehiclesData
@@ -440,21 +440,21 @@ function collectRoutes() {
       path: '/fare/',
       title: 'Cab Fleet & Fare Calculator | AJ Tours & Travels',
       description:
-        'Calculate transparent, all-inclusive cab fares between Pune, Mumbai, Mumbai Airport (BOM), Pune Airport (PNQ), Lonavala, Shirdi, and Mahabaleshwar with AJ Travels.',
+        'Calculate transparent Pune to Mumbai, BOM/PNQ airport, and outstation cab fares online. Expressway tolls included, Sedan/SUV/Innova Crysta rates & zero advance.',
       h1: 'Cab Fleet & Fare Calculator',
       subtitle: 'Instant route pricing for Sedans, 6-Seater SUVs, Innova Crysta, and Tempo Travellers with tolls included.',
       bodyHtml:
-        '<p>Compare fixed corridor fares and per-kilometer outstation rates across Swift Dzire, Maruti Ertiga, Toyota Innova Crysta, and 13–20 seater Tempo Travellers. Book directly with zero advance deposit.</p>',
+        '<p>Compare fixed corridor fares and per-kilometer outstation rates across Swift Dzire, Maruti Ertiga, Toyota Innova Crysta, and 13–20 seater Tempo Travellers. One-way expressway fares cover tolls upfront with zero advance deposit required.</p>',
     },
     {
       path: '/booking/',
-      title: 'Book Pune to Mumbai Cab Online | AJ Tours & Travels',
+      title: 'Book Pune to Mumbai Cab Online | AJ Travels',
       description:
-        'Reserve your chauffeur-driven cab, airport transfer, or Tempo Traveller online with AJ Travels Pune. Instant confirmation, OTP verification, and 24/7 dispatch.',
+        'Reserve chauffeur-driven cabs, airport pickups, or Tempo Travellers online with AJ Travels Pune. Zero advance deposit, OTP confirmation & 24/7 dispatch.',
       h1: 'Book Your Chauffeur-Driven Cab Online — AJ Travels',
       subtitle: 'Select pickup point, vehicle category, and schedule for instant dispatch.',
       bodyHtml:
-        '<p>Complete your cab reservation online or call +91 7447443536 for immediate confirmation across Pune, Pimpri-Chinchwad, Mumbai, and Mumbai Airport (T1/T2).</p>',
+        '<p>Complete your cab reservation online or call +91 7447443536 for immediate confirmation across Pune, Pimpri-Chinchwad, Mumbai, and Mumbai Airport (T1/T2). Pay directly to your chauffeur on arrival.</p>',
     },
     {
       path: '/blog/',
@@ -469,9 +469,9 @@ function collectRoutes() {
     },
     {
       path: '/privacy-policy/',
-      title: 'Privacy Policy | AJ Travels Pune Vehicle Rental Agency',
+      title: 'Privacy Policy & Data Protection | AJ Travels Pune',
       description:
-        'Read the privacy policy of AJ Travels Pune. Information on passenger privacy, OTP phone verification security, and customer data protection standards.',
+        'Read the privacy policy of AJ Travels Pune covering passenger privacy, WhatsApp OTP phone verification security, and booking data protection.',
       h1: 'Privacy Policy — AJ Travels Pune',
       subtitle: 'How AJ Travels collects, protects, and uses passenger trip and booking information.',
       bodyHtml:
@@ -479,9 +479,9 @@ function collectRoutes() {
     },
     {
       path: '/terms/',
-      title: 'Terms & Conditions | Booking Policies - AJ Travels',
+      title: 'Terms & Conditions | Booking Policy - AJ Travels',
       description:
-        'Terms of service and booking conditions for AJ Travels Pune. Details on transparent all-inclusive toll pricing, cancellation terms, and chauffeur standards.',
+        'Terms of service and cab booking conditions for AJ Travels Pune. Details on transparent toll inclusions, outstation limits, and cancellation terms.',
       h1: 'Terms & Conditions — AJ Travels Booking Policies',
       subtitle: 'Transparent fare structure, toll/parking inclusions, and trip cancellation terms.',
       bodyHtml:

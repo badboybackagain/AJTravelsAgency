@@ -9,8 +9,8 @@ export const livePagesContent = {
     "slug": "ertiga-car-on-rent-in-pcmc",
     "canonicalUrl": "https://www.ajtravelspune.com/ertiga-car-on-rent-in-pcmc/",
     "h1": "Maruti Ertiga on Rent in Pimpri-Chinchwad (PCMC) with Driver",
-    "metaTitle": "Ertiga on Rent in PCMC with Driver | 6-Seater SUV - AJ Travels",
-    "metaDesc": "Hire 6-seater Maruti Ertiga SUV on rent in Pimpri-Chinchwad (PCMC) with driver. Comfortable family car hire for outstation tours, airport drops, and weekend vacations.",
+    "metaTitle": "Ertiga on Rent in PCMC (6-Seater AC) | AJ Travels",
+    "metaDesc": "Hire 6-seater Maruti Ertiga SUV with driver in Pimpri-Chinchwad (PCMC) for family outstation tours, Mumbai airport drops, and weekend getaways.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-08-13",
@@ -82,8 +82,8 @@ export const livePagesContent = {
     "slug": "ertiga-car-on-rent-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/ertiga-car-on-rent-in-pune/",
     "h1": "Maruti Ertiga on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Ertiga on Rent in Pune with Driver | 6-Seater SUV - AJ Travels",
-    "metaDesc": "Hire 6-seater Maruti Ertiga SUV on rent in Pune & PCMC with driver. Comfortable family car hire for outstation tours, airport drops, and weekend vacations.",
+    "metaTitle": "Ertiga on Rent in Pune with Driver | AJ Travels",
+    "metaDesc": "Book 6-seater AC Maruti Ertiga SUV in Pune with experienced driver for Mumbai airport transfers, hill stations, and family highway trips.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-08-13",
@@ -155,8 +155,8 @@ export const livePagesContent = {
     "slug": "innova-car-on-rent-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/innova-car-on-rent-in-pune/",
     "h1": "Toyota Innova Crysta on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Innova Crysta on Rent in Pune with Driver | Luxury Cab - AJ Travels",
-    "metaDesc": "Rent Toyota Innova Crysta in Pune & PCMC with executive chauffeur. 7-seater luxury cab hire for corporate travel, VIP airport transfers, and family tours.",
+    "metaTitle": "Innova Crysta on Rent in Pune | Luxury - AJ Travels",
+    "metaDesc": "Hire luxury Toyota Innova Crysta with driver in Pune for executive business travel, VIP airport transfers, and spacious family outstation tours.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-08-12",
@@ -334,8 +334,8 @@ export const livePagesContent = {
     "slug": "innova-car-on-rent-with-driver-in-pcmc",
     "canonicalUrl": "https://www.ajtravelspune.com/innova-car-on-rent-with-driver-in-pcmc/",
     "h1": "Toyota Innova Crysta on Rent in Pimpri-Chinchwad (PCMC) with Driver",
-    "metaTitle": "Innova Crysta on Rent in PCMC with Driver | Luxury Cab - AJ Travels",
-    "metaDesc": "Rent Toyota Innova Crysta in Pimpri-Chinchwad (PCMC) with executive chauffeur. 7-seater luxury cab hire for corporate travel, VIP airport transfers, and family tours.",
+    "metaTitle": "Innova Crysta on Rent in PCMC | Driver - AJ Travels",
+    "metaDesc": "Book chauffeur-driven Toyota Innova Crysta in Pimpri-Chinchwad (PCMC) for MIDC corporate visits, Mumbai T2 airport drops, and family trips.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -407,8 +407,8 @@ export const livePagesContent = {
     "slug": "pune-to-shivneri-fort-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-shivneri-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Shivneri Fort Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Shivneri Fort Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Shivneri Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Shivneri Fort Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Shivneri Fort cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -480,8 +480,8 @@ export const livePagesContent = {
     "slug": "pune-to-rajgad-fort-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-rajgad-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Rajgad Fort Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Rajgad Fort Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Rajgad Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Rajgad Fort Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Rajgad Fort cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -553,8 +553,8 @@ export const livePagesContent = {
     "slug": "pune-to-sinhagad-fort-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-sinhagad-fort-pickup-and-drop-cab-service/",
     "h1": "Pune to Sinhagad Fort Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Sinhagad Fort Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Sinhagad Fort. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Sinhagad Fort Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Sinhagad Fort cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -626,8 +626,8 @@ export const livePagesContent = {
     "slug": "pune-to-khadakwasla-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-khadakwasla-pickup-and-drop-cab-service/",
     "h1": "Pune to Khadakwasla Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Khadakwasla Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Khadakwasla. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Khadakwasla Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Khadakwasla cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -699,8 +699,8 @@ export const livePagesContent = {
     "slug": "pune-to-mulshi-dam-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mulshi-dam-pickup-and-drop-cab-service/",
     "h1": "Pune to Mulshi Dam Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Mulshi Dam Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Mulshi Dam. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Mulshi Dam Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Mulshi Dam cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -772,8 +772,8 @@ export const livePagesContent = {
     "slug": "pune-to-lavasa-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-lavasa-pickup-and-drop-cab-service/",
     "h1": "Pune to Lavasa Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Lavasa Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Lavasa. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Lavasa Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Lavasa cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -845,8 +845,8 @@ export const livePagesContent = {
     "slug": "pune-to-alandi-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-alandi-pickup-and-drop-cab-service/",
     "h1": "Pune to Alandi Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Alandi Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Alandi. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Alandi Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Alandi cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -918,8 +918,8 @@ export const livePagesContent = {
     "slug": "pune-to-imagica-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-imagica-pickup-and-drop-cab-service/",
     "h1": "Pune to Imagica Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Imagica Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Imagica. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Imagica Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Imagica cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -991,8 +991,8 @@ export const livePagesContent = {
     "slug": "pune-to-jejuri-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-jejuri-pickup-and-drop-cab-service/",
     "h1": "Pune to Jejuri Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Jejuri Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Jejuri. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Jejuri Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Jejuri cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1064,8 +1064,8 @@ export const livePagesContent = {
     "slug": "pune-to-lonavala-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-lonavala-pickup-and-drop-cab-service/",
     "h1": "Pune to Lonavala Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Lonavala Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Lonavala. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Lonavala Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Lonavala cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1137,8 +1137,8 @@ export const livePagesContent = {
     "slug": "pune-to-mahabaleshwar-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mahabaleshwar-pickup-and-drop-cab-service/",
     "h1": "Pune to Mahabaleshwar Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Mahabaleshwar Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Mahabaleshwar. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Mahabaleshwar Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Mahabaleshwar cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1210,8 +1210,8 @@ export const livePagesContent = {
     "slug": "pune-to-matheran-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-matheran-pickup-and-drop-cab-service/",
     "h1": "Pune to Matheran Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Matheran Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Matheran. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Matheran Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Matheran cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1283,8 +1283,8 @@ export const livePagesContent = {
     "slug": "pune-to-nashik-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-nashik-pickup-and-drop-cab-service/",
     "h1": "Pune to Nashik Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Nashik Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Nashik. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Nashik Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Nashik cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1356,8 +1356,8 @@ export const livePagesContent = {
     "slug": "pune-to-pandharpur-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-pandharpur-pickup-and-drop-cab-service/",
     "h1": "Pune to Pandharpur Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Pandharpur Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Pandharpur. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Pandharpur Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Pandharpur cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1429,8 +1429,8 @@ export const livePagesContent = {
     "slug": "pune-to-shirdi-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-shirdi-pickup-and-drop-cab-service/",
     "h1": "Pune to Shirdi Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Shirdi Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Shirdi. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Shirdi Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Shirdi cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1502,8 +1502,8 @@ export const livePagesContent = {
     "slug": "pune-to-wet-n-joy-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-wet-n-joy-pickup-and-drop-cab-service/",
     "h1": "Pune to Wet N Joy Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Wet N Joy Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Wet N Joy. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Wet'nJoy Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Wet'nJoy cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1897,8 +1897,8 @@ export const livePagesContent = {
     "slug": "swift-dzire-car-on-rent-with-driver-in-pcmc",
     "canonicalUrl": "https://www.ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pcmc/",
     "h1": "Swift Dzire on Rent in Pimpri-Chinchwad (PCMC) with Driver",
-    "metaTitle": "Swift Dzire on Rent in PCMC with Driver | Sedan Cab - AJ Travels",
-    "metaDesc": "Rent Swift Dzire in Pimpri-Chinchwad (PCMC) with experienced driver. AC sedan cab hire for Pune to Mumbai one-way, airport pickup/drop, and outstation travel.",
+    "metaTitle": "Swift Dzire on Rent in PCMC | AC Cab - AJ Travels",
+    "metaDesc": "Book AC Swift Dzire with driver in Pimpri-Chinchwad (PCMC) starting from Kasarwadi HQ for Pune local duty, PNQ/BOM airports & outstation.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -1970,8 +1970,8 @@ export const livePagesContent = {
     "slug": "swift-dzire-car-on-rent-with-driver-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/swift-dzire-car-on-rent-with-driver-in-pune/",
     "h1": "Swift Dzire on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Swift Dzire on Rent in Pune with Driver | Sedan Cab - AJ Travels",
-    "metaDesc": "Rent Swift Dzire in Pune & PCMC with experienced driver. AC sedan cab hire for Pune to Mumbai one-way, airport pickup/drop, and outstation travel.",
+    "metaTitle": "Swift Dzire on Rent in Pune | AC Cab - AJ Travels",
+    "metaDesc": "Hire clean AC Maruti Swift Dzire with driver in Pune for Mumbai Airport one-way drops, 8hr city packages, and affordable highway rides.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -2043,8 +2043,8 @@ export const livePagesContent = {
     "slug": "kia-carens-car-on-rent-with-driver-in-pcmc",
     "canonicalUrl": "https://www.ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pcmc/",
     "h1": "Kia Carens on Rent in Pimpri-Chinchwad (PCMC) with Driver",
-    "metaTitle": "Kia Carens on Rent in PCMC with Driver | 6-Seater SUV - AJ Travels",
-    "metaDesc": "Rent Kia Carens 6-seater SUV in Pimpri-Chinchwad (PCMC) with driver. Modern family car hire with plush seating, dual AC, and ample luggage space for outstation trips.",
+    "metaTitle": "Kia Carens 6-Seater on Rent in PCMC | AJ Travels",
+    "metaDesc": "Book chauffeur-driven 6-seater Kia Carens MPV in Pimpri-Chinchwad (PCMC) for comfortable airport runs, corporate travel & family holidays.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -2116,8 +2116,8 @@ export const livePagesContent = {
     "slug": "kia-carens-car-on-rent-with-driver-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/kia-carens-car-on-rent-with-driver-in-pune/",
     "h1": "Kia Carens on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Kia Carens on Rent in Pune with Driver | 6-Seater SUV - AJ Travels",
-    "metaDesc": "Rent Kia Carens 6-seater SUV in Pune & PCMC with driver. Modern family car hire with plush seating, dual AC, and ample luggage space for outstation trips.",
+    "metaTitle": "Kia Carens 6-Seater on Rent in Pune | AJ Travels",
+    "metaDesc": "Rent spacious 6-seater Kia Carens MPV with driver in Pune featuring plush seats, dual AC vents, and generous luggage space for highway trips.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-20",
@@ -2258,85 +2258,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "corporate-car-rental-services-in-pune": {
-    "slug": "corporate-car-rental-services-in-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-rental-services-in-pune/",
-    "h1": "Car on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-17",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pune & PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Pune & PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving all prime neighborhoods in Pune, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Pune:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pune.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Pune, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Pune for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pune for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Pune?",
-        "a": "We maintain active fleet distribution across Pune with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "CORPORATE",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "corporate-car-leasing-company-in-pcmc": {
     "slug": "corporate-car-leasing-company-in-pcmc",
     "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-company-in-pcmc/",
     "h1": "Corporate Car Rental & Leasing in Pimpri-Chinchwad (PCMC) | Executive Fleet",
-    "metaTitle": "Corporate Car Rental in PCMC | B2B Fleet Leasing - AJ Travels",
-    "metaDesc": "Executive corporate car rental and employee transport leasing in Pimpri-Chinchwad (PCMC). Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
+    "metaTitle": "Corporate Car Leasing in PCMC MIDC | AJ Travels",
+    "metaDesc": "Executive corporate cab rentals & monthly fleet leasing across Chakan, Bhosari, and Pimpri-Chinchwad industrial hubs with GST invoicing.",
     "category": "Corporate Travel",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-17",
@@ -2408,8 +2335,8 @@ export const livePagesContent = {
     "slug": "corporate-car-leasing-agency-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-agency-in-pune/",
     "h1": "Corporate Car Rental & Leasing in Pune & PCMC | Executive Fleet",
-    "metaTitle": "Corporate Car Rental in Pune | B2B Fleet Leasing - AJ Travels",
-    "metaDesc": "Executive corporate car rental and employee transport leasing in Pune & PCMC. Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
+    "metaTitle": "Corporate Car Leasing in Pune | B2B Fleet - AJ Travels",
+    "metaDesc": "Dedicated corporate cab leasing & employee transport in Pune IT parks (Hinjawadi, Kharadi, Baner) with verified chauffeurs and monthly GST billing.",
     "category": "Corporate Travel",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-17",
@@ -2477,85 +2404,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "corporate-car-leasing-agency-in-pcmc": {
-    "slug": "corporate-car-leasing-agency-in-pcmc",
-    "canonicalUrl": "https://www.ajtravelspune.com/corporate-car-leasing-agency-in-pcmc/",
-    "h1": "Corporate Car Rental & Leasing in Pimpri-Chinchwad (PCMC) | Executive Fleet",
-    "metaTitle": "Corporate Car Rental in PCMC | B2B Fleet Leasing - AJ Travels",
-    "metaDesc": "Executive corporate car rental and employee transport leasing in Pimpri-Chinchwad (PCMC). Premium Sedans, Innova Crysta, GST invoicing, and dedicated fleet management.",
-    "category": "Corporate Travel",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-17",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "B2B corporate car rental and fleet leasing services in Pimpri-Chinchwad (PCMC). Punctual executive transportation, corporate invoicing, and dedicated operations support.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "AJ Travels provides executive corporate car rental and fleet leasing solutions in Pimpri-Chinchwad (PCMC). Tailored for multinational corporations, IT enterprises, and industrial manufacturing leaders, our corporate desk offers pristine vehicles, vetted chauffeurs, and customized billing contracts."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Corporate Transportation Services in PCMC"
-      },
-      {
-        "type": "points",
-        "title": "B2B Client Advantages:",
-        "items": [
-          "Executive Fleet Selection: Toyota Innova Crysta, premium sedans, and executive Tempo Travellers.",
-          "GST-Compliant Billing: Transparent corporate invoicing with detailed trip logs for seamless audit compliance.",
-          "Chauffeurs Trained in Corporate Etiquette: Polite, uniformed drivers observing strict confidentiality.",
-          "Priority Dispatch & SLA Adherence: Dedicated corporate travel desk ensuring zero downtime."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Connecting PCMC with Financial & IT Hubs"
-      },
-      {
-        "type": "paragraph",
-        "text": "We facilitate reliable intercity connectivity between corporate parks in PCMC and Mumbai's prime commercial districts including BKC, Nariman Point, Lower Parel, and Chhatrapati Shivaji Maharaj International Airport (BOM)."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Do you provide monthly car leasing contracts for companies in PCMC?",
-        "a": "Yes, we structure customized short-term and long-term monthly corporate leasing arrangements with dedicated vehicles and chauffeurs."
-      },
-      {
-        "q": "How is corporate billing handled for company trips from PCMC?",
-        "a": "We issue consolidated monthly GST tax invoices accompanied by driver duty slips and digital booking records."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "CORPORATE",
-      "pickupId": "pcmc",
-      "pickupName": "Pimpri-Chinchwad (PCMC)",
-      "category": "INNOVA_CRYSTA"
-    }
-  },
   "pune-to-ashtavinayak-temples-pickup-and-drop-cab-service": {
     "slug": "pune-to-ashtavinayak-temples-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-ashtavinayak-temples-pickup-and-drop-cab-service/",
     "h1": "Pune to Ashtavinayak Temples Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Ashtavinayak Temples Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Ashtavinayak Temples. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Ashtavinayak Temples Cab Service | AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Ashtavinayak Temples cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-05-20",
@@ -2627,8 +2481,8 @@ export const livePagesContent = {
     "slug": "9-seater-cabs-on-rent-from-mumbai-to-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/9-seater-cabs-on-rent-from-mumbai-to-pune/",
     "h1": "9-Seater Cab on Rent from Mumbai to Pune (Luxury Tempo Traveller)",
-    "metaTitle": "9-Seater Cab on Rent from Mumbai to Pune | Tempo Traveller - AJ Travels",
-    "metaDesc": "Hire 9-seater luxury cabs and Force Tempo Travellers from Mumbai to Pune. Direct pickup from Mumbai Airport BOM, BKC, and suburbs with experienced highway drivers.",
+    "metaTitle": "9-Seater Group Cab Mumbai to Pune | AJ Travels",
+    "metaDesc": "Book 9-seater luxury group cab from Mumbai Airport or city to Pune & PCMC with roof luggage space, AC pushback seats & toll clarity.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-24",
@@ -2709,8 +2563,8 @@ export const livePagesContent = {
     "slug": "7-seater-cabs-on-rent-from-pune-to-mumbai",
     "canonicalUrl": "https://www.ajtravelspune.com/7-seater-cabs-on-rent-from-pune-to-mumbai/",
     "h1": "7-Seater Cab on Rent from Pune to Mumbai (Ertiga & Innova Crysta)",
-    "metaTitle": "7-Seater Cab on Rent from Pune to Mumbai | SUV & Crysta Hire - AJ Travels",
-    "metaDesc": "Hire 7-seater cabs from Pune to Mumbai with driver. Clean AC Maruti Ertiga & Toyota Innova Crysta for family trips, airport drops, and group expressway travel.",
+    "metaTitle": "7-Seater Cab Pune to Mumbai (Ertiga/Crysta) | AJ Travels",
+    "metaDesc": "Book 7-seater Ertiga or Innova Crysta cab from Pune to Mumbai & BOM Airport from ₹3,199 with all Expressway tolls covered upfront.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-24",
@@ -2791,8 +2645,8 @@ export const livePagesContent = {
     "slug": "7-seater-cabs-on-rent-from-mumbai-to-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/7-seater-cabs-on-rent-from-mumbai-to-pune/",
     "h1": "7-Seater Cab on Rent from Mumbai to Pune (Airport & City Pickup)",
-    "metaTitle": "7-Seater Cab on Rent from Mumbai to Pune | BOM Airport & City Taxi - AJ Travels",
-    "metaDesc": "Book 7-seater cabs from Mumbai to Pune with driver. Spacious Innova Crysta & Ertiga SUVs for airport pickup from BOM T1/T2 and Mumbai city to all Pune areas.",
+    "metaTitle": "7-Seater Cab Mumbai to Pune Airport | AJ Travels",
+    "metaDesc": "Hire 7-seater Ertiga or Innova Crysta from Mumbai Airport T1/T2 & BKC to Pune with generous international baggage room & tolls included.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-24",
@@ -2873,8 +2727,8 @@ export const livePagesContent = {
     "slug": "9-seater-cabs-on-rent-from-pune-to-mumbai",
     "canonicalUrl": "https://www.ajtravelspune.com/9-seater-cabs-on-rent-from-pune-to-mumbai/",
     "h1": "9-Seater Cab on Rent from Pune to Mumbai (Luxury Tempo Traveller)",
-    "metaTitle": "9-Seater Cab on Rent from Pune to Mumbai | Tempo Traveller Hire - AJ Travels",
-    "metaDesc": "Rent 9-seater luxury cabs and Force Tempo Travellers from Pune to Mumbai. Pushback AC seats, dedicated luggage hold, and all-inclusive fares with driver.",
+    "metaTitle": "9-Seater Group Cab Pune to Mumbai | AJ Travels",
+    "metaDesc": "Reserve comfortable 9-seater group cab or compact Tempo Traveller from Pune to Mumbai for weddings, families & corporate airport transfers.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-24",
@@ -2955,8 +2809,8 @@ export const livePagesContent = {
     "slug": "pune-to-goa-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-goa-pickup-and-drop-cab-service/",
     "h1": "Pune to Goa Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Goa Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Goa. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Goa Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Goa cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-20",
@@ -3028,8 +2882,8 @@ export const livePagesContent = {
     "slug": "pune-to-bhimashankar-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-bhimashankar-pickup-and-drop-cab-service/",
     "h1": "Pune to Bhimashankar Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Bhimashankar Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Bhimashankar. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Bhimashankar Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Bhimashankar cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-20",
@@ -3101,8 +2955,8 @@ export const livePagesContent = {
     "slug": "pune-to-alibaug-pickup-and-drop-cab-service",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-alibaug-pickup-and-drop-cab-service/",
     "h1": "Pune to Alibaug Cab Service: Doorstep Pickup & Drop",
-    "metaTitle": "Pune to Alibaug Cab Service | Outstation Taxi Fares - AJ Travels",
-    "metaDesc": "Direct doorstep cab service from Pune to Alibaug. Clean AC sedans, family SUVs, and Tempo Travellers with experienced drivers and all-inclusive pricing.",
+    "metaTitle": "Pune To Alibaug Cab | Outstation Taxi - AJ Travels",
+    "metaDesc": "Book reliable chauffeur-driven Pune To Alibaug cabs from Pune & PCMC. Verified highway drivers, AC sedans/SUVs/Innova Crysta & upfront fares.",
     "category": "Pickup & Drop Corridors",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-07-20",
@@ -3884,8 +3738,8 @@ export const livePagesContent = {
     "slug": "pune-to-mahabaleshwar-cab",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-mahabaleshwar-cab/",
     "h1": "Pune To Mahabaleshwar Cab",
-    "metaTitle": "Pune To Mahabaleshwar Cab | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Pune To Mahabaleshwar Cab. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Pune to Mahabaleshwar Cab Service | AJ Travels",
+    "metaDesc": "Book private Pune to Mahabaleshwar & Panchgani AC cabs for 1 to 3-day sightseeing tours with experienced mountain drivers via Wai Ghat.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2026-08-21",
@@ -3959,8 +3813,8 @@ export const livePagesContent = {
     "slug": "pune-airport-pickup-drop-guide",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-airport-pickup-drop-guide/",
     "h1": "Pune Airport (PNQ) & Mumbai Airport (BOM) Cab Travel Guide",
-    "metaTitle": "Pune to Mumbai Airport Cab Guide | Airport Taxi Tips - AJ Travels",
-    "metaDesc": "Complete guide for Pune Airport (PNQ) and Mumbai Airport (BOM) cab transfers. Recommended travel times, terminal pickup points, vehicle options, and flat fares.",
+    "metaTitle": "Pune Airport (PNQ) Cab Pickup & Drop Guide | AJ Travels",
+    "metaDesc": "Lohegaon Pune Airport (PNQ) arrivals pickup zones, 24/7 AeroMall coordination, PCMC/Hinjawadi drop timing & Mumbai connection tips.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2026-04-08",
@@ -4028,85 +3882,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "best-weekend-getaways-from-pune": {
-    "slug": "best-weekend-getaways-from-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/best-weekend-getaways-from-pune/",
-    "h1": "Best Weekend Getaways From Pune",
-    "metaTitle": "Best Weekend Getaways From Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Best Weekend Getaways From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2026-04-08",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Best Weekend Getaways From Pune. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Best Weekend Getaways From Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Best Weekend Getaways From Pune"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Best Weekend Getaways From Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "exploring-the-ajanta-and-ellora-caves": {
     "slug": "exploring-the-ajanta-and-ellora-caves",
     "canonicalUrl": "https://www.ajtravelspune.com/exploring-the-ajanta-and-ellora-caves/",
     "h1": "Exploring The Ajanta And Ellora Caves",
-    "metaTitle": "Exploring The Ajanta And Ellora Caves | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Exploring The Ajanta And Ellora Caves. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Pune to Ajanta & Ellora Caves Heritage Cab | AJ Travels",
+    "metaDesc": "Book a multi-day AC sedan, Innova Crysta, or Tempo Traveller from Pune to Chhatrapati Sambhajinagar for UNESCO Ajanta & Ellora cave tours.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-09-01",
@@ -4178,8 +3959,8 @@ export const livePagesContent = {
     "slug": "pune-to-goa-road-trip",
     "canonicalUrl": "https://www.ajtravelspune.com/pune-to-goa-road-trip/",
     "h1": "Pune To Goa Road Trip",
-    "metaTitle": "Pune To Goa Road Trip | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Pune To Goa Road Trip. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Pune to Goa Highway Road Trip & Cab Guide | AJ Travels",
+    "metaDesc": "NH 48 vs Amboli/Chorla Ghat route guide, Chorla waterfalls, Kolhapur halts & comfortable SUV/Tempo Traveller hires from Pune to Goa.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-09-01",
@@ -4253,8 +4034,8 @@ export const livePagesContent = {
     "slug": "hidden-gems-in-maharashtra",
     "canonicalUrl": "https://www.ajtravelspune.com/hidden-gems-in-maharashtra/",
     "h1": "Hidden Gems In Maharashtra",
-    "metaTitle": "Hidden Gems In Maharashtra | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Hidden Gems In Maharashtra. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Hidden Offbeat Gems in Maharashtra by Cab | AJ Travels",
+    "metaDesc": "Discover Kaas Plateau, Sandhan Valley, Thoseghar & Koyna offbeat road trip destinations reachable from Pune via chauffeur-driven SUVs.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-09-01",
@@ -4326,8 +4107,8 @@ export const livePagesContent = {
     "slug": "adventure-trips-in-maharashtra-for-friends-and-families",
     "canonicalUrl": "https://www.ajtravelspune.com/adventure-trips-in-maharashtra-for-friends-and-families/",
     "h1": "Adventure Trips In Maharashtra For Friends And Families",
-    "metaTitle": "Adventure Trips In Maharashtra For Friends And Families | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Adventure Trips In Maharashtra For Friends And Families. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Adventure Trips in Maharashtra from Pune | AJ Travels",
+    "metaDesc": "Book group SUVs or Tempo Travellers from Pune for Kolad river rafting, Kamshet paragliding, Pawna camping, and Sandhan treks.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-08-24",
@@ -4395,193 +4176,62 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "picnic-spots-near-pune-for-a-one-day-trip": {
-    "slug": "picnic-spots-near-pune-for-a-one-day-trip",
-    "canonicalUrl": "https://www.ajtravelspune.com/picnic-spots-near-pune-for-a-one-day-trip/",
-    "h1": "Picnic Spots Near Pune For A One Day Trip",
-    "metaTitle": "Picnic Spots Near Pune For A One Day Trip | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Picnic Spots Near Pune For A One Day Trip. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-23",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Picnic Spots Near Pune For A One Day Trip. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Picnic Spots Near Pune For A One Day Trip? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Picnic Spots Near Pune For A One Day Trip"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Picnic Spots Near Pune For A One Day Trip from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "top-5-places-to-visit-in-summer-in-maharashtra": {
-    "slug": "top-5-places-to-visit-in-summer-in-maharashtra",
-    "canonicalUrl": "https://www.ajtravelspune.com/top-5-places-to-visit-in-summer-in-maharashtra/",
-    "h1": "Top 5 Places To Visit In Summer In Maharashtra: Cool Hill Stations & Weekend Escapes",
-    "metaTitle": "Top 5 Places To Visit In Summer In Maharashtra | Summer Holiday Road Trips - AJ Travels",
-    "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-06-23",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Escape the summer heat with comfortable air-conditioned car rentals and family Tempo Travellers to Maharashtra's highest hill stations.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Top 5 Places To Visit In Summer In Maharashtra? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Top 5 Places To Visit In Summer In Maharashtra"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Top 5 Places To Visit In Summer In Maharashtra from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller": {
     "slug": "guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller",
     "canonicalUrl": "https://www.ajtravelspune.com/guide-to-traveling-from-pune-to-konkan-trip-by-tempo-traveller/",
-    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
+    "h1": "Pune to Konkan by Tempo Traveller — Coastal Group Route Guide",
+    "metaTitle": "Pune to Konkan by Tempo Traveller | Group Route Guide",
+    "metaDesc": "Plan a 13 to 20-seater Tempo Traveller coastal tour from Pune to Dapoli, Ganpatipule, Tarkarli & Alibaug via Tamhini and Ambenali ghat routes.",
     "category": "Tempo Traveller Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-23",
     "readTime": "5 min read",
     "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pune & PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
+    "summary": "Group coastal itinerary guide covering Tamhini vs Kumbharli ghat entry, coastal mileage estimates, rooftop luggage packing, and AC pushback Tempo Traveller pricing for Konkan.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning group travel from Pune & PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
+        "text": "Traveling down to the Konkan coast—Dapoli, Murud, Diveagar, Ganpatipule, or Tarkarli—with 12 to 20 family members or colleagues is best enjoyed together in one high-ground-clearance Force Tempo Traveller with dual AC and overhead luggage carriers."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pune"
+        "title": "Recommended Konkan Coastal Routes from Pune"
       },
       {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pune: Prompt arrival at your society, office park, or event venue."
+        "type": "table",
+        "headers": [
+          "Konkan Coastal Hub",
+          "Via Ghat",
+          "Distance (One-Way)",
+          "Min. Days Recommended"
+        ],
+        "rows": [
+          [
+            "Diveagar / Shrivardhan",
+            "Tamhini Ghat",
+            "165 km",
+            "2 Days / 1 Night"
+          ],
+          [
+            "Dapoli & Harnai Fish Market",
+            "Bhor–Varandha / Tamhini",
+            "195 km",
+            "2–3 Days"
+          ],
+          [
+            "Ganpatipule Temple & Beach",
+            "Umbraj–Kumbharli Ghat",
+            "330 km",
+            "3 Days"
+          ],
+          [
+            "Malvan / Tarkarli Scuba Coast",
+            "Kolhapur–Amboli / Radhanagari",
+            "390 km",
+            "3–4 Days"
+          ]
         ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Pune are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
       }
     ],
     "faqs": [
@@ -4619,7 +4269,7 @@ export const livePagesContent = {
     "slug": "how-to-choose-the-best-outstation-cab-service-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/how-to-choose-the-best-outstation-cab-service-in-pune/",
     "h1": "How To Choose The Best Outstation Cab Service In Pune",
-    "metaTitle": "How To Choose The Best Outstation Cab Service In Pune | Travel Guide - AJ Travels",
+    "metaTitle": "How To Choose The Best Outstation Cab Service I | AJ Travels",
     "metaDesc": "Explore How To Choose The Best Outstation Cab Service In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
@@ -4692,8 +4342,8 @@ export const livePagesContent = {
     "slug": "pandharpur-palkhi",
     "canonicalUrl": "https://www.ajtravelspune.com/pandharpur-palkhi/",
     "h1": "Pandharpur Palkhi",
-    "metaTitle": "Pandharpur Palkhi | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Pandharpur Palkhi. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Pandharpur Wari & Palkhi Pilgrim Cab Hire | AJ Travels",
+    "metaDesc": "Book safe group cabs and Tempo Travellers from Pune, Alandi & Dehu for Pandharpur Vitthal darshan and Ashadhi Wari highway travel.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-18",
@@ -4765,8 +4415,8 @@ export const livePagesContent = {
     "slug": "religious-places-to-visit-in-maharashtra",
     "canonicalUrl": "https://www.ajtravelspune.com/religious-places-to-visit-in-maharashtra/",
     "h1": "Religious Places To Visit In Maharashtra",
-    "metaTitle": "Religious Places To Visit In Maharashtra | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Religious Places To Visit In Maharashtra. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Sacred Pilgrimage Tours Across Maharashtra | AJ Travels",
+    "metaDesc": "Plan Shirdi Sai Baba, Jyotirlinga (Bhimashankar & Trimbakeshwar), Ashtavinayak & Pandharpur yatra tours by clean AC cabs or Tempo Traveller.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-16",
@@ -4838,8 +4488,8 @@ export const livePagesContent = {
     "slug": "religious-pilgrimage-sites-near-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/religious-pilgrimage-sites-near-pune/",
     "h1": "Religious Pilgrimage Sites Near Pune",
-    "metaTitle": "Religious Pilgrimage Sites Near Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Religious Pilgrimage Sites Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Religious Pilgrimage Cabs Near Pune | Yatra - AJ Travels",
+    "metaDesc": "Senior-friendly cabs from Pune for Alandi, Dehu, Jejuri, Bhimashankar Jyotirlinga, and Prati Balaji darshan circuits.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-15",
@@ -4911,8 +4561,8 @@ export const livePagesContent = {
     "slug": "best-places-to-visit-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/best-places-to-visit-in-pune/",
     "h1": "Best Places To Visit In Pune",
-    "metaTitle": "Best Places To Visit In Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Best Places To Visit In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Best Tourist Places to Visit in Pune | AJ Travels",
+    "metaDesc": "Explore Shaniwar Wada, Aga Khan Palace, Sinhagad, Parvati & Pashan across Pune comfortably in an 8hr/80km chauffeur-driven city cab.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-09",
@@ -4980,85 +4630,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "how-to-choose-the-best-car-rental-agency-in-pune": {
-    "slug": "how-to-choose-the-best-car-rental-agency-in-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/how-to-choose-the-best-car-rental-agency-in-pune/",
-    "h1": "Car on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
-    "category": "Car Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-05-26",
-    "readTime": "5 min read",
-    "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pune & PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Looking for reliable car rental in Pune & PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving all prime neighborhoods in Pune, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Service Highlights in Pune:",
-        "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pune.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Pune, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Can I hire a car in Pune for hourly local city travel?",
-        "a": "Yes, we provide 4-hour/40 km, 8-hour/80 km, and 12-hour/120 km local rental packages in Pune for business meetings, shopping, and city duty."
-      },
-      {
-        "q": "How quickly can a cab be dispatched to my address in Pune?",
-        "a": "We maintain active fleet distribution across Pune with an average dispatch target of 30 to 45 minutes for confirmed bookings."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
-      "category": "SEDAN"
-    }
-  },
   "family-friendly-places-to-visit-in-pune": {
     "slug": "family-friendly-places-to-visit-in-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/family-friendly-places-to-visit-in-pune/",
     "h1": "Family Friendly Places To Visit In Pune",
-    "metaTitle": "Family Friendly Places To Visit In Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Family Friendly Places To Visit In Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Family-Friendly Places in Pune City Guide | AJ Travels",
+    "metaDesc": "Plan kid-friendly city outings to Rajiv Gandhi Zoo, Pu La Deshpande Garden, Empress Botanical Garden & Okayama Park in Pune with private AC cabs.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-05-10",
@@ -5130,8 +4707,8 @@ export const livePagesContent = {
     "slug": "tourist-places-near-pune-within-200-km",
     "canonicalUrl": "https://www.ajtravelspune.com/tourist-places-near-pune-within-200-km/",
     "h1": "Tourist Places Near Pune Within 200 Km",
-    "metaTitle": "Tourist Places Near Pune Within 200 Km | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Tourist Places Near Pune Within 200 Km. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Tourist Places Near Pune Within 200 km | AJ Travels",
+    "metaDesc": "Weekend cab road trips under 200 km from Pune covering forts, Sahyadri dams, coastal Alibaug & pilgrimage towns with transparent rates.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-05-03",
@@ -5202,53 +4779,83 @@ export const livePagesContent = {
   "summer-holiday-destinations-near-pune": {
     "slug": "summer-holiday-destinations-near-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/summer-holiday-destinations-near-pune/",
-    "h1": "Summer Holiday Destinations Near Pune: Cool Hill Stations & Weekend Escapes",
-    "metaTitle": "Summer Holiday Destinations Near Pune | Summer Holiday Road Trips - AJ Travels",
-    "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
+    "h1": "Summer Holiday Destinations Near Pune — Hill Stations & Cabs",
+    "metaTitle": "Summer Holiday Spots Near Pune | Hill Cab Guide - AJ Travels",
+    "metaDesc": "Explore cool summer getaways near Pune: Mahabaleshwar, Panchgani, Matheran, Bhandardara & Tapola with distances, cab fares, and highway timing.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-05-03",
     "readTime": "5 min read",
     "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Escape the summer heat with comfortable air-conditioned car rentals and family Tempo Travellers to Maharashtra's highest hill stations.",
+    "summary": "Beat Maharashtra summer heat with cool Western Ghats escapes within 3–5 hours of Pune, complete with AC ghat-rated cabs, highway distances, and optimal departure windows.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning a visit or road trip related to Summer Holiday Destinations Near Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
+        "text": "From April through early June, escaping Pune’s midday heat into higher-altitude Western Ghats plateaux like Panchgani, Mahabaleshwar, and Bhandardara offers crisp evening breezes, lush lake vistas, and farm-fresh strawberries or mulberries."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Planning Your Journey: Summer Holiday Destinations Near Pune"
+        "title": "Top Cool Summer Escapes & Drive Times from Pune"
       },
       {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
+        "type": "table",
+        "headers": [
+          "Destination",
+          "Distance (Pune)",
+          "Drive Time",
+          "Recommended Cab"
+        ],
+        "rows": [
+          [
+            "Mahabaleshwar & Panchgani",
+            "120 km (NH 48 + Wai)",
+            "3 hrs 15 mins",
+            "Sedan / Ertiga / Crysta"
+          ],
+          [
+            "Matheran (Dasturi Point Drop)",
+            "120 km via Expressway",
+            "2 hrs 50 mins",
+            "AC Sedan / Ertiga"
+          ],
+          [
+            "Bhandardara & Wilson Dam",
+            "165 km via Narayangaon",
+            "4 hrs 15 mins",
+            "Ertiga SUV / Innova Crysta"
+          ],
+          [
+            "Tapola (Mini Kashmir)",
+            "145 km via Kaas / Satara",
+            "3 hrs 50 mins",
+            "SUV / Innova Crysta"
+          ]
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
+        "title": "Summer Highway Cab Preparation Tips"
       },
       {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
+        "type": "points",
+        "title": "Comfortable Warm-Weather Road Travel:",
+        "items": [
+          "Start before 6:30 AM from Pune or PCMC to cross plateau ghats before noon glare peaks.",
+          "For families of 4+, choose Ertiga or Innova Crysta with rear dual-blower AC rows for uniform cooling.",
+          "All AJ Travels summer coaches undergo cooling radiator and AC pressure checks prior to hill dispatch."
+        ]
       }
     ],
     "faqs": [
       {
-        "q": "What is the best way to travel to Summer Holiday Destinations Near Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
+        "q": "Which summer hill station near Pune stays coolest at night?",
+        "a": "Mahabaleshwar (1,353m elevation) and Bhandardara lakefront consistently offer the coolest evening temperatures within 4 hours of Pune."
       },
       {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
+        "q": "Do your cabs drop directly to Matheran hotel gates?",
+        "a": "Private motorized vehicles are permitted up to Dasturi Naka parking at Matheran; our drivers wait comfortably at the parking lot or drop you right by the e-rickshaw/pony stand."
       }
     ],
     "relatedLinks": [
@@ -5276,8 +4883,8 @@ export const livePagesContent = {
     "slug": "trekking-hiking-trail-spots-near-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/trekking-hiking-trail-spots-near-pune/",
     "h1": "Trekking Hiking Trail Spots Near Pune",
-    "metaTitle": "Trekking Hiking Trail Spots Near Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Trekking Hiking Trail Spots Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Trekking & Fort Hiking Spots Near Pune | AJ Travels",
+    "metaDesc": "Early morning base-village cab drops from Pune to Rajgad, Torna, Harishchandragad, Sinhagad & Kalsubai trailheads with return pickups.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-04-27",
@@ -5345,158 +4952,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "places-to-visit-in-summer-in-maharashtra": {
-    "slug": "places-to-visit-in-summer-in-maharashtra",
-    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-in-summer-in-maharashtra/",
-    "h1": "Places To Visit In Summer In Maharashtra: Cool Hill Stations & Weekend Escapes",
-    "metaTitle": "Places To Visit In Summer In Maharashtra | Summer Holiday Road Trips - AJ Travels",
-    "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-04-24",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Escape the summer heat with comfortable air-conditioned car rentals and family Tempo Travellers to Maharashtra's highest hill stations.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Places To Visit In Summer In Maharashtra? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Places To Visit In Summer In Maharashtra"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Places To Visit In Summer In Maharashtra from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "peaceful-weekend-getaways-near-pune": {
-    "slug": "peaceful-weekend-getaways-near-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/peaceful-weekend-getaways-near-pune/",
-    "h1": "Peaceful Weekend Getaways Near Pune",
-    "metaTitle": "Peaceful Weekend Getaways Near Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Peaceful Weekend Getaways Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-04-13",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Peaceful Weekend Getaways Near Pune. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Peaceful Weekend Getaways Near Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Peaceful Weekend Getaways Near Pune"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Peaceful Weekend Getaways Near Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "famous-tourist-places-to-visit-near-pune": {
     "slug": "famous-tourist-places-to-visit-near-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/famous-tourist-places-to-visit-near-pune/",
     "h1": "Famous Tourist Places To Visit Near Pune",
-    "metaTitle": "Famous Tourist Places To Visit Near Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Famous Tourist Places To Visit Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Famous Tourist Places Near Pune (150 km) | AJ Travels",
+    "metaDesc": "Discover Mahabaleshwar, Lonavala, Shirdi, Lavasa & Kolad near Pune with highway distances and clean outstation cabs from AJ Travels.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-04-07",
@@ -5564,85 +5025,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "one-day-picnic-spots-in-summer-near-pune": {
-    "slug": "one-day-picnic-spots-in-summer-near-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/one-day-picnic-spots-in-summer-near-pune/",
-    "h1": "One Day Picnic Spots In Summer Near Pune: Cool Hill Stations & Weekend Escapes",
-    "metaTitle": "One Day Picnic Spots In Summer Near Pune | Summer Holiday Road Trips - AJ Travels",
-    "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-04-01",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Escape the summer heat with comfortable air-conditioned car rentals and family Tempo Travellers to Maharashtra's highest hill stations.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to One Day Picnic Spots In Summer Near Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: One Day Picnic Spots In Summer Near Pune"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to One Day Picnic Spots In Summer Near Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "things-to-do-in-matheran-for-nature-lovers": {
     "slug": "things-to-do-in-matheran-for-nature-lovers",
     "canonicalUrl": "https://www.ajtravelspune.com/things-to-do-in-matheran-for-nature-lovers/",
     "h1": "Things To Do In Matheran For Nature Lovers",
-    "metaTitle": "Things To Do In Matheran For Nature Lovers | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Things To Do In Matheran For Nature Lovers. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Matheran Nature Guide & Pune Cab Transfer | AJ Travels",
+    "metaDesc": "Discover Echo Point, Panorama sunset trails, Dasturi parking tips & hassle-free Pune to Matheran chauffeur cab transfers.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-03-31",
@@ -5709,226 +5097,6 @@ export const livePagesContent = {
       "dropId": "matheran",
       "pickupName": "Pune (All Areas)",
       "dropName": "Matheran",
-      "category": "SEDAN"
-    }
-  },
-  "best-waterfalls-to-visit-near-pune-this-summer": {
-    "slug": "best-waterfalls-to-visit-near-pune-this-summer",
-    "canonicalUrl": "https://www.ajtravelspune.com/best-waterfalls-to-visit-near-pune-this-summer/",
-    "h1": "Best Waterfalls To Visit Near Pune This Summer: Cool Hill Stations & Weekend Escapes",
-    "metaTitle": "Best Waterfalls To Visit Near Pune This Summer | Summer Holiday Road Trips - AJ Travels",
-    "metaDesc": "Plan refreshing summer road trips and hill station holidays from Pune. Mahabaleshwar, Panchgani, Matheran, and Lonavala car rental options.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2025-03-23",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Escape the summer heat with comfortable air-conditioned car rentals and family Tempo Travellers to Maharashtra's highest hill stations.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Best Waterfalls To Visit Near Pune This Summer? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Best Waterfalls To Visit Near Pune This Summer"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Best Waterfalls To Visit Near Pune This Summer from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel": {
-    "slug": "why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel",
-    "canonicalUrl": "https://www.ajtravelspune.com/why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel/",
-    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-07-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pune & PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Pune & PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pune: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Pune are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Pune?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
-  "top-one-day-picnic-spots-in-monsoon-near-pune": {
-    "slug": "top-one-day-picnic-spots-in-monsoon-near-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/top-one-day-picnic-spots-in-monsoon-near-pune/",
-    "h1": "Top One Day Picnic Spots In Monsoon Near Pune: Scenic Western Ghat Road Trips",
-    "metaTitle": "Top One Day Picnic Spots In Monsoon Near Pune | Monsoon Road Trips - AJ Travels",
-    "metaDesc": "Discover the best monsoon getaways and waterfall road trips near Pune. Safe mountain chauffeurs, scenic ghat routes, and vehicle rental tips.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-07-24",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Experience the lush greenery of the Western Ghats during the monsoon with experienced mountain drivers and sanitized rental vehicles.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Top One Day Picnic Spots In Monsoon Near Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Top One Day Picnic Spots In Monsoon Near Pune"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Top One Day Picnic Spots In Monsoon Near Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
       "category": "SEDAN"
     }
   },
@@ -6012,199 +5180,83 @@ export const livePagesContent = {
   "places-to-visit-near-pune-in-monsoon": {
     "slug": "places-to-visit-near-pune-in-monsoon",
     "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-near-pune-in-monsoon/",
-    "h1": "Places To Visit Near Pune In Monsoon: Scenic Western Ghat Road Trips",
-    "metaTitle": "Places To Visit Near Pune In Monsoon | Monsoon Road Trips - AJ Travels",
-    "metaDesc": "Discover the best monsoon getaways and waterfall road trips near Pune. Safe mountain chauffeurs, scenic ghat routes, and vehicle rental tips.",
+    "h1": "Monsoon Places Near Pune — Ghats, Waterfalls & Safe Cabs",
+    "metaTitle": "Monsoon Places Near Pune | Safe Ghat Cabs - AJ Travels",
+    "metaDesc": "Plan safe monsoon road trips near Pune to Tamhini Ghat, Lonavala, Malshej Ghat, and Lavasa with experienced wet-weather ghat drivers and clean AC cabs.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-06-05",
     "readTime": "5 min read",
     "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Experience the lush greenery of the Western Ghats during the monsoon with experienced mountain drivers and sanitized rental vehicles.",
+    "summary": "Misty valleys, Bhushi Dam overflows, and cascading Tamhini Ghat waterfalls between July and September call for experienced ghat chauffeurs and well-maintained wiper/tyre safety.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning a visit or road trip related to Places To Visit Near Pune In Monsoon? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
+        "text": "Between late June and September, the Sahyadri ranges surrounding Pune transform into misty green cliffs filled with roadside waterfalls. Traveling with an experienced wet-weather highway driver lets everyone enjoy the fog and rain without parking or braking stress."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Planning Your Journey: Places To Visit Near Pune In Monsoon"
+        "title": "Top Monsoon Circuits Around Pune (July–September)"
       },
       {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
+        "type": "table",
+        "headers": [
+          "Monsoon Route",
+          "Distance from Pune",
+          "Best Attraction",
+          "Safety Note"
+        ],
+        "rows": [
+          [
+            "Tamhini Ghat & Mulshi",
+            "55–75 km",
+            "Devkund trail base & misty cliffs",
+            "Low fog lights required late afternoon"
+          ],
+          [
+            "Lonavala, Bhushi & Tiger Point",
+            "68 km via Expressway",
+            "Lion’s Point & Karla waterfalls",
+            "Arrive before 8 AM on weekends"
+          ],
+          [
+            "Malshej Ghat",
+            "125 km via Alephata",
+            "Harishchandragad mist & flamingos",
+            "Watch for loose ghat rocks in heavy showers"
+          ],
+          [
+            "Bhimashankar Sanctuary",
+            "110 km via Rajgurunagar",
+            "Monsoon forest drive & Jyotirlinga",
+            "Choose SUV ground clearance for wet patches"
+          ]
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Places To Visit Near Pune In Monsoon from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "places-to-visit-from-pune-for-a-one-day-outing": {
-    "slug": "places-to-visit-from-pune-for-a-one-day-outing",
-    "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-from-pune-for-a-one-day-outing/",
-    "h1": "Places To Visit From Pune For A One Day Outing",
-    "metaTitle": "Places To Visit From Pune For A One Day Outing | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Places To Visit From Pune For A One Day Outing. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-30",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Places To Visit From Pune For A One Day Outing. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Places To Visit From Pune For A One Day Outing? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Places To Visit From Pune For A One Day Outing"
+        "title": "Why Book a Chauffeur-Driven SUV in Monsoon"
       },
       {
         "type": "points",
-        "title": "Key Travel Recommendations:",
+        "title": "Ghat Safety Essentials:",
         "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
+          "Tread-inspected tyres, fresh wiper blades, and defogged cabins before every rainy weekend dispatch.",
+          "Higher seating visibility on Ertiga and Innova Crysta handles rain spray along expressway and Tamhini bends.",
+          "No driving fatigue or parking queues near Lion’s Point and Mulshi dams."
         ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
       }
     ],
     "faqs": [
       {
-        "q": "What is the best way to travel to Places To Visit From Pune For A One Day Outing from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
+        "q": "Is Lonavala safe for a family cab trip during heavy July rains?",
+        "a": "Yes, traveling via the Mumbai–Pune Expressway to Lonavala is straightforward with a seasoned driver—leaving early avoids weekend Bhushi Dam parking congestion."
       },
       {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
-  "road-trips-from-pune-for-a-weekend-getaways": {
-    "slug": "road-trips-from-pune-for-a-weekend-getaways",
-    "canonicalUrl": "https://www.ajtravelspune.com/road-trips-from-pune-for-a-weekend-getaways/",
-    "h1": "Road Trips From Pune For A Weekend Getaways",
-    "metaTitle": "Road Trips From Pune For A Weekend Getaways | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Road Trips From Pune For A Weekend Getaways. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-22",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Road Trips From Pune For A Weekend Getaways. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Road Trips From Pune For A Weekend Getaways? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Road Trips From Pune For A Weekend Getaways"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Road Trips From Pune For A Weekend Getaways from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
+        "q": "Which vehicle works best for Tamhini Ghat and Mulshi monsoon roads?",
+        "a": "Maruti Ertiga or Toyota Innova Crysta provide superior ground clearance and visibility over wet, foggy hill bends."
       }
     ],
     "relatedLinks": [
@@ -6231,43 +5283,68 @@ export const livePagesContent = {
   "family-weekend-trips-from-pune": {
     "slug": "family-weekend-trips-from-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/family-weekend-trips-from-pune/",
-    "h1": "Family Weekend Trips From Pune",
-    "metaTitle": "Family Weekend Trips From Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Family Weekend Trips From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "h1": "Family Weekend Trips from Pune — Kid & Senior-Friendly Routes",
+    "metaTitle": "Family Weekend Trips from Pune | Kid-Friendly Cabs",
+    "metaDesc": "Plan relaxed multi-generational family cab trips from Pune to Lonavala, Mahabaleshwar, Lavasa & Shirdi with pushback seating and spacious luggage boots.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-05-19",
     "readTime": "5 min read",
     "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Family Weekend Trips From Pune. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
+    "summary": "Carefully paced weekend road itineraries designed for families traveling with toddlers, parents, and senior citizens—minimal walking steepness, clean food halts, and spacious cabins.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning a visit or road trip related to Family Weekend Trips From Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
+        "text": "Multi-generational family trips thrive when highway fatigue, steep climbing trails, and cramped boot space are eliminated. These family-tested Pune weekend routes prioritize smooth tarmac, scenic lakeside plateaus, clean restroom halts, and comfortable 6 to 17-seater vehicles."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Planning Your Journey: Family Weekend Trips From Pune"
+        "title": "Comfortable Weekend Routes for Kids & Seniors"
       },
       {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
+        "type": "table",
+        "headers": [
+          "Destination",
+          "Road Distance",
+          "Senior / Kid Comfort Highlights"
+        ],
+        "rows": [
+          [
+            "Lavasa & Temghar Dam",
+            "60 km",
+            "Step-free lakeside promenade & quick 90-min drive"
+          ],
+          [
+            "Mahabaleshwar & Mapro Garden",
+            "120 km",
+            "Tableland gentle flat plateau & strawberry farm stops"
+          ],
+          [
+            "Imagicaa Theme & Water Park (Khopoli)",
+            "95 km",
+            "Flat Expressway access via Khopoli exit"
+          ],
+          [
+            "Alibaug & Kashid Coast",
+            "145 km",
+            "Clean coastal resorts & level beach access"
+          ]
         ]
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
+        "title": "Matching Vehicle Space to Family Size"
       },
       {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
+        "type": "points",
+        "title": "AJ Travels Family Cab Selection:",
+        "items": [
+          "Ertiga / Kia Carens: Easy step-in height for senior citizens and split third-row space for strollers.",
+          "Innova Crysta: Captain seats in middle row prevent car sickness along hill curves.",
+          "13–17 Seater Tempo Traveller: Keeps grandparents, parents, and children together in one coach."
+        ]
       }
     ],
     "faqs": [
@@ -6304,43 +5381,34 @@ export const livePagesContent = {
   "car-rental-tips-for-your-summer-holiday-trip": {
     "slug": "car-rental-tips-for-your-summer-holiday-trip",
     "canonicalUrl": "https://www.ajtravelspune.com/car-rental-tips-for-your-summer-holiday-trip/",
-    "h1": "Car on Rent in Pune & PCMC with Driver",
-    "metaTitle": "Car on Rent in Pune with Driver | Cab Hire - AJ Travels",
-    "metaDesc": "Book car on rent in Pune & PCMC with driver at transparent rates. Clean AC sedans and SUVs for local running, outstation tours, and Pune-Mumbai transfers.",
+    "h1": "Car Rental Checklist for Summer Highway Road Trips in India",
+    "metaTitle": "Summer Car Rental Tips & Checklist Pune | AJ Travels",
+    "metaDesc": "Essential checklist before booking a summer holiday cab from Pune: rear AC cooling, boot space for coolers, tyre safety, driver rest rules & transparent bills.",
     "category": "Car Rentals",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-05-13",
     "readTime": "5 min read",
     "heroImg": "/assets/sedan.webp",
-    "summary": "Reliable car rental service in Pune & PCMC with verified chauffeurs. Choose from Swift Dzire, Maruti Ertiga, and Innova Crysta for local and outstation trips.",
+    "summary": "Practical pre-trip checks for heat-wave and May vacation road travel from Pune: selecting rear-vent SUVs, verifying all-inclusive toll bills, and scheduling cooler morning drives.",
     "content": [
       {
         "type": "intro",
-        "text": "Looking for reliable car rental in Pune & PCMC with a professional driver? AJ Travels offers clean, sanitized AC vehicles with experienced highway chauffeurs. Serving all prime neighborhoods in Pune, we ensure prompt doorstep pickup, transparent billing, and 24/7 travel desk support."
+        "text": "Summer holiday travel spikes highway congestion and pushes vehicle cooling systems hardest during afternoon traffic queues on ghats. Taking five minutes to check these operational details ensures comfortable, breakdown-free family vacations."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Why Choose AJ Travels for Car Hire in Pune"
+        "title": "5 Essential Checks Before Your Summer Cab Pickup"
       },
       {
         "type": "points",
-        "title": "Service Highlights in Pune:",
+        "title": "Checklist for May–June Road Trips:",
         "items": [
-          "Prompt Doorstep Pickup: Chauffeur arrives at your exact residence or office in Pune.",
-          "Transparent Pricing: Fixed quotes with expressway tolls, parking, and driver allowances accounted for.",
-          "Versatile Fleet: Swift Dzire sedans, 6-seater Ertiga SUVs, and luxury Toyota Innova Crysta.",
-          "Verified Highway Drivers: Experienced in expressway traffic, ghat curves, and night travel."
+          "Confirm roof/dual rear AC vents on 6-seater Ertiga, Innova Crysta, or Tempo Travellers for back-row passengers.",
+          "Keep one suitcase spot clear for insulated water cans and kids’ snacks rather than over-packing sedans.",
+          "Lock daytime highway itineraries starting at 5:30–6:00 AM to beat afternoon peak glare.",
+          "Confirm toll, state border tax, and per-km inclusions on WhatsApp prior to departure."
         ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Popular Travel Corridors from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "From Pune, our chauffeur-driven cars regularly provide seamless transfers to Mumbai (BKC, South Mumbai, and BOM Airport), Pune Airport (PNQ), and weekend holiday retreats like Mahabaleshwar, Shirdi, Nashik, and Lonavala."
       }
     ],
     "faqs": [
@@ -6374,86 +5442,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "tempo-traveller-for-a-family-trip-outside-pune": {
-    "slug": "tempo-traveller-for-a-family-trip-outside-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/tempo-traveller-for-a-family-trip-outside-pune/",
-    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-05-08",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pune & PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Pune & PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pune: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Pune are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Pune?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
   "plan-your-road-trip-to-famous-hill-stations-near-pune": {
     "slug": "plan-your-road-trip-to-famous-hill-stations-near-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/plan-your-road-trip-to-famous-hill-stations-near-pune/",
     "h1": "Plan Your Road Trip To Famous Hill Stations Near Pune",
-    "metaTitle": "Plan Your Road Trip To Famous Hill Stations Near Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Plan Your Road Trip To Famous Hill Stations Near Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Famous Hill Stations Near Pune Road Guide | AJ Travels",
+    "metaDesc": "Plan hill station road trips from Pune to Lonavala, Khandala, Panchgani, Mahabaleshwar & Matheran with AC ghat-vetted cabs.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-04-30",
@@ -6521,86 +5515,12 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips": {
-    "slug": "reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips",
-    "canonicalUrl": "https://www.ajtravelspune.com/reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips/",
-    "h1": "Tempo Traveller on Rent in Pune & PCMC (13, 17, 20 Seater AC)",
-    "metaTitle": "Tempo Traveller on Rent in Pune | 13, 17, 20 Seater - AJ Travels",
-    "metaDesc": "Rent luxury Force Tempo Traveller in Pune & PCMC with driver. 13-seater, 17-seater, and 20-seater AC mini buses for weddings, pilgrimages, and group tours.",
-    "category": "Tempo Traveller Rentals",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-04-25",
-    "readTime": "5 min read",
-    "heroImg": "/assets/minibus.jpg",
-    "summary": "Rent luxury 13, 17, and 20-seater Force Tempo Travellers in Pune & PCMC with professional chauffeur. Pushback seats, individual AC vents, and expansive luggage decks for group travel.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning group travel from Pune & PCMC? AJ Travels provides luxury Force Tempo Travellers on rent with experienced commercial chauffeurs. Featuring high-roof cabins, individual reclining pushback seats, ducted air conditioning, and expansive luggage holds, our mini coaches keep family, friends, and corporate colleagues traveling together in complete comfort."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Tempo Traveller Features & Amenities in Pune"
-      },
-      {
-        "type": "points",
-        "title": "Group Coach Specifications:",
-        "items": [
-          "Multiple Seating Formats: Available in 13-seater, 17-seater, and 20-seater configurations.",
-          "Plush Reclining Pushback Seats: 2x1 luxury seating with ample legroom and armrests.",
-          "Ducted Roof-Mounted AC: Powerful dual-compressor air conditioning for uniform cabin cooling.",
-          "Dedicated Luggage Hold: Separate rear deck accommodating heavy baggage, wedding gifts, and gear.",
-          "Doorstep Pickup in Pune: Prompt arrival at your society, office park, or event venue."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Ideal Group Travel Occasions from Pune"
-      },
-      {
-        "type": "paragraph",
-        "text": "Our Tempo Travellers in Pune are frequently chartered for destination weddings, Ashtavinayak and Shirdi pilgrimages, Konkan coastal road trips, and corporate team offsites in Lonavala and Mahabaleshwar."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What seating capacities are available for Tempo Traveller in Pune?",
-        "a": "We offer 13-seater, 17-seater, and 20-seater Force Tempo Travellers with individual pushback seats and separate driver cabins."
-      },
-      {
-        "q": "Are interstate permits and highway tolls included in group rentals?",
-        "a": "Yes, AJ Travels arranges all state permits (such as Goa or Gujarat) and provides transparent quotes with toll inclusions clearly outlined."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "ONE_WAY",
-      "pickupId": "pune",
-      "dropId": "mumbai",
-      "category": "TEMPO_TRAVELLER"
-    }
-  },
   "famous-beaches-near-pune-for-a-relaxing-weekend-outing": {
     "slug": "famous-beaches-near-pune-for-a-relaxing-weekend-outing",
     "canonicalUrl": "https://www.ajtravelspune.com/famous-beaches-near-pune-for-a-relaxing-weekend-outing/",
     "h1": "Famous Beaches Near Pune For A Relaxing Weekend Outing",
-    "metaTitle": "Famous Beaches Near Pune For A Relaxing Weekend Outing | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Famous Beaches Near Pune For A Relaxing Weekend Outing. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "metaTitle": "Best Beaches Near Pune for Weekend Cab Trips | AJ Travels",
+    "metaDesc": "Compare Alibaug, Kashid, Murud, Diveagar & Dapoli coastal beaches from Pune with Tamhini Ghat driving times and family cab options.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-04-25",
@@ -6668,119 +5588,62 @@ export const livePagesContent = {
       "category": "SEDAN"
     }
   },
-  "must-seen-weekend-getaways-from-pune": {
-    "slug": "must-seen-weekend-getaways-from-pune",
-    "canonicalUrl": "https://www.ajtravelspune.com/must-seen-weekend-getaways-from-pune/",
-    "h1": "Must Seen Weekend Getaways From Pune",
-    "metaTitle": "Must Seen Weekend Getaways From Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Must Seen Weekend Getaways From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
-    "category": "Travel Guide",
-    "author": "AJ Travels Editorial Desk",
-    "publishedDate": "2024-04-25",
-    "readTime": "5 min read",
-    "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Must Seen Weekend Getaways From Pune. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
-    "content": [
-      {
-        "type": "intro",
-        "text": "Planning a visit or road trip related to Must Seen Weekend Getaways From Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Planning Your Journey: Must Seen Weekend Getaways From Pune"
-      },
-      {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What is the best way to travel to Must Seen Weekend Getaways From Pune from Pune?",
-        "a": "Booking a private chauffeur-driven cab with AJ Travels is the most convenient option, providing complete itinerary flexibility, doorstep pickup, and zero driving fatigue."
-      },
-      {
-        "q": "Can I customize rest stops and sightseeing on the way?",
-        "a": "Yes, with our round-trip and outstation rental packages, you have full freedom to make scenic viewpoint stops, breakfast halts, and custom photo breaks."
-      }
-    ],
-    "relatedLinks": [
-      {
-        "title": "Pune to Mumbai Taxi Service",
-        "url": "/pune-to-mumbai-taxi/"
-      },
-      {
-        "title": "Tempo Traveller on Rent in Pune",
-        "url": "/tempo-traveller-on-rent-in-pune/"
-      },
-      {
-        "title": "Car Rental in Pune with Driver",
-        "url": "/car-rental-in-pune-with-driver/"
-      }
-    ],
-    "bookingDefaults": {
-      "tripType": "OUTSTATION",
-      "pickupId": "pune",
-      "pickupName": "Pune & PCMC",
-      "category": "SEDAN"
-    }
-  },
   "places-to-visit-for-a-one-day-trip-from-pune": {
     "slug": "places-to-visit-for-a-one-day-trip-from-pune",
     "canonicalUrl": "https://www.ajtravelspune.com/places-to-visit-for-a-one-day-trip-from-pune/",
-    "h1": "Places To Visit For A One Day Trip From Pune",
-    "metaTitle": "Places To Visit For A One Day Trip From Pune | Travel Guide - AJ Travels",
-    "metaDesc": "Explore Places To Visit For A One Day Trip From Pune. Road trip routes, travel tips, sightseeing highlights, and dependable car rental advice from AJ Travels Pune.",
+    "h1": "One-Day Trips from Pune — Dawn-to-Dusk Cab Circuits",
+    "metaTitle": "One-Day Trips from Pune | Same-Day Cab Guide - AJ Travels",
+    "metaDesc": "Top one-day sightseeing circuits from Pune within 100 km: Sinhagad Fort, Jejuri, Alandi-Dehu, Panshet & Pawna Lake in an 8hr or 12hr private AC cab.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2024-04-12",
     "readTime": "5 min read",
     "heroImg": "/assets/hero-luxury-cars.jpg",
-    "summary": "Comprehensive guide to Places To Visit For A One Day Trip From Pune. Discover top attractions, optimal driving routes, and comfortable car rental with driver from Pune.",
+    "summary": "Short sunrise-to-sunset drives within 45–100 km of Pune ideal for same-day round-trip sedans and family SUVs without overnight hotel costs.",
     "content": [
       {
         "type": "intro",
-        "text": "Planning a visit or road trip related to Places To Visit For A One Day Trip From Pune? Maharashtra offers an incredible diversity of historic hill forts, serene coastal beaches, sacred pilgrimage shrines, and lush mountain ghats. AJ Travels provides well-maintained chauffeured vehicles so you can travel at your own pace without driving stress."
+        "text": "Short on leave days? Several heritage forts, lakes, and pilgrimage shrines sit under two hours from central Pune and PCMC, making an 8hr/80km or 12hr/120km chauffeur cab the most convenient way to return comfortably before dinner."
       },
       {
         "type": "heading",
         "level": 2,
-        "title": "Planning Your Journey: Places To Visit For A One Day Trip From Pune"
+        "title": "Same-Day Pune Sightseeing Loops"
       },
       {
-        "type": "points",
-        "title": "Key Travel Recommendations:",
-        "items": [
-          "Choose the Right Vehicle: Book fuel-efficient Sedans for couples or spacious Ertiga and Innova Crysta for family luggage.",
-          "Punctual Highway Departures: Early morning departures minimize city exit delays and allow relaxed sightseeing.",
-          "Verified Experienced Chauffeurs: Travel with drivers who know the ghat curves, viewpoints, and reliable highway food plazas.",
-          "Doorstep Pickup Across Pune: Enjoy departure right from your home or office in Pune or PCMC."
+        "type": "table",
+        "headers": [
+          "Day Circuit",
+          "Round-Trip Distance",
+          "Ideal Duration",
+          "Start Time Tip"
+        ],
+        "rows": [
+          [
+            "Sinhagad Fort + Khadakwasla Dam",
+            "70 km total",
+            "6–7 hours",
+            "Leave 6:00 AM for cool morning climb"
+          ],
+          [
+            "Jejuri Khandoba + Balaji Ketkawale",
+            "105 km total",
+            "7–8 hours",
+            "Combined cultural & temple loop"
+          ],
+          [
+            "Alandi + Dehu Temple Darshan",
+            "65 km total",
+            "5–6 hours",
+            "Smooth morning PCMC circuit"
+          ],
+          [
+            "Pawna Lake + Lohagad Base",
+            "125 km total",
+            "9–10 hours",
+            "Combine sunset views before Expressway return"
+          ]
         ]
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "title": "Travel in Comfort with AJ Travels"
-      },
-      {
-        "type": "paragraph",
-        "text": "Whether embarking on a one-day picnic near Pune, a multi-day family pilgrimage, or a corporate offsite, our 24/7 travel desk assists you with confirmed flat fares, transparent toll billing, and clean air-conditioned vehicles."
       }
     ],
     "faqs": [

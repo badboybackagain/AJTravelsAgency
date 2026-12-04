@@ -7,8 +7,8 @@
 export const homepageContent = {
   // 1. Homepage SEO & OpenGraph Metadata
   seo: {
-    pageTitle: "Car Rental in Pune with Driver | Outstation Cabs & Airport Transfers - AJ Travels",
-    metaDescription: "Book car rental in Pune with driver at transparent all-inclusive rates. Swift Dzire, Ertiga SUV, Innova Crysta, and Tempo Traveller for Pune to Mumbai, airport transfers, and outstation trips.",
+    pageTitle: "Car Rental in Pune with Driver & Cabs | AJ Travels",
+    metaDescription: "Book car rental in Pune with driver at transparent rates. Sedan, Ertiga SUV, Innova Crysta & Tempo Traveller for Pune to Mumbai, BOM airport & outstation.",
     canonicalUrl: "https://www.ajtravelspune.com/",
     h1Title: "Car Rental in Pune with Driver & Outstation Cab Service",
     h1Subtitle: "Reliable Intercity Cabs, Airport Transfers & Chauffeur-Driven Vehicles across Maharashtra",

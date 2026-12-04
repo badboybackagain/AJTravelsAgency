@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
+import { BookingAssuranceGuide } from '../components/BookingAssuranceGuide';
 import { EnquiryModal } from '../components/EnquiryModal';
 import { MobileStickyBar } from '../components/MobileStickyBar';
 import { usePageSeo } from '../hooks/usePageSeo';
@@ -239,6 +240,7 @@ export function VehicleDetailPage() {
             </Link>
           </div>
         </div>
+
         <Footer />
       </div>
     );
@@ -256,6 +258,7 @@ export function VehicleDetailPage() {
             <span>Return to Fleet Catalogue</span>
           </Link>
         </div>
+
         <Footer />
       </div>
     );
@@ -456,6 +459,8 @@ export function VehicleDetailPage() {
           </div>
         </div>
       </section>
+
+      <BookingAssuranceGuide variant="vehicle" />
 
       <Footer />
       <MobileStickyBar onOpenEnquiry={() => setIsEnquiryOpen(true)} />

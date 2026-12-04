@@ -23,8 +23,8 @@ import {
 export function AboutPage() {
   usePageSeo(
     'about',
-    'About AJ Travels | Car Rental & Outstation Cab Service in Pune',
-    'Discover AJ Travels, Pune’s trusted agency for chauffeur-driven car rental, intercity outstation cabs, and group Tempo Traveller rentals with transparent pricing.',
+    'About AJ Travels Pune | Chauffeur Car & Cab Agency',
+    'Discover AJ Travels, Pune’s trusted agency for chauffeur-driven car rental, intercity outstation cabs, and Tempo Travellers with transparent pricing.',
     'https://www.ajtravelspune.com/about-us/'
   );
 

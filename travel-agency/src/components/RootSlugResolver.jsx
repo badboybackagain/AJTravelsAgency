@@ -48,6 +48,22 @@ const LOCALITY_REDIRECT_TARGETS = {
   'bus-on-rent-in-pimpri-chinchwad': '/bus-on-rent-in-pune/',
   'bus-on-rent-in-wagholi': '/bus-on-rent-in-pune/',
   'bus-on-rent-in-wakad': '/bus-on-rent-in-pune/',
+  'corporate-car-leasing-agency-in-pcmc': '/corporate-car-leasing-company-in-pcmc/',
+  'corporate-car-rental-services-in-pune': '/services/corporate-car-rental/',
+  'why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel': '/tempo-traveller-on-rent-in-pune/',
+  'tempo-traveller-for-a-family-trip-outside-pune': '/tempo-traveller-on-rent-in-pune/',
+  'reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips': '/tempo-traveller-on-rent-in-pune/',
+  'top-5-places-to-visit-in-summer-in-maharashtra': '/summer-holiday-destinations-near-pune/',
+  'places-to-visit-in-summer-in-maharashtra': '/summer-holiday-destinations-near-pune/',
+  'one-day-picnic-spots-in-summer-near-pune': '/summer-holiday-destinations-near-pune/',
+  'best-waterfalls-to-visit-near-pune-this-summer': '/summer-holiday-destinations-near-pune/',
+  'top-one-day-picnic-spots-in-monsoon-near-pune': '/places-to-visit-near-pune-in-monsoon/',
+  'must-seen-weekend-getaways-from-pune': '/best-weekend-getaways-from-pune/',
+  'road-trips-from-pune-for-a-weekend-getaways': '/best-weekend-getaways-from-pune/',
+  'peaceful-weekend-getaways-near-pune': '/best-weekend-getaways-from-pune/',
+  'picnic-spots-near-pune-for-a-one-day-trip': '/places-to-visit-for-a-one-day-trip-from-pune/',
+  'places-to-visit-from-pune-for-a-one-day-outing': '/places-to-visit-for-a-one-day-trip-from-pune/',
+  'how-to-choose-the-best-car-rental-agency-in-pune': '/how-to-choose-the-best-outstation-cab-service-in-pune/',
 };
 
 export function RootSlugResolver() {

@@ -35,12 +35,18 @@ import {
 import { bookingApi, fareApi, locationApi, otpApi, enquiryApi, API_BASE_URL } from '../services/api';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
+import { BookingAssuranceGuide } from '../components/BookingAssuranceGuide';
 import { usePageSeo } from '../hooks/usePageSeo';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './fare.css';
 
 export const BookingPage = () => {
-  usePageSeo('booking', 'Book Pune to Mumbai Cab Online | AJ Tours & Travels', undefined, 'https://www.ajtravelspune.com/booking/');
+  usePageSeo(
+    'booking',
+    'Book Pune to Mumbai Cab Online | AJ Travels',
+    'Reserve chauffeur-driven cabs, airport pickups, or Tempo Travellers online with AJ Travels Pune. Zero advance deposit, OTP confirmation & 24/7 dispatch.',
+    'https://www.ajtravelspune.com/booking/'
+  );
   const [searchParams] = useSearchParams();
   const locationState = useLocation();
   const navigate = useNavigate();
@@ -1417,6 +1423,8 @@ export const BookingPage = () => {
 
 
 
+
+      <BookingAssuranceGuide variant="booking" />
 
       <Footer />
     </div>

@@ -17,8 +17,8 @@ import {
 export function PrivacyPolicyPage() {
   usePageSeo(
     'privacy_policy',
-    'Privacy Policy | AJ Travels Pune Vehicle Rental Agency',
-    'Read the privacy policy of AJ Travels Pune. Information on passenger privacy, OTP phone verification security, and customer data protection standards.',
+    'Privacy Policy & Data Protection | AJ Travels Pune',
+    'Read the privacy policy of AJ Travels Pune covering passenger privacy, WhatsApp OTP phone verification security, and booking data protection.',
     'https://www.ajtravelspune.com/privacy-policy/'
   );
 

@@ -945,6 +945,22 @@ const ALIAS_CANONICAL_PATHS = new Set([
   '/bus-on-rent-in-pimpri-chinchwad',
   '/bus-on-rent-in-wagholi',
   '/bus-on-rent-in-wakad',
+  '/corporate-car-leasing-agency-in-pcmc',
+  '/corporate-car-rental-services-in-pune',
+  '/why-a-tempo-traveller-on-rent-in-pune-is-a-smart-choice-for-group-family-travel',
+  '/tempo-traveller-for-a-family-trip-outside-pune',
+  '/reasons-to-book-a-tempo-traveller-on-rent-for-your-outstation-trips',
+  '/top-5-places-to-visit-in-summer-in-maharashtra',
+  '/places-to-visit-in-summer-in-maharashtra',
+  '/one-day-picnic-spots-in-summer-near-pune',
+  '/best-waterfalls-to-visit-near-pune-this-summer',
+  '/top-one-day-picnic-spots-in-monsoon-near-pune',
+  '/must-seen-weekend-getaways-from-pune',
+  '/road-trips-from-pune-for-a-weekend-getaways',
+  '/peaceful-weekend-getaways-near-pune',
+  '/picnic-spots-near-pune-for-a-one-day-trip',
+  '/places-to-visit-from-pune-for-a-one-day-outing',
+  '/how-to-choose-the-best-car-rental-agency-in-pune',
 ]);
 
 function normalizeSitemapLoc(rawUrlOrPath, domain) {

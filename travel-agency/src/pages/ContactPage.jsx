@@ -24,8 +24,8 @@ import { DateInput } from '../components/DateInput';
 export function ContactPage() {
   usePageSeo(
     'contact',
-    'Contact AJ Travels Pune | 24/7 Car Rental & Cab Booking Desk',
-    'Contact AJ Travels Pune. Call +91 7447443536 / +91 8421051299 or WhatsApp for instant car rental with driver, outstation cabs, and airport transfer bookings.',
+    'Contact AJ Travels Pune | 24/7 Cab Dispatch Desk',
+    'Call +91 7447443536 or WhatsApp AJ Travels Pune for 24/7 car rental with driver, airport pickups (BOM/PNQ), outstation cabs, and Tempo Travellers.',
     'https://www.ajtravelspune.com/contact-us/'
   );
 

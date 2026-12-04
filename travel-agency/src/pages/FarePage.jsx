@@ -28,6 +28,7 @@ import {
 import { fareApi, locationApi, API_BASE_URL } from '../services/api';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
+import { BookingAssuranceGuide } from '../components/BookingAssuranceGuide';
 import { EnquiryModal } from '../components/EnquiryModal';
 import { SearchableLocationInput } from '../components/SearchableLocationInput';
 import { detectLocationRegion } from '../services/locationSearchService';
@@ -928,7 +929,12 @@ export const FarePage = () => {
   }
 
   // Reactive Page SEO hook
-  usePageSeo('fare', seoPageTitle, undefined, 'https://www.ajtravelspune.com/fare/');
+  usePageSeo(
+    'fare',
+    seoPageTitle,
+    'Calculate transparent Pune to Mumbai, BOM/PNQ airport, and outstation cab fares online. Expressway tolls included, Sedan/SUV/Innova Crysta rates & zero advance.',
+    'https://www.ajtravelspune.com/fare/'
+  );
 
   return (
     <div className="fare-page-wrapper">
@@ -1980,6 +1986,8 @@ export const FarePage = () => {
           }).`,
         }}
       />
+
+      <BookingAssuranceGuide variant="fare" />
 
       <Footer />
     </div>

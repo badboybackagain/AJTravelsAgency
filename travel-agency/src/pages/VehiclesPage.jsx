@@ -68,8 +68,8 @@ const cleanIdealFor = (text) => {
 export function VehiclesPage() {
   usePageSeo(
     'vehicles',
-    'Rental Cars & Tempo Travellers in Pune | Fleet Options - AJ Travels',
-    'Hire rental cars with driver in Pune: Swift Dzire, 6-seater Ertiga, Toyota Innova Crysta, and luxury 13 to 20-seater Force Tempo Travellers for outstation & airport trips.',
+    'Rental Cars, SUVs & Tempo Travellers Pune | AJ Travels',
+    'Hire chauffeur-driven cars in Pune: Swift Dzire, 6-seater Ertiga, Innova Crysta, and 13–20 seater Force Tempo Travellers for outstation & airport trips.',
     'https://www.ajtravelspune.com/vehicles/'
   );
 

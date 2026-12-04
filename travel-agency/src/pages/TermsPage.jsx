@@ -14,8 +14,8 @@ import {
 export function TermsPage() {
   usePageSeo(
     'terms',
-    'Terms & Conditions | Booking Policies - AJ Travels',
-    'Terms of service and booking conditions for AJ Travels Pune. Details on transparent all-inclusive toll pricing, cancellation terms, and chauffeur standards.',
+    'Terms & Conditions | Booking Policy - AJ Travels',
+    'Terms of service and cab booking conditions for AJ Travels Pune. Details on transparent toll inclusions, outstation limits, and cancellation terms.',
     'https://www.ajtravelspune.com/terms/'
   );
 
