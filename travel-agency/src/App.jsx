@@ -55,6 +55,14 @@ function MainWebsite() {
 
   useEffect(() => {
     const schemaId = 'home-page-schema';
+    const hasPrerenderedFaq = Array.from(
+      document.querySelectorAll('script[type="application/ld+json"]')
+    ).some((el) => el.id !== schemaId && el.textContent?.includes('"FAQPage"'));
+
+    if (hasPrerenderedFaq) {
+      return undefined;
+    }
+
     let scriptTag = document.getElementById(schemaId);
     if (!scriptTag) {
       scriptTag = document.createElement('script');
