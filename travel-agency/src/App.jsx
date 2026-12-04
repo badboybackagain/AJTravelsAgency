@@ -77,10 +77,10 @@ function MainWebsite() {
           'priceRange': '₹₹',
           'address': {
             '@type': 'PostalAddress',
-            'streetAddress': 'Kasarwadi Hub, Old Mumbai-Pune Highway',
-            'addressLocality': 'Pune',
+            'streetAddress': 'Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi',
+            'addressLocality': 'Pimpri-Chinchwad',
             'addressRegion': 'Maharashtra',
-            'postalCode': '411064',
+            'postalCode': '411034',
             'addressCountry': 'IN'
           },
           'areaServed': [

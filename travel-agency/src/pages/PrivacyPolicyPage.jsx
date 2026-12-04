@@ -124,7 +124,7 @@ export function PrivacyPolicyPage() {
                   <Mail size={14} /> {businessConfig.email}
                 </span>
                 <span className="policy-contact-pill">
-                  <MapPin size={14} /> Kasarwadi Hub, Pune 411064
+                  <MapPin size={14} style={{ flexShrink: 0 }} /> {businessConfig.address}
                 </span>
               </div>
             </div>

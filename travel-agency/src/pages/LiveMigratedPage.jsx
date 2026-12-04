@@ -107,9 +107,9 @@ function LiveMigratedContent({ currentSlug }) {
         'email': businessConfig.email,
         'address': {
           '@type': 'PostalAddress',
-          'streetAddress': 'Old Mumbai–Pune Highway, Nashik Fata, Kasarawadi',
-          'addressLocality': 'Pune',
-          'postalCode': '411064',
+          'streetAddress': 'Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi',
+          'addressLocality': 'Pimpri-Chinchwad',
+          'postalCode': '411034',
           'addressRegion': 'Maharashtra',
           'addressCountry': 'IN'
         }

@@ -42,10 +42,10 @@ export const businessConfig: BusinessConfig = {
   whatsapp: "917447443536",
   email: "ajtravelpune@gmail.com",
   emailSupport: "support@ajtravelspune.com",
-  address: "Old Mumbai–Pune Highway, Nashik Fata, Kasarawadi, Pune 411064",
+  address: "Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi, Pimpri-Chinchwad, Pune, Maharashtra 411034",
   businessHours: "24 Hours / 7 Days a Week",
-  googleBusinessProfileUrl: "https://maps.google.com",
-  googleReviewUrl: "https://maps.google.com",
+  googleBusinessProfileUrl: "https://maps.google.com/?cid=16619934373345355876",
+  googleReviewUrl: "https://maps.google.com/?cid=16619934373345355876",
   dispatchDisclaimer: "Fast vehicle availability with a 30-minute dispatch/arrival target in supported areas, subject to location, traffic and vehicle availability.",
   serviceAreas: {
     pune: [

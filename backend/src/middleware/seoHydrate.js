@@ -211,7 +211,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "How can I book a car on rent in Pune with driver?",
-    a: "You can calculate fares and book instantly online through our Fare Calculator, or reach our 24/7 travel desk on WhatsApp or call at +91 91561 83915. Share your pickup address, destination, date, and preferred vehicle to receive confirmed pricing."
+    a: "You can calculate fares and book instantly online through our Fare Calculator, or reach our 24/7 travel desk on WhatsApp or call at +91 7447443536. Share your pickup address, destination, date, and preferred vehicle to receive confirmed pricing."
   },
   {
     q: "Which destinations do you serve from Pune?",

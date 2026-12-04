@@ -226,11 +226,17 @@ export const Footer = () => {
         .footer-contact-info p {
           font-size: 0.88rem;
           display: flex;
-          align-items: center;
+          align-items: flex-start;
           gap: 0.6rem;
           margin-bottom: 0.85rem;
           color: #F8FAFC;
           text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+          line-height: 1.5;
+        }
+
+        .footer-contact-info svg {
+          flex-shrink: 0;
+          margin-top: 0.22rem;
         }
 
         .footer-contact-info a {

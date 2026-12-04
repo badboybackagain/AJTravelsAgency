@@ -504,7 +504,7 @@ export const homepageContent = {
       category: "booking",
       categoryLabel: "Booking Process",
       q: "How can I book a car on rent in Pune with driver?",
-      a: "You can calculate fares and book instantly online through our Fare Calculator, or reach our 24/7 travel desk on WhatsApp or call at +91 91561 83915. Share your pickup address, destination, date, and preferred vehicle to receive confirmed pricing."
+      a: "You can calculate fares and book instantly online through our Fare Calculator, or reach our 24/7 travel desk on WhatsApp or call at +91 7447443536. Share your pickup address, destination, date, and preferred vehicle to receive confirmed pricing."
     },
     {
       id: 4,
@@ -553,7 +553,7 @@ export const homepageContent = {
     phoneRaw: "+917447443536",
     phoneSecondaryRaw: "+918421051299",
     whatsappNumber: "917447443536",
-    address: "Old Mumbai–Pune Highway, Nashik Fata, Kasarawadi, Pune 411064",
+    address: "Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi, Pimpri-Chinchwad, Pune, Maharashtra 411034",
     ctaButtons: {
       whatsapp: "Book on WhatsApp",
       call: "Call 24/7 Desk",

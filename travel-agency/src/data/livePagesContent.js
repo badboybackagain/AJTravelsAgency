@@ -3670,7 +3670,7 @@ export const livePagesContent = {
     "canonicalUrl": "https://www.ajtravelspune.com/contact-us/",
     "h1": "Contact AJ Travels Pune | 24/7 Car Rental Support Desk",
     "metaTitle": "Contact Us | AJ Travels Pune - 24/7 Cab Booking Desk",
-    "metaDesc": "Contact AJ Travels Pune. Call +91 91561 83915 or reach us via WhatsApp for instant car hire with driver, outstation cabs, and airport transfers.",
+    "metaDesc": "Contact AJ Travels Pune. Call +91 7447443536 or reach us via WhatsApp for instant car hire with driver, outstation cabs, and airport transfers.",
     "category": "Travel Guide",
     "author": "AJ Travels Editorial Desk",
     "publishedDate": "2025-06-19",
@@ -3691,9 +3691,9 @@ export const livePagesContent = {
         "type": "points",
         "title": "Direct Booking Channels:",
         "items": [
-          "Direct Phone Desk: Call +91 91561 83915 for immediate booking confirmation and quotes.",
-          "WhatsApp Desk: Message +91 91561 83915 with your travel date, pickup location, and vehicle requirement.",
-          "Central Dispatch Office: Kasarwadi, Pimpri-Chinchwad, Pune, Maharashtra 411034.",
+          "Direct Phone Desk: Call +91 7447443536 for immediate booking confirmation and quotes.",
+          "WhatsApp Desk: Message +91 7447443536 with your travel date, pickup location, and vehicle requirement.",
+          "Central Dispatch Office: Sagar Corner, Laxman Krupa Housing Society, Old Mumbai–Pune Highway, Nashik Phata, Kasarwadi, Pimpri-Chinchwad, Pune, Maharashtra 411034.",
           "Hours of Operation: 24 hours a day, 7 days a week, 365 days a year including holidays."
         ]
       },
