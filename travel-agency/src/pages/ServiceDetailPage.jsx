@@ -58,7 +58,7 @@ export function ServiceDetailPage() {
   const crystaFare = crystaMatch?.startingBaseFare ? `₹${crystaMatch.startingBaseFare.toLocaleString()}` : '₹4,899';
 
   const canonicalUrl = service
-    ? (service.slug.endsWith('-taxi') ? `https://www.ajtravelspune.com/${service.slug}/` : `https://www.ajtravelspune.com/services/${service.slug}`)
+    ? (service.slug.endsWith('-taxi') ? `https://www.ajtravelspune.com/${service.slug}/` : `https://www.ajtravelspune.com/services/${service.slug}/`)
     : undefined;
 
   usePageSeo(

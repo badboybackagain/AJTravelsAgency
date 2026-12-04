@@ -13,7 +13,7 @@ export function SitemapPage() {
     'sitemap',
     'Sitemap | Complete Website Directory - AJ Travels Pune',
     'Browse the complete customer-friendly sitemap of AJ Travels Pune. Easily navigate our intercity cab services, vehicle fleet, fare calculation tools, travel guides, and contact information.',
-    'https://www.ajtravelspune.com/sitemap'
+    'https://www.ajtravelspune.com/sitemap/'
   );
 
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
@@ -26,14 +26,14 @@ export function SitemapPage() {
   useEffect(() => {
     const canonicalTags = document.querySelectorAll('link[rel="canonical"]');
     if (canonicalTags.length > 0) {
-      canonicalTags[0].setAttribute('href', 'https://www.ajtravelspune.com/sitemap');
+      canonicalTags[0].setAttribute('href', 'https://www.ajtravelspune.com/sitemap/');
       for (let i = 1; i < canonicalTags.length; i++) {
         canonicalTags[i].remove();
       }
     } else {
       const canonicalTag = document.createElement('link');
       canonicalTag.setAttribute('rel', 'canonical');
-      canonicalTag.setAttribute('href', 'https://www.ajtravelspune.com/sitemap');
+      canonicalTag.setAttribute('href', 'https://www.ajtravelspune.com/sitemap/');
       document.head.appendChild(canonicalTag);
     }
 
@@ -51,8 +51,8 @@ export function SitemapPage() {
       '@graph': [
         {
           '@type': 'WebPage',
-          '@id': 'https://www.ajtravelspune.com/sitemap#webpage',
-          'url': 'https://www.ajtravelspune.com/sitemap',
+          '@id': 'https://www.ajtravelspune.com/sitemap/#webpage',
+          'url': 'https://www.ajtravelspune.com/sitemap/',
           'name': 'Sitemap | Complete Website Directory - AJ Travels Pune',
           'description': 'Customer-friendly directory of verified intercity cab services, vehicle fleet options, fare calculators, travel guides, and company support.',
           'breadcrumb': {
@@ -68,7 +68,7 @@ export function SitemapPage() {
                 '@type': 'ListItem',
                 'position': 2,
                 'name': 'Sitemap',
-                'item': 'https://www.ajtravelspune.com/sitemap'
+                'item': 'https://www.ajtravelspune.com/sitemap/'
               }
             ]
           }

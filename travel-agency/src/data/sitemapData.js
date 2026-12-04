@@ -117,9 +117,9 @@ export function getSitemapSections() {
   // 1. Main Pages
   const mainPages = [
     getItem('/', '', 'Home — AJ Travels'),
-    getItem('/booking', 'booking', 'Book Cab Online (Reservation Desk)'),
-    getItem('/fare', 'fare', 'Fare Calculator & Expressway Tolls'),
-    getItem('/sitemap', 'sitemap', 'HTML Sitemap (All Pages)')
+    getItem('/booking/', 'booking', 'Book Cab Online (Reservation Desk)'),
+    getItem('/fare/', 'fare', 'Fare Calculator & Expressway Tolls'),
+    getItem('/sitemap/', 'sitemap', 'HTML Sitemap (All Pages)')
   ].filter(Boolean);
 
   // 2. Company Information
@@ -136,7 +136,7 @@ export function getSitemapSections() {
   const coreServices = [
     getItem('/services/', '', 'Our Services Overview', 'Core Services'),
     ...servicesData.map(s =>
-      getItem('/services/' + s.slug, s.slug, s.title, 'Core Services')
+      getItem('/services/' + s.slug + '/', s.slug, s.title, 'Core Services')
     )
   ].filter(Boolean);
 
@@ -154,7 +154,7 @@ export function getSitemapSections() {
   const fleetClasses = [
     getItem('/vehicles/', '', 'Our Fleet Overview', 'Fleet Categories'),
     ...vehiclesData.map(v =>
-      getItem('/vehicles/' + v.slug, v.slug, v.name, 'Fleet Categories')
+      getItem('/vehicles/' + v.slug + '/', v.slug, v.name, 'Fleet Categories')
     )
   ].filter(Boolean);
 

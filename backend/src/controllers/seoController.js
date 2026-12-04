@@ -331,7 +331,7 @@ const STATIC_CODE_PAGES = [
     pageKey: 'sitemap-page',
     pageLabel: 'HTML Sitemap',
     pageUrl: '/sitemap',
-    canonicalUrl: `${SITE_DOMAIN}/sitemap`,
+    canonicalUrl: `${SITE_DOMAIN}/sitemap/`,
     seoTitle: 'Website Sitemap | Index of Pages & Corridors | AJ Travels',
     metaDescription: 'Complete HTML sitemap of AJ Travels Pune: intercity corridors, airport transfers, vehicle rentals, and destination guides.',
     isIndexable: true,
@@ -345,7 +345,7 @@ const STATIC_CODE_PAGES = [
     pageKey: 'vehicles-sedan',
     pageLabel: 'Fleet: Executive Sedan',
     pageUrl: '/vehicles/sedan',
-    canonicalUrl: `${SITE_DOMAIN}/vehicles/sedan`,
+    canonicalUrl: `${SITE_DOMAIN}/vehicles/sedan/`,
     seoTitle: 'Sedan Cab Rental Pune to Mumbai | Swift Dzire & Etios - AJ Travels',
     metaDescription: 'Book reliable 4-passenger AC sedan cabs for Pune to Mumbai and Mumbai to Pune. Fuel efficient, comfortable, with verified drivers.',
     isIndexable: true,
@@ -359,7 +359,7 @@ const STATIC_CODE_PAGES = [
     pageKey: 'vehicles-suv',
     pageLabel: 'Fleet: Ertiga SUV',
     pageUrl: '/vehicles/ertiga-suv',
-    canonicalUrl: `${SITE_DOMAIN}/vehicles/ertiga-suv`,
+    canonicalUrl: `${SITE_DOMAIN}/vehicles/ertiga-suv/`,
     seoTitle: 'Ertiga SUV Cab Rental Pune to Mumbai | 6 Seater - AJ Travels',
     metaDescription: 'Spacious 6-passenger Ertiga SUV for family travel between Pune and Mumbai. Generous luggage space and smooth highway ride.',
     isIndexable: true,
@@ -373,7 +373,7 @@ const STATIC_CODE_PAGES = [
     pageKey: 'vehicles-innova-crysta',
     pageLabel: 'Fleet: Innova Crysta',
     pageUrl: '/vehicles/innova-crysta',
-    canonicalUrl: `${SITE_DOMAIN}/vehicles/innova-crysta`,
+    canonicalUrl: `${SITE_DOMAIN}/vehicles/innova-crysta/`,
     seoTitle: 'Innova Crysta Rental Pune to Mumbai | Luxury Travel - AJ Travels',
     metaDescription: 'Premium Toyota Innova Crysta cab rental for executive and VIP intercity travel with reclining captain seats and superior suspension.',
     isIndexable: true,
@@ -387,7 +387,7 @@ const STATIC_CODE_PAGES = [
     pageKey: 'vehicles-tempo-traveller',
     pageLabel: 'Fleet: Tempo Traveller',
     pageUrl: '/vehicles/tempo-traveller',
-    canonicalUrl: `${SITE_DOMAIN}/vehicles/tempo-traveller`,
+    canonicalUrl: `${SITE_DOMAIN}/vehicles/tempo-traveller/`,
     seoTitle: 'Tempo Traveller on Rent in Pune | 13-17 Seater - AJ Travels',
     metaDescription: 'Hire 13 to 17-seater Tempo Travellers in Pune for group tours, corporate outings, and family weddings with pushback seats.',
     isIndexable: true,
@@ -896,15 +896,55 @@ const batchAutoFixPages = async (req, res) => {
 // GET /sitemap.xml  — generate XML sitemap (public, no auth)
 // Includes all eligible canonical public pages (core SPA pages + migrated pages)
 // ---------------------------------------------------------------------------
+const ALIAS_CANONICAL_PATHS = new Set([
+  '/book',
+  '/about',
+  '/contact',
+  '/privacy',
+  '/terms-and-conditions',
+  '/fleet',
+]);
+
+function normalizeSitemapLoc(rawUrlOrPath, domain) {
+  let pathname = '/';
+  if (rawUrlOrPath) {
+    if (rawUrlOrPath.startsWith('http')) {
+      try {
+        const parsed = new URL(rawUrlOrPath);
+        const host = parsed.hostname.replace(/^www\./, '');
+        if (host !== 'ajtravelspune.com' && host !== 'ajtravelsagency.vercel.app') {
+          return { loc: rawUrlOrPath, normPath: parsed.pathname.replace(/\/$/, '') || '/' };
+        }
+        pathname = parsed.pathname || '/';
+      } catch (_) {
+        pathname = '/';
+      }
+    } else {
+      pathname = rawUrlOrPath.startsWith('/') ? rawUrlOrPath : `/${rawUrlOrPath}`;
+    }
+  }
+  const normPath = pathname.replace(/\/+$/, '') || '/';
+  const canonicalPath = normPath === '/' ? '/' : `${normPath}/`;
+  return { loc: `${domain}${canonicalPath}`, normPath };
+}
+
 const getSitemap = async (req, res) => {
   try {
     const domain = SITE_DOMAIN;
     let dbPages = [];
+    let dbBlogs = [];
     try {
-      dbPages = await prisma.seoMeta.findMany({
-        where:   { isIndexable: true },
-        orderBy: { pageUrl: 'asc' },
-      });
+      [dbPages, dbBlogs] = await Promise.all([
+        prisma.seoMeta.findMany({
+          where: { isIndexable: true },
+          orderBy: { pageUrl: 'asc' },
+        }),
+        prisma.blogPost.findMany({
+          where: { isPublished: true },
+          select: { slug: true, canonicalUrl: true, updatedAt: true },
+          orderBy: { slug: 'asc' },
+        }),
+      ]);
     } catch (dbErr) {
       console.warn('[SEO] getSitemap DB query warning:', dbErr.message);
     }
@@ -916,49 +956,34 @@ const getSitemap = async (req, res) => {
     for (const p of coreList) {
       if (p.isIndexable === false) continue;
       const pathPart = p.pageUrl || '/';
-      let loc;
-      if (p.canonicalUrl) {
-        if (p.canonicalUrl.startsWith('http')) {
-          try {
-            const cu = new URL(p.canonicalUrl);
-            loc = cu.hostname.replace(/^www\./, '') === 'ajtravelspune.com'
-              ? `${domain}${cu.pathname}`
-              : p.canonicalUrl;
-          } catch (_) {
-            loc = p.canonicalUrl;
-          }
-        } else {
-          loc = `${domain}${p.canonicalUrl}`;
-        }
-      } else {
-        loc = pathPart === '/' ? `${domain}/` : `${domain}${pathPart}`;
-      }
+      const rawNorm = pathPart.replace(/\/+$/, '') || '/';
+      if (ALIAS_CANONICAL_PATHS.has(rawNorm)) continue;
 
-      const priority = pathPart === '/' ? '1.0' : '0.8';
-      const changefreq = 'weekly';
+      const { loc, normPath } = normalizeSitemapLoc(p.canonicalUrl || pathPart, domain);
+      const priority = normPath === '/' ? '1.0' : (normPath === '/booking' || normPath === '/fare' ? '0.8' : '0.7');
+      const changefreq = normPath === '/' || normPath === '/booking' || normPath === '/fare' ? 'weekly' : 'monthly';
       const reliableDate = p.updatedAt
         ? new Date(p.updatedAt).toISOString().split('T')[0]
-        : (reliableLastmodMap.get(pathPart) || null);
+        : (reliableLastmodMap.get(normPath) || null);
 
-      urlMap.set(loc, {
-        loc,
-        lastmod: reliableDate,
-        changefreq,
-        priority,
-      });
+      if (!urlMap.has(loc)) {
+        urlMap.set(loc, {
+          loc,
+          lastmod: reliableDate,
+          changefreq,
+          priority,
+        });
+      }
     }
 
     // 2. Migrated content pages (articles, corridors, locality rentals, vehicles, corporate)
     for (const [slug, meta] of Object.entries(migratedPagesMap)) {
       if (!meta || !meta.canonical) continue;
+      if (ALIAS_CANONICAL_PATHS.has(`/${slug}`)) continue;
 
       try {
-        const u = new URL(meta.canonical);
-        const cleanPath = u.pathname;
-        const normPath = cleanPath.replace(/\/$/, '') || '/';
-        const loc = `${domain}${cleanPath}`;
+        const { loc, normPath } = normalizeSitemapLoc(meta.canonical, domain);
 
-        // Avoid duplicate canonical entries (e.g. 'about' and 'about-us' both point to /about-us/)
         if (!urlMap.has(loc)) {
           const lm = reliableLastmodMap.get(normPath) || null;
           urlMap.set(loc, {
@@ -971,12 +996,29 @@ const getSitemap = async (req, res) => {
       } catch (_) {}
     }
 
-    // Deterministic sorting: / (home) first, then /booking, /fare, then alphabetical
+    // 3. Published Database Blog Articles
+    for (const blog of dbBlogs) {
+      if (!blog || !blog.slug) continue;
+      const { loc, normPath } = normalizeSitemapLoc(blog.canonicalUrl || `/${blog.slug}/`, domain);
+      if (!urlMap.has(loc)) {
+        const lm = blog.updatedAt
+          ? new Date(blog.updatedAt).toISOString().split('T')[0]
+          : (reliableLastmodMap.get(normPath) || null);
+        urlMap.set(loc, {
+          loc,
+          lastmod: lm,
+          changefreq: 'monthly',
+          priority: '0.7',
+        });
+      }
+    }
+
+    // Deterministic sorting: / (home) first, then /booking/, /fare/, then alphabetical
     const entries = Array.from(urlMap.values()).sort((a, b) => {
       if (a.loc === `${domain}/`) return -1;
       if (b.loc === `${domain}/`) return 1;
-      if (a.loc === `${domain}/booking` && b.loc === `${domain}/fare`) return -1;
-      if (a.loc === `${domain}/fare` && b.loc === `${domain}/booking`) return 1;
+      if (a.loc === `${domain}/booking/` && b.loc === `${domain}/fare/`) return -1;
+      if (a.loc === `${domain}/fare/` && b.loc === `${domain}/booking/`) return 1;
       return a.loc.localeCompare(b.loc);
     });
 

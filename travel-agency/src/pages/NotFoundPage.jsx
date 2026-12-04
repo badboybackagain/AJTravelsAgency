@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
@@ -15,6 +15,21 @@ import { Footer } from '../components/Footer';
  * client-side for direct navigations.
  */
 export function NotFoundPage() {
+  useEffect(() => {
+    document.title = 'Page Not Found | AJ Travels';
+
+    let robotsTag = document.querySelector('meta[name="robots"]');
+    if (!robotsTag) {
+      robotsTag = document.createElement('meta');
+      robotsTag.setAttribute('name', 'robots');
+      document.head.appendChild(robotsTag);
+    }
+    robotsTag.setAttribute('content', 'noindex, nofollow');
+
+    const canonicalTags = document.querySelectorAll('link[rel="canonical"]');
+    canonicalTags.forEach((tag) => tag.remove());
+  }, []);
+
   return (
     <div style={{
       minHeight: '100vh',

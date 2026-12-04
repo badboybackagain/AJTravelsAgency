@@ -25,9 +25,16 @@ async function getSeoMetadata(pageKey) {
 
 function normalizeCanonicalUrl(url) {
   if (!url || typeof url !== 'string') return url;
-  return url
+  const hostFixed = url
     .replace(/^https?:\/\/ajtravelsagency\.vercel\.app/i, 'https://www.ajtravelspune.com')
     .replace(/^https?:\/\/ajtravelspune\.com/i, 'https://www.ajtravelspune.com');
+  try {
+    const parsed = new URL(hostFixed);
+    const cleanPath = parsed.pathname === '/' ? '/' : `${parsed.pathname.replace(/\/+$/, '')}/`;
+    return `${parsed.origin}${cleanPath}`;
+  } catch {
+    return hostFixed;
+  }
 }
 
 function updateCanonicalTag(canonicalUrl) {
