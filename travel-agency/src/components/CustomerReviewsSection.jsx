@@ -30,9 +30,9 @@ export function CustomerReviewsSection({ compact = false, routeLabel = 'Pune & M
               <div className="aj-score-row">
                 <span className="aj-score-number">{googleRatingSummary.rating}</span>
                 <div>
-                  <div className="aj-stars-row" aria-label="4.9 out of 5 stars">
+                  <div className="aj-stars-row" role="img" aria-label="4.9 out of 5 stars">
                     {Array.from({ length: 5 }).map((_, idx) => (
-                      <Star key={idx} size={17} fill="#F59E0B" color="#F59E0B" />
+                      <Star key={idx} size={17} fill="#F59E0B" color="#F59E0B" aria-hidden="true" />
                     ))}
                   </div>
                   <span className="aj-review-count-label">
@@ -69,9 +69,9 @@ export function CustomerReviewsSection({ compact = false, routeLabel = 'Pune & M
               {verifiedCustomerReviews.slice(0, 6).map((rev) => (
                 <article key={rev.id} className="aj-review-item">
                   <div className="aj-review-item-head">
-                    <div className="aj-stars-row">
+                    <div className="aj-stars-row" role="img" aria-label={`${rev.rating || 5} out of 5 stars`}>
                       {Array.from({ length: rev.rating || 5 }).map((_, i) => (
-                        <Star key={i} size={14} fill="#F59E0B" color="#F59E0B" />
+                        <Star key={i} size={14} fill="#F59E0B" color="#F59E0B" aria-hidden="true" />
                       ))}
                     </div>
                     <span className="aj-review-date">{rev.date}</span>

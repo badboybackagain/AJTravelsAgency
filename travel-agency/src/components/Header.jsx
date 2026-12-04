@@ -47,9 +47,11 @@ export const Header = ({ isDark = false, onOpenEnquiry }) => {
           }}
         >
           <img
-            src="/assets/aj-travels-logo.png"
+            src="/assets/aj-travels-logo.webp"
             alt="AJ Travels - Pune's Trusted Vehicle Rental Agency"
             className="brand-logo-img"
+            width="150"
+            height="32"
           />
         </Link>
 

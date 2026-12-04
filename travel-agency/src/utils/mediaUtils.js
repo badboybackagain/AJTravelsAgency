@@ -19,6 +19,11 @@ export const resolveMediaUrl = (url, fallback = '/assets/sedan.webp') => {
   if (trimmed.startsWith('/uploads')) {
     return `${API_BASE_URL || ''}${trimmed}`;
   }
+  if (trimmed === '/assets/minibus.jpg') return '/assets/minibus-sm.webp';
+  if (trimmed === '/assets/luxury.jpg') return '/assets/luxury-sm.webp';
+  if (trimmed === '/assets/hatchback.jpg') return '/assets/hatchback-sm.webp';
+  if (trimmed === '/assets/hero-luxury-cars.jpg') return '/assets/hero-luxury-cars-sm.webp';
+  if (trimmed === '/assets/img 4.jfif' || trimmed === '/assets/img%204.jfif') return '/assets/tempo-traveller-banner.webp';
   return trimmed;
 };
 

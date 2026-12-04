@@ -12,9 +12,12 @@ export const Footer = () => {
           <div className="footer-brand-col">
             <Link to="/" className="footer-brand" aria-label="AJ Travels Home">
               <img
-                src="/assets/aj-travels-logo.png"
+                src="/assets/aj-travels-logo.webp"
                 alt="AJ Travels - Pune's Trusted Vehicle Rental Agency"
                 className="footer-brand-logo-img"
+                loading="lazy"
+                width="160"
+                height="34"
               />
             </Link>
 

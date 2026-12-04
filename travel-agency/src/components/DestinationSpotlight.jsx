@@ -411,7 +411,7 @@ export const DestinationSpotlight = () => {
           </div>
 
           {/* Mobile Navigation Controls: Arrows and Dots */}
-          <div className="dest-mobile-controls" aria-label="Destination navigation">
+          <div className="dest-mobile-controls" role="group" aria-label="Destination navigation">
             <button
               type="button"
               className="dest-nav-arrow dest-nav-prev"
@@ -500,6 +500,8 @@ export const DestinationSpotlight = () => {
               <div className="spotlight-media-card">
                 <img
                   src={selectedDest.image}
+                  srcSet={selectedDest.image === '/assets/sedan.webp' ? '/assets/sedan-sm.webp 680w, /assets/sedan.webp 1376w' : undefined}
+                  sizes={selectedDest.image === '/assets/sedan.webp' ? '(max-width: 768px) 92vw, 520px' : undefined}
                   alt={selectedDest.title}
                   className="spotlight-media-img"
                   loading="eager"

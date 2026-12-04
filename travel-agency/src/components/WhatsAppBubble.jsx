@@ -67,7 +67,6 @@ export const WhatsAppBubble = () => {
         alignItems: 'flex-end',
         gap: '6px',
       }}
-      aria-label="Chat with AJ Travels on WhatsApp"
     >
       {/* Tooltip — visible only on hover/focus */}
       <div

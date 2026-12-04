@@ -1,11 +1,4 @@
 import { useEffect } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
-// Register ScrollTrigger plugin with GSAP
-if (typeof window !== 'undefined') {
-  gsap.registerPlugin(ScrollTrigger);
-}
 
 /**
  * useScrollReveal — High-Performance GSAP & ScrollTrigger motion system for AJ Travels.
@@ -33,10 +26,20 @@ export function useScrollReveal(dependencies = []) {
     }
 
     let ctx;
-    const initTimer = setTimeout(() => {
-      ctx = gsap.context(() => {
-        // Refresh ScrollTrigger to ensure accurate positions after route transition
-        ScrollTrigger.refresh();
+    let isCancelled = false;
+    const initTimer = setTimeout(async () => {
+      try {
+        const [{ default: gsap }, { ScrollTrigger }] = await Promise.all([
+          import('gsap'),
+          import('gsap/ScrollTrigger'),
+        ]);
+        if (isCancelled) return;
+        gsap.registerPlugin(ScrollTrigger);
+
+        ctx = gsap.context(() => {
+          requestAnimationFrame(() => {
+            if (!isCancelled) ScrollTrigger.refresh();
+          });
 
         // ── HERO SECTION: Always Statically Visible (LCP Element, Zero Blink/Flash) ──
         const heroSection = document.querySelector('#home');
@@ -149,6 +152,7 @@ export function useScrollReveal(dependencies = []) {
           }
         });
       });
+      } catch (_) {}
     }, 60);
 
     // 3. Failsafe fallback: ensure no content remains permanently invisible
@@ -159,6 +163,7 @@ export function useScrollReveal(dependencies = []) {
     }, 1200);
 
     return () => {
+      isCancelled = true;
       clearTimeout(initTimer);
       clearTimeout(safetyTimer);
       if (ctx) ctx.revert();

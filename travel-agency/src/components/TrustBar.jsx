@@ -51,6 +51,7 @@ export const TrustBar = () => {
     <div id="about" className="trust-connected-bar">
       <div
         className="trust-marquee-viewport"
+        role="region"
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
         aria-label="Verified Fleet and Service Features"

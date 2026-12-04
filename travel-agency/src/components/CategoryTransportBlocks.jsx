@@ -73,17 +73,20 @@ const CategoryOffersStrip = ({ cat, onBookCategory }) => {
     return () => observer.disconnect();
   }, []);
 
-  // Position at the start of middle set on mount
+  // Position at the start of middle set on mount without forcing synchronous reflow
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
-    if (container.scrollWidth > container.clientWidth + 10) {
-      const initialCard = container.children[routeCount];
-      if (initialCard) {
-        const initialLeft = initialCard.offsetLeft - (container.clientWidth - initialCard.clientWidth) / 2;
-        container.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+    const rafId = requestAnimationFrame(() => {
+      if (container.scrollWidth > container.clientWidth + 10) {
+        const initialCard = container.children[routeCount];
+        if (initialCard) {
+          const initialLeft = initialCard.offsetLeft - (container.clientWidth - initialCard.clientWidth) / 2;
+          container.scrollTo({ left: Math.max(0, initialLeft), behavior: 'auto' });
+        }
       }
-    }
+    });
+    return () => cancelAnimationFrame(rafId);
   }, [routeCount]);
 
   // Infinite Circular Auto-scroll loop for mobile viewports
@@ -457,6 +460,8 @@ export const CategoryTransportBlocks = () => {
               <div className="category-banner-side">
                 <img
                   src={cat.bgImg}
+                  srcSet={cat.bgImg === '/assets/sedan.webp' ? '/assets/sedan-sm.webp 680w, /assets/sedan.webp 1376w' : undefined}
+                  sizes={cat.bgImg === '/assets/sedan.webp' ? '(max-width: 768px) 92vw, 560px' : undefined}
                   alt={cat.title}
                   className="category-banner-img"
                   loading="lazy"

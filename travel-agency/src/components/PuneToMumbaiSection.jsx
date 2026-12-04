@@ -35,9 +35,12 @@ export const PuneToMumbaiSection = () => {
             <div className="split-media">
               <img
                 src={data.image}
+                srcSet={data.image === '/assets/sedan.webp' ? '/assets/sedan-sm.webp 680w, /assets/sedan.webp 1376w' : undefined}
+                sizes={data.image === '/assets/sedan.webp' ? '(max-width: 768px) 92vw, 560px' : undefined}
                 alt={data.imageAlt}
                 className="split-img rounded-img"
                 loading="lazy"
+                decoding="async"
               />
               <div className="media-overlay-badge">
                 <ShieldCheck size={16} color="#60A5FA" />

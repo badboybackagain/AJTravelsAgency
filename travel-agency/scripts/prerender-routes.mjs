@@ -225,7 +225,7 @@ function buildPrerenderShell({ routePath = '/', h1, subtitle, eyebrow, bodyHtml,
     <div class="aj-pre-nav-wrap">
       <header class="aj-pre-nav">
         <a href="/" class="aj-pre-brand" aria-label="AJ Travels Home">
-          <img src="/assets/aj-travels-logo.png" alt="AJ Travels Pune" />
+          <img src="/assets/aj-travels-logo.webp" alt="AJ Travels Pune" width="150" height="32" />
         </a>
         <nav aria-label="Main Navigation" class="aj-pre-links">
           <a href="/">Home</a>

@@ -3,23 +3,25 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import { Header } from './components/Header';
 import { HeroBooking } from './components/HeroBooking';
 import { TrustBar } from './components/TrustBar';
-import { DestinationSpotlight } from './components/DestinationSpotlight';
-import { CategoryTransportBlocks } from './components/CategoryTransportBlocks';
-import { PuneToMumbaiSection } from './components/PuneToMumbaiSection';
-import { MumbaiToPuneSection } from './components/MumbaiToPuneSection';
-import { OneWayRoundTripSection } from './components/OneWayRoundTripSection';
-import { VehicleDiscovery } from './components/VehicleDiscovery';
-import { BlogSection } from './components/BlogSection';
-import { FAQSection } from './components/FAQSection';
-import { CustomerReviewsSection } from './components/CustomerReviewsSection';
-import { Footer } from './components/Footer';
-import { MobileStickyBar } from './components/MobileStickyBar';
-import { EnquiryModal } from './components/EnquiryModal';
-import { WhatsAppBubble } from './components/WhatsAppBubble';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { usePageSeo } from './hooks/usePageSeo';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { homepageContent } from './data/homepageContent';
+
+// Lazy-load below-the-fold homepage sections so Hero & LCP render without JS parse delay
+const DestinationSpotlight    = lazy(() => import('./components/DestinationSpotlight').then(m => ({ default: m.DestinationSpotlight })));
+const CategoryTransportBlocks = lazy(() => import('./components/CategoryTransportBlocks').then(m => ({ default: m.CategoryTransportBlocks })));
+const PuneToMumbaiSection     = lazy(() => import('./components/PuneToMumbaiSection').then(m => ({ default: m.PuneToMumbaiSection })));
+const MumbaiToPuneSection     = lazy(() => import('./components/MumbaiToPuneSection').then(m => ({ default: m.MumbaiToPuneSection })));
+const OneWayRoundTripSection  = lazy(() => import('./components/OneWayRoundTripSection').then(m => ({ default: m.OneWayRoundTripSection })));
+const VehicleDiscovery        = lazy(() => import('./components/VehicleDiscovery').then(m => ({ default: m.VehicleDiscovery })));
+const BlogSection             = lazy(() => import('./components/BlogSection').then(m => ({ default: m.BlogSection })));
+const CustomerReviewsSection  = lazy(() => import('./components/CustomerReviewsSection').then(m => ({ default: m.CustomerReviewsSection })));
+const FAQSection              = lazy(() => import('./components/FAQSection').then(m => ({ default: m.FAQSection })));
+const Footer                  = lazy(() => import('./components/Footer').then(m => ({ default: m.Footer })));
+const MobileStickyBar         = lazy(() => import('./components/MobileStickyBar').then(m => ({ default: m.MobileStickyBar })));
+const EnquiryModal            = lazy(() => import('./components/EnquiryModal').then(m => ({ default: m.EnquiryModal })));
+const WhatsAppBubble          = lazy(() => import('./components/WhatsAppBubble').then(m => ({ default: m.WhatsAppBubble })));
 
 // Lazy-load heavy pages — keeps initial JS bundle small
 const AdminLogin     = lazy(() => import('./components/admin/AdminLogin').then(m => ({ default: m.AdminLogin })));
@@ -107,59 +109,50 @@ function MainWebsite() {
         <TrustBar />
       </div>
 
-      {/* 4. Top Pune ↔ Mumbai Destinations & Interactive Spotlight Banner */}
-      <div className="reveal">
-        <DestinationSpotlight />
-      </div>
+      {/* 4–13. Below-the-fold Homepage Sections */}
+      <Suspense fallback={null}>
+        <div className="reveal">
+          <DestinationSpotlight />
+        </div>
 
-      {/* 6. Express Transport Categories */}
-      <div className="reveal">
-        <CategoryTransportBlocks />
-      </div>
+        <div className="reveal">
+          <CategoryTransportBlocks />
+        </div>
 
-      {/* 7. Pune -> Mumbai Route Section */}
-      <div className="reveal">
-        <PuneToMumbaiSection />
-      </div>
+        <div className="reveal">
+          <PuneToMumbaiSection />
+        </div>
 
-      {/* 8. Mumbai -> Pune Route Section */}
-      <div className="reveal">
-        <MumbaiToPuneSection />
-      </div>
+        <div className="reveal">
+          <MumbaiToPuneSection />
+        </div>
 
-      {/* 9. One-Way & Round Trip */}
-      <div className="reveal">
-        <OneWayRoundTripSection />
-      </div>
+        <div className="reveal">
+          <OneWayRoundTripSection />
+        </div>
 
-      {/* 10. Fleet Vehicle Discovery */}
-      <div className="reveal">
-        <VehicleDiscovery />
-      </div>
+        <div className="reveal">
+          <VehicleDiscovery />
+        </div>
 
-      {/* 11. Curated Travel Guides & Route Advice */}
-      <div className="reveal">
-        <BlogSection />
-      </div>
+        <div className="reveal">
+          <BlogSection />
+        </div>
 
-      {/* 11.5 Verified Google Reviews & Kasarwadi Trust Hub */}
-      <div className="reveal">
-        <CustomerReviewsSection />
-      </div>
+        <div className="reveal">
+          <CustomerReviewsSection />
+        </div>
 
-      {/* 12. Frequently Asked Questions */}
-      <div className="reveal">
-        <FAQSection />
-      </div>
+        <div className="reveal">
+          <FAQSection />
+        </div>
 
-      {/* 13. Footer */}
-      <Footer />
+        <Footer />
 
-      {/* 14. Enquiry Modal */}
-      <EnquiryModal isOpen={isEnquiryOpen} onClose={() => setIsEnquiryOpen(false)} />
+        <EnquiryModal isOpen={isEnquiryOpen} onClose={() => setIsEnquiryOpen(false)} />
 
-      {/* 15. Mobile Sticky Bottom Bar + Desktop Floating Concierge */}
-      <MobileStickyBar onOpenEnquiry={() => setIsEnquiryOpen(true)} />
+        <MobileStickyBar onOpenEnquiry={() => setIsEnquiryOpen(true)} />
+      </Suspense>
     </div>
   );
 }
@@ -263,7 +256,9 @@ function App() {
       <AnalyticsTracker />
       <GlobalAnimationObserver />
       {/* Floating WhatsApp bubble — shown on all public pages, hidden on /admin/* */}
-      <WhatsAppBubble />
+      <Suspense fallback={null}>
+        <WhatsAppBubble />
+      </Suspense>
       <Suspense fallback={<PageLoader />}>
         <Routes>
           {/* Core Booking & Calculator SPA routes */}

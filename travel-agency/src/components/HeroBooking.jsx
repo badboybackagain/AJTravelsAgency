@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Car,
@@ -15,7 +15,6 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from 'lucide-react';
-import gsap from 'gsap';
 import { businessConfig } from '../config/business.config';
 import { locationApi } from '../services/api';
 import { homepageContent } from '../data/homepageContent';
@@ -37,7 +36,7 @@ let cachedMumbaiLocations = null;
 
 export const HeroBooking = () => {
   const navigate = useNavigate();
-  const swapBtnRef = useRef(null);
+  const [swapDeg, setSwapDeg] = useState(0);
 
   // Travel Mode: 'ONE_WAY' | 'ROUND_TRIP' | 'LOCAL'
   const [tripType, setTripType] = useState('ONE_WAY');
@@ -178,21 +177,9 @@ export const HeroBooking = () => {
     ? puneLocations
     : locations;
 
-  // Handle Swap Locations with GSAP Circular Animation
+  // Handle Swap Locations with lightweight GPU CSS transition
   const handleSwap = () => {
-    if (swapBtnRef.current) {
-      gsap.to(swapBtnRef.current, {
-        rotation: '+=180',
-        scale: 1.15,
-        duration: 0.35,
-        ease: 'back.out(2)',
-        onComplete: () => {
-          if (swapBtnRef.current) {
-            gsap.to(swapBtnRef.current, { scale: 1, duration: 0.15 });
-          }
-        },
-      });
-    }
+    setSwapDeg((d) => d + 180);
 
     const prevPickupId = pickupLocationId;
     const prevDropId = dropLocationId;
@@ -369,7 +356,7 @@ export const HeroBooking = () => {
             fetchPriority="high"
             width="1920"
             height="1080"
-            decoding="async"
+            decoding="sync"
           />
         </picture>
         <div className="hero-bg-overlay"></div>
@@ -522,9 +509,9 @@ export const HeroBooking = () => {
                     <div className="booking-swap-container-inline">
                       <button
                         type="button"
-                        ref={swapBtnRef}
                         onClick={handleSwap}
                         className="booking-swap-btn"
+                        style={{ transform: `rotate(${swapDeg}deg)`, transition: 'transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)' }}
                         title="Swap Locations"
                         aria-label="Swap Locations"
                       >
@@ -661,9 +648,9 @@ export const HeroBooking = () => {
                     <div className="booking-swap-container-inline">
                       <button
                         type="button"
-                        ref={swapBtnRef}
                         onClick={handleSwap}
                         className="booking-swap-btn"
+                        style={{ transform: `rotate(${swapDeg}deg)`, transition: 'transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)' }}
                         title="Swap Locations"
                         aria-label="Swap Locations"
                       >

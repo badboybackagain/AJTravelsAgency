@@ -288,7 +288,7 @@ export const homepageContent = {
         id: "minibus",
         title: "TEMPO TRAVELLER ON RENT",
         badge: "12, 17 & 20-SEATER COACHES",
-        bgImg: "/assets/img 4.jfif",
+        bgImg: "/assets/tempo-traveller-banner.webp",
         description: "Luxury high-roof Force Tempo Travellers with pushback seats, individual AC vents, and large luggage space. Ideal for wedding guest transfers, corporate offsites, and group pilgrimage tours.",
         routes: [
           {

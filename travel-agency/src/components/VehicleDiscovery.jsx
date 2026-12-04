@@ -107,9 +107,9 @@ export const VehicleDiscovery = () => {
 
     const categoryFallback = (
       db.category === 'SUV' ? '/assets/suv.webp' :
-      db.category === 'LUXURY' ? '/assets/luxury.jpg' :
-      db.category === 'MINIBUS' ? '/assets/minibus.jpg' :
-      db.category === 'HATCHBACK' ? '/assets/hatchback.jpg' :
+      db.category === 'LUXURY' ? '/assets/luxury-sm.webp' :
+      db.category === 'MINIBUS' ? '/assets/minibus-sm.webp' :
+      db.category === 'HATCHBACK' ? '/assets/hatchback-sm.webp' :
       '/assets/sedan.webp'
     );
 
@@ -408,7 +408,7 @@ export const VehicleDiscovery = () => {
 
         {/* Vehicles Cards Grid / Skeleton / Error States */}
         {loading ? (
-          <div className="vehicles-grid" aria-busy="true" aria-label="Loading verified vehicles">
+          <div className="vehicles-grid" role="status" aria-busy="true" aria-label="Loading verified vehicles">
             {[1, 2, 3, 4, 5, 6].map(n => (
               <div key={n} className="vehicle-card vehicle-card-skeleton">
                 <div className="vehicle-img-wrapper veh-skeleton-box veh-skeleton-img"></div>
@@ -472,11 +472,14 @@ export const VehicleDiscovery = () => {
                     <div className="vehicle-img-wrapper">
                       <img
                         src={v.image}
+                        srcSet={v.image === '/assets/sedan.webp' ? '/assets/sedan-sm.webp 680w, /assets/sedan.webp 1376w' : undefined}
+                        sizes={v.image === '/assets/sedan.webp' ? '(max-width: 768px) 92vw, 380px' : undefined}
                         alt={`${v.name} cab rental with chauffeur by AJ Travels`}
                         className="vehicle-img"
                         loading="lazy"
+                        decoding="async"
                         onError={(e) => {
-                          e.target.src = '/assets/sedan.webp';
+                          e.target.src = '/assets/sedan-sm.webp';
                         }}
                       />
                       <div className="vehicle-img-overlay"></div>
@@ -543,7 +546,7 @@ export const VehicleDiscovery = () => {
             </div>
 
             {/* Mobile Carousel Controls & Smooth Navigation */}
-            <div className="vehicles-mobile-controls" aria-label="Vehicle catalogue navigation">
+            <div className="vehicles-mobile-controls" role="group" aria-label="Vehicle catalogue navigation">
               <button
                 type="button"
                 className="veh-nav-arrow veh-nav-prev"

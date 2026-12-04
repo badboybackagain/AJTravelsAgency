@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, Clock, ArrowRight, BookOpen, Sparkles } from 'lucide-react';
 import { blogApi, normalizeBlogPost } from '../services/api';
+import { resolveMediaUrl } from '../utils/mediaUtils';
 import { blogPosts } from '../data/blogData';
 
 export const BlogSection = () => {
@@ -86,9 +87,12 @@ export const BlogSection = () => {
               <article key={article.slug} className="blog-card">
                 <Link to={`/blog/${article.slug}`} className="blog-card-media" tabIndex={-1} aria-hidden="true">
                   <img
-                    src={article.featuredImage}
+                    src={resolveMediaUrl(article.featuredImage)}
+                    srcSet={article.featuredImage === '/assets/sedan.webp' ? '/assets/sedan-sm.webp 680w, /assets/sedan.webp 1376w' : undefined}
+                    sizes={article.featuredImage === '/assets/sedan.webp' ? '(max-width: 768px) 92vw, 380px' : undefined}
                     alt={article.title}
                     loading="lazy"
+                    decoding="async"
                     className="blog-card-img"
                     onError={(e) => {
                       e.currentTarget.src = '/assets/pune-to-mumbai-premium-travel-banner.webp';
