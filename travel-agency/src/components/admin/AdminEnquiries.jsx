@@ -163,6 +163,7 @@ export const AdminEnquiries = () => {
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
   const [isQuickQuoteMode, setIsQuickQuoteMode] = useState(false);
   const [submittingQuote, setSubmittingQuote] = useState(false);
+  const [whatsappRetry, setWhatsappRetry] = useState(null);
   const [updatingQuoteId, setUpdatingQuoteId] = useState(null);
   const [convertingBookingId, setConvertingBookingId] = useState(null);
   const [viewingQuote, setViewingQuote] = useState(null);
@@ -392,6 +393,8 @@ export const AdminEnquiries = () => {
 
   const handleSubmitQuote = async (e) => {
     e.preventDefault();
+    if (submittingQuote) return;
+    const sendOnWhatsApp = e.nativeEvent?.submitter?.dataset?.sendWhatsapp === 'true';
     if (!isQuickQuoteMode && !selectedEnquiry) return;
     setQuoteError('');
 
@@ -456,6 +459,11 @@ export const AdminEnquiries = () => {
       }
     }
 
+    const whatsappTab = sendOnWhatsApp ? window.open('about:blank', '_blank') : null;
+    if (whatsappTab) {
+      try { whatsappTab.opener = null; } catch (_) {}
+    }
+    setWhatsappRetry(null);
     setSubmittingQuote(true);
     try {
       const payload = {
@@ -503,22 +511,26 @@ export const AdminEnquiries = () => {
         : await quoteApi.adminPrepareQuote(selectedEnquiry.id, payload);
       const savedQuote = res.data?.data;
 
+      const openSavedQuoteOnWhatsApp = (enquiry, quote, enquiryDisplayId) => {
+        if (!sendOnWhatsApp || !quote) {
+          whatsappTab?.close();
+          return;
+        }
+        const waUrl = getCustomerQuoteWhatsAppUrl({ enquiry, quote, enquiryDisplayId });
+        if (whatsappTab && !whatsappTab.closed) whatsappTab.location.href = waUrl;
+        else setWhatsappRetry({ url: waUrl });
+      };
+
       if (isQuickQuoteMode) {
+        openSavedQuoteOnWhatsApp({
+          name: resolvedCustomerName,
+          phone: formatWaPhoneNumber(payload.customerPhone),
+          pickup: payload.pickupLocation,
+          destination: payload.destination,
+        }, savedQuote);
         setIsQuoteModalOpen(false);
         setIsQuickQuoteMode(false);
-        await fetchEnquiries();
-        if (savedQuote) {
-          const waUrl = getCustomerQuoteWhatsAppUrl({
-            enquiry: {
-              name: resolvedCustomerName,
-              phone: formatWaPhoneNumber(payload.customerPhone),
-              pickup: payload.pickupLocation,
-              destination: payload.destination,
-            },
-            quote: savedQuote,
-          });
-          if (waUrl) window.open(waUrl, '_blank', 'noopener,noreferrer');
-        }
+        fetchEnquiries();
         return;
       }
 
@@ -557,16 +569,13 @@ export const AdminEnquiries = () => {
       );
 
       setIsQuoteModalOpen(false);
-      await loadQuotesForEnquiry(selectedEnquiry.id, { silent: true });
 
       if (savedQuote) {
-        const waUrl = getCustomerQuoteWhatsAppUrl({
-          enquiry: { ...selectedEnquiry, ...updatedEnqFields },
-          quote: savedQuote,
-          enquiryDisplayId: getEnquiryDisplayId(selectedEnquiry),
-        });
-        window.open(waUrl, '_blank', 'noopener,noreferrer');
-      }
+        openSavedQuoteOnWhatsApp(
+          { ...selectedEnquiry, ...updatedEnqFields }, savedQuote, getEnquiryDisplayId(selectedEnquiry)
+        );
+      } else whatsappTab?.close();
+      loadQuotesForEnquiry(selectedEnquiry.id, { silent: true });
 
       setFeedbackMsg({
         type: 'success',
@@ -574,6 +583,7 @@ export const AdminEnquiries = () => {
       });
       setTimeout(() => setFeedbackMsg(null), 6000);
     } catch (err) {
+      whatsappTab?.close();
       console.error('Failed to create quote:', err);
       setQuoteError(err.response?.data?.message || 'Failed to save quotation. Please check inputs and try again.');
     } finally {
@@ -1028,6 +1038,13 @@ export const AdminEnquiries = () => {
           >
             <X size={15} />
           </button>
+        </div>
+      )}
+      {whatsappRetry && (
+        <div role="status" style={{ display: 'flex', alignItems: 'center', gap: '.75rem', marginBottom: '1rem', padding: '.75rem 1rem', borderRadius: 10, background: '#EFF6FF', border: '1px solid #BFDBFE', color: '#1E40AF', fontSize: '.84rem' }}>
+          <span>Quotation saved. Open WhatsApp to send it to the customer.</span>
+          <a href={whatsappRetry.url} target="_blank" rel="noopener noreferrer" onClick={() => setWhatsappRetry(null)} style={{ color: '#1D4ED8', fontWeight: 700, whiteSpace: 'nowrap' }}>Open WhatsApp</a>
+          <button type="button" aria-label="Dismiss WhatsApp notice" onClick={() => setWhatsappRetry(null)} style={{ marginLeft: 'auto', background: 'none', border: 0, cursor: 'pointer', color: 'inherit' }}><X size={15} /></button>
         </div>
       )}
 
@@ -2436,6 +2453,7 @@ export const AdminEnquiries = () => {
 
                   <button
                     type="submit"
+                    data-send-whatsapp="true"
                     disabled={submittingQuote}
                     style={{
                       padding: '0.58rem 1.3rem',
