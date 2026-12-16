@@ -194,7 +194,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/:page(fare|booking|sitemap|about-us|contact-us|privacy-policy|terms|services|vehicles|blog)/",
+      "source": "/:page(fare|booking|sitemap|about-us|contact-us|privacy-policy|terms|services|vehicles|packages|blog)/",
       "destination": "/index.html"
     },
     {

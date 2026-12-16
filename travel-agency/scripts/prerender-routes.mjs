@@ -551,6 +551,14 @@ function collectRoutes() {
         .join('')}</ul>`,
     },
     {
+      path: '/packages/',
+      title: 'Tour & Travel Packages from Pune | AJ Travels',
+      description:
+        'Explore curated pilgrimage, hill station, and weekend tour packages from Pune including Ashtavinayak Darshan, Shirdi & Shani Shingnapur, and Mahabaleshwar.',
+      h1: 'Pilgrimage & Outstation Tour Packages',
+      subtitle: 'Private chauffeur-driven tour packages from Pune with clean AC vehicles, experienced drivers, and transparent custom quotes.',
+    },
+    {
       path: '/fare/',
       title: 'Cab Fleet & Fare Calculator | AJ Tours & Travels',
       description:
