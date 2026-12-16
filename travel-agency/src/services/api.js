@@ -480,8 +480,8 @@ export const blogApi = {
       sharedBlogsPromise = null;
     }
     if (!params || Object.keys(params).length === 0) {
-      if (sharedBlogsCache && sharedBlogsCache.length > 0) {
-        return Promise.resolve({ data: { success: true, data: sharedBlogsCache } });
+      if (sharedBlogsCache && sharedBlogsCache.data.length > 0) {
+        return Promise.resolve({ data: sharedBlogsCache });
       }
       if (sharedBlogsPromise) {
         return sharedBlogsPromise;
@@ -490,7 +490,7 @@ export const blogApi = {
         .get('/blogs', { timeout: 6000 })
         .then((res) => {
           if (res.data?.success && Array.isArray(res.data?.data)) {
-            sharedBlogsCache = res.data.data;
+            sharedBlogsCache = res.data;
           }
           return res;
         })

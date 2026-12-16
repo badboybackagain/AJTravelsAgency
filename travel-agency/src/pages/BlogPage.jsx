@@ -1,3 +1,5 @@
+import { ListingSearchBar } from '../components/ListingSearchBar';
+import { createMatcher, searchText, faqText } from '../utils/listingSearch';
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Header } from '../components/Header';
@@ -18,6 +20,37 @@ import {
   RefreshCw,
 } from 'lucide-react';
 
+// The API cache owns the first page. Invalidation also changes this key.
+const archives = new WeakMap();
+
+function completeArchive(first) {
+  if (!(first.totalPages > 1)) return first.data;
+  if (!archives.has(first.data)) {
+    const load = async () => {
+      const posts = [...first.data];
+      for (let page = 2; page <= first.totalPages; page++) {
+        const { data } = await blogApi.getAll({ page, limit: first.data.length });
+        if (!data.data?.length) throw new Error('Incomplete blog archive');
+        posts.push(...data.data);
+      }
+      return posts;
+    };
+    archives.set(first.data, load().catch(error => {
+      archives.delete(first.data);
+      throw error;
+    }));
+  }
+  return archives.get(first.data);
+}
+
+function articleText(post) {
+  return searchText([
+    post.title, post.summary, post.category, post.author, post.slug, post.metaDesc,
+    post.content?.map(b => [b.title, b.text, b.items, b.caption, b.headers, b.rows]),
+    faqText(post.faqs),
+  ]);
+}
+
 export function BlogPage() {
   usePageSeo(
     'blog',
@@ -26,18 +59,30 @@ export function BlogPage() {
     'https://www.ajtravelspune.com/blog/'
   );
 
+  const [query, setQuery] = useState('');
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState('ALL');
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
+  const [notice, setNotice] = useState('');
+
   const loadPosts = async () => {
     setLoading(true);
     setError(null);
+    setNotice('');
     try {
       const res = await blogApi.getAll();
-      const raw = res.data?.data || [];
+      let raw = res.data?.data || [];
+      if (raw.length) {
+        try {
+          raw = await completeArchive(res.data);
+        } catch {
+          setError('The full archive could not be loaded. Please retry.');
+          return;
+        }
+      }
       const normalized = raw.map(normalizeBlogPost);
       if (normalized.length > 0) {
         setPosts(normalized);
@@ -47,7 +92,7 @@ export function BlogPage() {
     } catch (err) {
       console.warn('Error loading published blogs, using static fallback guides:', err);
       setPosts(blogPosts);
-      setError(null);
+      setNotice('Live articles unavailable. Showing saved guides.');
     } finally {
       setLoading(false);
     }
@@ -70,12 +115,12 @@ export function BlogPage() {
     return dynamicList;
   }, [posts]);
 
-  // Filter articles based on selected category
+  const index = useMemo(() => posts.map(articleText), [posts]);
   const filteredPosts = useMemo(() => {
-    return posts.filter((post) => {
-      return selectedCategory === 'ALL' || post.category === selectedCategory;
-    });
-  }, [posts, selectedCategory]);
+    const matches = createMatcher(query);
+    return posts.filter((post, i) =>
+      (selectedCategory === 'ALL' || post.category === selectedCategory) && matches(index[i]));
+  }, [posts, selectedCategory, index, query]);
 
   // Primary featured post: check for isFeatured flag, otherwise default to first post
   const featuredPost = useMemo(() => {
@@ -104,9 +149,14 @@ export function BlogPage() {
             <h1 className="internal-hero-title">
               AJ Travels <span className="text-gradient">Travel Insights &amp; Guides</span>
             </h1>
-            <p className="internal-hero-subtitle">
-              Objective travel intelligence, Pune–Mumbai Expressway advice, weekend getaway recommendations, and vehicle rental tips curated by our highway travel specialists.
-            </p>
+            <div className="listing-hero-row">
+              <p className="internal-hero-subtitle">
+                Objective travel intelligence, Pune–Mumbai Expressway advice, weekend getaway recommendations, and vehicle rental tips curated by our highway travel specialists.
+              </p>
+              {!error && <ListingSearchBar label="Search blogs" placeholder="Search travel guides"
+                value={query} onChange={setQuery} count={filteredPosts.length}
+                busy={loading} notice={notice} />}
+            </div>
           </div>
         </div>
       </section>
@@ -209,7 +259,7 @@ export function BlogPage() {
           {!loading && !error && (
             <>
               {/* Featured Article Card (shown when looking at All) */}
-              {selectedCategory === 'ALL' && featuredPost && (
+              {!query.trim() && selectedCategory === 'ALL' && featuredPost && (
                 <div className="featured-article-card">
                   <div className="featured-img-side">
                     <img 
@@ -289,7 +339,7 @@ export function BlogPage() {
                 ))}
               </div>
 
-              {filteredPosts.length === 0 && (
+              {!query.trim() && filteredPosts.length === 0 && (
                 <div className="no-posts-box">
                   <BookOpen size={36} color="#94A3B8" />
                   <h3>No articles found</h3>
@@ -382,7 +432,7 @@ export function BlogPage() {
           border-bottom: 1px solid #E2E8F0;
           padding: 0.75rem 0;
           position: sticky;
-          top: 0;
+          top: calc(77px + env(safe-area-inset-top, 0px));
           z-index: 20;
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
         }
@@ -849,6 +899,7 @@ export function BlogPage() {
 
         @media (max-width: 768px) {
           .blog-controls-strip {
+            position: static;
             padding: 0.85rem 0;
             background: #F8FAFC;
             border-bottom: 1px solid #E2E8F0;
@@ -925,7 +976,7 @@ export function BlogPage() {
           .author-small {
             flex: 1;
             min-width: 0;
-            white-space: nowrap;
+            white-space: normal;
             overflow: hidden;
             text-overflow: ellipsis;
             font-size: 0.74rem;

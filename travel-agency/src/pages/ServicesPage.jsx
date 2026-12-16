@@ -1,3 +1,5 @@
+import { ListingSearchBar } from '../components/ListingSearchBar';
+import { createMatcher, searchText, faqText } from '../utils/listingSearch';
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
@@ -19,6 +21,12 @@ import {
   Navigation
 } from 'lucide-react';
 
+const serviceIndex = servicesData.map(service => searchText([
+  service.title, service.badge, service.tagline, service.overview, service.route,
+  service.pickupDefault, service.dropDefault, service.highlights, service.popularStops,
+  service.metaDesc, service.slug, faqText(service.faqs),
+]));
+
 export function ServicesPage() {
   usePageSeo(
     'services',
@@ -27,6 +35,9 @@ export function ServicesPage() {
     'https://www.ajtravelspune.com/services/'
   );
 
+  const [query, setQuery] = useState('');
+  const matches = createMatcher(query);
+  const filteredServices = servicesData.filter((_, i) => matches(serviceIndex[i]));
   const navigate = useNavigate();
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
 
@@ -67,9 +78,13 @@ export function ServicesPage() {
             <h1 className="internal-hero-title">
               Chauffeur-Driven Car Rental & <span className="text-gradient">Intercity Cab Services</span>
             </h1>
-            <p className="internal-hero-subtitle">
-              Punctual, fully insured, and verified chauffeured services connecting Pune with Mumbai, Maharashtra hill stations, IT parks, and international airports.
-            </p>
+            <div className="listing-hero-row">
+              <p className="internal-hero-subtitle">
+                Punctual, fully insured, and verified chauffeured services connecting Pune with Mumbai, Maharashtra hill stations, IT parks, and international airports.
+              </p>
+              <ListingSearchBar label="Search services" placeholder="Search services"
+                value={query} onChange={setQuery} count={filteredServices.length} />
+            </div>
           </div>
         </div>
       </section>
@@ -78,7 +93,7 @@ export function ServicesPage() {
       <section className="services-main-section">
         <div className="container">
           <div className="services-stack">
-            {servicesData.map((svc, idx) => {
+            {filteredServices.map((svc, idx) => {
               const serviceUrl = svc.slug.endsWith('-taxi') ? `/${svc.slug}/` : `/services/${svc.slug}/`;
               return (
               <div key={svc.slug} className={`service-showcase-card ${idx % 2 === 1 ? 'reverse-grid' : ''}`}>
@@ -538,6 +553,11 @@ export function ServicesPage() {
             border-radius: 10px;
             text-align: center;
           }
+        }
+        @media (max-width: 360px) {
+          .services-stack .service-showcase-card { grid-template-columns: minmax(0, 1fr); }
+          .svc-action-buttons, .svc-highlights-list { grid-template-columns: 1fr; }
+          .svc-route-meta-strip { flex-wrap: wrap; }
         }
       `}</style>
     </div>

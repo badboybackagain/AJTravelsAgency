@@ -1,3 +1,5 @@
+import { ListingSearchBar } from '../components/ListingSearchBar';
+import { createMatcher, searchText } from '../utils/listingSearch';
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
@@ -74,14 +76,17 @@ export function VehiclesPage() {
   );
 
   const navigate = useNavigate();
+  const [query, setQuery] = useState('');
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [dbVehicles, setDbVehicles] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [notice, setNotice] = useState('');
   const [error, setError] = useState('');
 
   const fetchFleet = (forceRefresh = false) => {
     setLoading(true);
     setError('');
+    setNotice('');
     vehicleApi.getAll({ forceRefresh })
       .then(res => {
         if (res.data?.data && res.data.data.length > 0) {
@@ -92,6 +97,7 @@ export function VehiclesPage() {
         setLoading(false);
       })
       .catch(err => {
+        setNotice('Live fleet unavailable. Showing saved vehicles.');
         console.warn('VehiclesPage: Using verified fleet template fallback:', err?.message);
         setDbVehicles(vehiclesData);
         setLoading(false);
@@ -152,7 +158,8 @@ export function VehiclesPage() {
       slug,
       name: item.name,
       category: item.category,
-      seatingCapacity: item.seatingCapacity || 4,
+      seatingCapacity: item.seatingCapacity ?? Number.parseInt(item.passengers, 10),
+      description: [item.description, item.overview, canonical?.overview],
       passengers: item.passengers || `${item.seatingCapacity || 4} Passengers`,
       image: cardImage,
       tag: canonical?.tag || (item.category === 'LUXURY' ? 'SUPREME COMFORT' : 'FLEET ADDITION'),
@@ -163,6 +170,12 @@ export function VehiclesPage() {
       displayStartingFare,
     };
   });
+
+  const matches = createMatcher(query, true);
+  const filteredVehicles = !query.trim() ? displayedVehicles : displayedVehicles.filter(v => matches(searchText([
+    v.name, v.category, v.models, v.passengers, v.tag, v.luggage, v.idealFor,
+    v.description, v.features, v.features.map(formatFeaturePoint),
+  ]), v.seatingCapacity));
 
   return (
     <div className="vehicles-page-wrapper">
@@ -185,9 +198,14 @@ export function VehiclesPage() {
             <h1 className="internal-hero-title">
               Chauffeur-Driven Cars & <span className="text-gradient">Tempo Travellers in Pune</span>
             </h1>
-            <p className="internal-hero-subtitle">
-              Every vehicle in our fleet is fully licensed, sanitized prior to each departure, and driven by a courteous, background-verified highway chauffeur.
-            </p>
+            <div className="listing-hero-row">
+              <p className="internal-hero-subtitle">
+                Every vehicle in our fleet is fully licensed, sanitized prior to each departure, and driven by a courteous, background-verified highway chauffeur.
+              </p>
+              {!error && <ListingSearchBar label="Search vehicles" placeholder="Search vehicles"
+                value={query} onChange={setQuery} count={filteredVehicles.length}
+                busy={loading} notice={notice} />}
+            </div>
           </div>
         </div>
       </section>
@@ -243,7 +261,7 @@ export function VehiclesPage() {
             </div>
           ) : (
             <div className="fleet-cards-grid">
-              {displayedVehicles.map(v => {
+              {filteredVehicles.map(v => {
                 return (
                 <div key={v.id || v.slug} className="fleet-card">
                   <div className="fleet-img-wrapper">
@@ -659,6 +677,7 @@ export function VehiclesPage() {
 
         .fleet-footer-row {
           display: flex;
+          flex-wrap: wrap;
           align-items: center;
           justify-content: space-between;
           border-top: 1px solid #F1F5F9;
