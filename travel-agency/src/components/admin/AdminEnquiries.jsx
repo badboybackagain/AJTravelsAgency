@@ -272,11 +272,13 @@ export const AdminEnquiries = () => {
     }
 
     const msgStr = String(enq.message || '');
-    const isPkgEnquiry = msgStr.includes('Package Enquiry:');
-    let pkgRate = '';
-    let pkgInfo = '';
-    if (isPkgEnquiry) {
-      const priceMatch = msgStr.match(/Pricing:\s*(?:Starting from\s*)?₹([\d,]+)/i);
+    const pkg = enq.packageDetails;
+    const isPkgEnquiry = Boolean(pkg) || msgStr.includes('Package Enquiry:');
+    let pkgRate = pkg?.pricingType === 'FIXED' ? String(pkg.packagePrice) : '';
+    let pkgInfo = pkg?.info || '';
+    if (!pkg && isPkgEnquiry) {
+      // Legacy package messages may list a starting price, never a confirmed rate.
+      const priceMatch = msgStr.match(/Pricing:\s*₹([\d,]+)/i);
       if (priceMatch) {
         pkgRate = priceMatch[1].replace(/,/g, '');
       }
@@ -1479,9 +1481,17 @@ export const AdminEnquiries = () => {
               </div>
             </div>
 
+            {selectedEnquiry.packageDetails && (
+              <section aria-label="Selected package" style={{ background: '#F0F9FF', padding: '0.75rem', borderRadius: 10, marginBottom: '0.85rem', fontSize: '0.8rem', overflowWrap: 'anywhere' }}>
+                <strong>{selectedEnquiry.packageDetails.name} · {selectedEnquiry.packageDetails.duration}</strong>
+                <div style={{ color: '#0369A1', fontWeight: 600 }}>{selectedEnquiry.packageDetails.price} · Not a confirmed quote</div>
+                <div style={{ whiteSpace: 'pre-line' }}>{selectedEnquiry.packageDetails.info}</div>
+                <small>Package ID: {selectedEnquiry.packageDetails.id}</small>
+              </section>
+            )}
             {selectedEnquiry.message && (
               <div style={{ fontSize: '0.78rem', color: '#334155', paddingBottom: '0.75rem', borderBottom: '1px solid #F1F5F9', marginBottom: '0.85rem' }}>
-                <span style={{ fontSize: '0.7rem', color: '#64748B', display: 'block', marginBottom: '0.15rem' }}>Special Requirements</span>
+                <span style={{ fontSize: '0.7rem', color: '#64748B', display: 'block', marginBottom: '0.15rem' }}>{selectedEnquiry.packageDetails ? 'Customer notes' : 'Special Requirements'}</span>
                 <span style={{ whiteSpace: 'pre-line' }}>{selectedEnquiry.message}</span>
               </div>
             )}

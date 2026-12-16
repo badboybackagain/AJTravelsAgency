@@ -61,7 +61,11 @@ function formatEnquiryMessage(enquiry) {
   const refCode = enquiry.enquiryNumber || enquiry.reference || (enquiry.id ? `ENQ-${enquiry.id.slice(-4).toUpperCase()}` : 'ENQ');
   const dateStr = enquiry.travelDate || 'Flexible / To be confirmed';
   const vehicleStr = enquiry.vehicle || 'Any Available';
-  const notesStr = enquiry.message ? `\n• *Notes:* ${enquiry.message}` : '';
+  const pkg = enquiry.packageDetails;
+  const packageStr = pkg
+    ? `\n• *Package:* ${pkg.name} (${pkg.duration})\n• *Package ID:* ${pkg.id}\n• *Listed fare:* ${pkg.price}${pkg.info ? '\n' + pkg.info : ''}`
+    : '';
+  const notesStr = enquiry.message ? `\n• *${pkg ? 'Customer notes' : 'Notes'}:* ${enquiry.message}` : '';
 
   return `🔔 *New Trip Enquiry — AJ Travels*
 ━━━━━━━━━━━━━━━━━━━━━━━━
@@ -69,7 +73,7 @@ function formatEnquiryMessage(enquiry) {
 • *Customer:* ${enquiry.name} (+${sanitizePhoneNumber(enquiry.phone)})
 • *Route:* ${enquiry.pickup || 'Pune'} ➔ ${enquiry.destination || 'Mumbai'}
 • *Date:* ${dateStr}
-• *Vehicle:* ${vehicleStr}${notesStr}
+• *Vehicle:* ${vehicleStr}${packageStr}${notesStr}
 ━━━━━━━━━━━━━━━━━━━━━━━━`;
 }
 

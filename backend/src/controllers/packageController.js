@@ -358,6 +358,7 @@ const deletePackage = async (req, res, next) => {
 };
 
 module.exports = {
+  formatPackageRow,
   listPublicPackages,
   getPublicPackageBySlug,
   listAdminPackages,

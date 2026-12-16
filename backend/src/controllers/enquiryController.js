@@ -6,6 +6,8 @@ const prisma = require('../utils/prisma');
 const { AppError } = require('../middleware/errorHandler');
 const { calculateFareQuote } = require('../services/fareCalculationService');
 const { parseQuoteDetails, cleanTermsText } = require('./quoteController');
+const { formatPackageRow } = require('./packageController');
+const { prefix, packageSnapshot, encodePackageMessage, unpackEnquiry } = require('../utils/packageEnquiry');
 const {
   sanitizePhoneNumber,
   isValidPhoneNumber,
@@ -27,6 +29,8 @@ const createEnquiry = async (req, res, next) => {
       date,
       vehicle,
       message,
+      packageId,
+      packageUpdatedAt,
       // Additional journey fields from Fallback submission:
       pickupAddress,
       dropAddress,
@@ -65,6 +69,20 @@ const createEnquiry = async (req, res, next) => {
     const cleanPhone = sanitizePhoneNumber(phone);
     if (!isValidPhoneNumber(cleanPhone)) {
       return next(new AppError('Please enter a valid 10-digit mobile number.', 400));
+    }
+
+    let packageDetails = null;
+    if (packageId !== undefined) {
+      if (typeof packageId !== 'string' || !packageId.trim() || (message != null && typeof message !== 'string')) {
+        return next(new AppError('Invalid package enquiry.', 400));
+      }
+      const row = await prisma.localVehicle.findFirst({
+        where: { id: packageId, category: 'PACKAGE', isActive: true },
+      });
+      if (!row || (packageUpdatedAt && row.updatedAt.toISOString() !== packageUpdatedAt)) {
+        return next(new AppError('This package has changed. Refresh the page to check its current details.', 409));
+      }
+      packageDetails = packageSnapshot(formatPackageRow(row));
     }
 
     // Server-side Authoritative Fare Calculation for enquiries:
@@ -112,7 +130,9 @@ const createEnquiry = async (req, res, next) => {
 
     let formattedMessage = '';
 
-    if (isFallbackRequest) {
+    if (packageDetails) {
+      formattedMessage = encodePackageMessage(packageDetails, message?.trim() || null);
+    } else if (isFallbackRequest) {
       const lines = [
         '[WEB DIRECT REQUEST — UNVERIFIED PHONE]',
         `Trip Type: ${tripType === 'ROUND_TRIP' ? 'Round Trip' : tripType === 'LOCAL' ? 'Local City Rental' : 'One Way'}`,
@@ -154,6 +174,9 @@ const createEnquiry = async (req, res, next) => {
       formattedMessage = lines.join('\n');
     } else {
       formattedMessage = message ? message.trim() : null;
+      if (formattedMessage?.startsWith(prefix)) {
+        formattedMessage = prefix + formattedMessage;
+      }
     }
 
     // Accidental double-tap / network retry suppression:
@@ -165,6 +188,7 @@ const createEnquiry = async (req, res, next) => {
         pickup: resolvedPickup,
         destination: resolvedDestination,
         travelDate: resolvedTravelDate,
+        ...(packageDetails && { message: formattedMessage }),
         createdAt: {
           gte: new Date(Date.now() - 10 * 1000),
         },
@@ -202,7 +226,7 @@ const createEnquiry = async (req, res, next) => {
     });
 
     // 2. Trigger WhatsApp notification asynchronously (isolated; never fails enquiry)
-    sendEnquiryNotification(enquiry).catch((notifErr) => {
+    sendEnquiryNotification(unpackEnquiry(enquiry)).catch((notifErr) => {
       console.error('Enquiry WhatsApp dispatch notice:', notifErr.message);
     });
 
@@ -298,7 +322,7 @@ const adminGetEnquiries = async (req, res, next) => {
         : [];
       const activeQuote = normalizedQuotes.find((q) => q.status !== 'SUPERSEDED') || normalizedQuotes[0] || null;
       return {
-        ...enq,
+        ...unpackEnquiry(enq),
         quotes: normalizedQuotes,
         latestQuote: activeQuote,
         enquiryNumber,
@@ -331,7 +355,7 @@ const adminUpdateEnquiryStatus = async (req, res, next) => {
       data: { status },
     });
 
-    res.json({ success: true, message: `Enquiry marked as ${status}`, data: updated });
+    res.json({ success: true, message: `Enquiry marked as ${status}`, data: unpackEnquiry(updated) });
   } catch (err) {
     next(err);
   }

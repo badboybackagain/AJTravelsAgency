@@ -20,14 +20,15 @@ import { getWhatsAppLink } from '../utils/whatsapp';
 import { enquiryApi } from '../services/api';
 import { DateInput } from './DateInput';
 
-export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
+export const EnquiryModal = ({ isOpen, onClose, initialData = null, selectedPackage: pkg = null }) => {
+  const packageVehicles = pkg?.availableVehicles || [];
   const [formData, setFormData] = useState({
     name: initialData?.name || '',
     phone: initialData?.phone || '',
-    pickup: initialData?.pickup || '',
-    destination: initialData?.destination || '',
+    pickup: pkg?.pickupLocation || initialData?.pickup || '',
+    destination: pkg?.destination || pkg?.name || initialData?.destination || '',
     date: initialData?.date || '',
-    vehicle: initialData?.vehicle || 'Executive Sedan',
+    vehicle: packageVehicles[0] || initialData?.vehicle || 'Executive Sedan',
     message: initialData?.message || ''
   });
 
@@ -71,6 +72,7 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
     setErrorMsg('');
     try {
       await enquiryApi.create({
+        ...(pkg && { packageId: pkg.id, packageUpdatedAt: pkg.updatedAt }),
         name: formData.name.trim(),
         phone: cleanPhone,
         pickup: formData.pickup.trim(),
@@ -98,12 +100,12 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
     destination: formData.destination,
     date: formData.date || 'Flexible',
     vehicle: formData.vehicle,
-    tripType: 'Enquiry'
+    tripType: pkg ? `Package enquiry - ${pkg.name} (${pkg.duration})` : 'Enquiry'
   });
 
   return (
     <div className="modal-overlay" onClick={onClose} role="dialog" aria-modal="true" aria-labelledby="enquiry-modal-title">
-      <div className="modal-content" onClick={(e) => e.stopPropagation()}>
+      <div className={pkg ? 'modal-content package-enquiry' : 'modal-content'} onClick={(e) => e.stopPropagation()}>
         {/* Top Accent Gradient Bar */}
         <div className="modal-top-accent" />
 
@@ -131,7 +133,9 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
             </h3>
 
             <p className="success-subtitle">
-              Thank you, <strong>{formData.name}</strong>. Our Pune–Mumbai travel desk is calculating your exact all-inclusive fare and will contact you on <strong>{formData.phone}</strong> shortly.
+              Thank you, <strong>{formData.name}</strong>. {pkg
+                ? <>Our travel desk will contact you on <strong>{formData.phone}</strong> to confirm availability and quote the final fare for {pkg.name}.</>
+                : <>Our Pune–Mumbai travel desk is calculating your exact all-inclusive fare and will contact you on <strong>{formData.phone}</strong> shortly.</>}
             </p>
 
             {/* Ticket Summary Card */}
@@ -186,15 +190,28 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
             <div className="modal-header">
               <div className="modal-eyebrow-pill">
                 <ShieldCheck size={13} />
-                <span>OFFICIAL TRAVEL DESK • BEST PRICE GUARANTEE</span>
+                <span>{pkg ? 'PACKAGE ENQUIRY' : 'OFFICIAL TRAVEL DESK • BEST PRICE GUARANTEE'}</span>
               </div>
               <h3 id="enquiry-modal-title" className="modal-title">
-                Check Availability & Get Fare
+                {pkg ? 'Request a package quote' : 'Check Availability & Get Fare'}
               </h3>
               <p className="modal-subtitle">
-                Enter your journey requirements to receive instant vehicle confirmation and fixed all-inclusive rates.
+                {pkg ? 'We’ll confirm availability and the final fare with you.' : 'Enter your journey requirements to receive instant vehicle confirmation and fixed all-inclusive rates.'}
               </p>
             </div>
+
+            {pkg && (
+              <section className="package-enquiry-summary" aria-label="Selected package">
+                <strong>{pkg.name}</strong>
+                <div>
+                  <span>{pkg.duration}</span>
+                  <b>{pkg.priceOnRequest ? 'Price on request' : (
+                    <>{pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹{Number(pkg.packagePrice).toLocaleString('en-IN')} per vehicle</>
+                  )}</b>
+                </div>
+                {pkg.additionalConditions && <p>{pkg.additionalConditions}</p>}
+              </section>
+            )}
 
             {/* Error Notification */}
             {errorMsg && (
@@ -330,10 +347,14 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
                       disabled={isSubmitting}
                       className="modal-select"
                     >
+                      {packageVehicles.length ? packageVehicles.map(name => (
+                        <option key={name} value={name}>{name}</option>
+                      )) : <>
                       <option value="Executive Sedan">Executive Sedan (Dzire / Etios • 4+1)</option>
                       <option value="Spacious SUV">Spacious SUV (Ertiga / Carens • 6+1)</option>
                       <option value="Premium Luxury">Premium Innova Crysta (7+1 Chauffeur)</option>
                       <option value="Luxury Mini Bus">Executive Tempo Traveller (12 - 20 Seater)</option>
+                      </>}
                     </select>
                   </div>
                 </div>
@@ -343,13 +364,13 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
               <div className="form-group full-width-group">
                 <label htmlFor="modal-enquiry-message">
                   <FileText size={13} className="label-icon text-gold" />
-                  <span>Trip Notes / Flight Timing <span className="optional">(Optional)</span></span>
+                  <span>{pkg ? 'Trip Notes' : 'Trip Notes / Flight Timing'} <span className="optional">(Optional)</span></span>
                 </label>
                 <textarea
                   id="modal-enquiry-message"
                   name="message"
                   rows={2}
-                  placeholder="e.g. Flight arrives T2 at 11:30 PM, require child car seat or large boot space."
+                  placeholder={pkg ? 'Add pickup instructions, extra stops or other requests.' : 'e.g. Flight arrives T2 at 11:30 PM, require child car seat or large boot space.'}
                   value={formData.message}
                   onChange={handleChange}
                   disabled={isSubmitting}
@@ -382,7 +403,7 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
               <div className="modal-trust-strip">
                 <span className="trust-item">⚡ 10-Min Response</span>
                 <span className="trust-dot">•</span>
-                <span className="trust-item">🛡️ Fixed All-Inclusive</span>
+                <span className="trust-item">{pkg ? 'Personalised quote' : '🛡️ Fixed All-Inclusive'}</span>
                 <span className="trust-dot">•</span>
                 <span className="trust-item">🚖 24/7 Pune & Mumbai Chauffeurs</span>
               </div>
@@ -429,6 +450,40 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
           overflow: hidden;
           animation: modalSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
+
+        .modal-content.package-enquiry {
+          max-height: calc(100vh - 2rem);
+          max-height: calc(100dvh - 2rem);
+          overflow-y: auto;
+          overscroll-behavior: contain;
+        }
+        .package-enquiry .modal-header { margin-bottom: .75rem; }
+        .package-enquiry .date-input-field::-webkit-calendar-picker-indicator {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+        .package-enquiry-summary {
+          margin-bottom: 1rem;
+          padding: .75rem .9rem;
+          background: #F0F9FF;
+          border: 1px solid #BAE6FD;
+          border-radius: 12px;
+          color: #0F172A;
+          font-size: .94rem;
+          overflow-wrap: anywhere;
+        }
+        .package-enquiry-summary div {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          gap: .15rem .65rem;
+          margin-top: .2rem;
+          color: #0369A1;
+          font-size: .84rem;
+        }
+        .package-enquiry-summary p { margin: .35rem 0 0; font-size: .78rem; line-height: 1.45; color: #475569; }
+        .package-enquiry .form-group { min-width: 0; }
 
         @keyframes modalSlideUp {
           from {

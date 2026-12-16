@@ -35,49 +35,6 @@ const FACILITY_LABELS = {
   driverFood: 'Driver Food',
 };
 
-function buildPackageEnquiryPayload(pkg) {
-  const includedList = [];
-  const extraList = [];
-  const facs = pkg.facilities || {};
-
-  Object.entries(FACILITY_LABELS).forEach(([key, label]) => {
-    const f = facs[key];
-    if (!f || f.status === 'NOT_APPLICABLE') return;
-    const detail = f.details ? ` (${f.details})` : '';
-    const amt = f.amount ? ` - ${f.amount}` : '';
-    if (f.status === 'INCLUDED') includedList.push(`${label}${detail}`);
-    if (f.status === 'EXTRA') extraList.push(`${label}${detail}${amt}`);
-  });
-
-  (pkg.customFacilities || []).forEach((cf) => {
-    if (!cf?.name) return;
-    const detail = cf.details ? ` (${cf.details})` : '';
-    if (cf.status === 'EXTRA') extraList.push(`${cf.name}${detail}`);
-    else includedList.push(`${cf.name}${detail}`);
-  });
-
-  const priceText = pkg.priceOnRequest
-    ? 'Price on Request'
-    : `${pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹${Number(pkg.packagePrice || 0).toLocaleString('en-IN')}`;
-
-  const lines = [
-    `Package Enquiry: ${pkg.name} (${pkg.duration})`,
-    `Pricing: ${priceText}`,
-    pkg.kmCovered ? `KM Covered: ${pkg.kmCovered}${pkg.extraKmCharge ? ` | Extra KM: ${pkg.extraKmCharge}` : ''}` : '',
-    includedList.length > 0 ? `Included: ${includedList.join(', ')}` : '',
-    extraList.length > 0 ? `Extra: ${extraList.join(', ')}` : '',
-    pkg.additionalConditions ? `Conditions: ${pkg.additionalConditions}` : '',
-  ].filter(Boolean);
-
-  const vehicles = Array.isArray(pkg.availableVehicles) ? pkg.availableVehicles : [];
-  return {
-    pickup: pkg.pickupLocation || 'Pune',
-    destination: pkg.destination ? `${pkg.name} (${pkg.destination})` : pkg.name,
-    vehicle: vehicles[0] || 'Executive Sedan',
-    message: lines.join(' | '),
-  };
-}
-
 export function PackagesPage() {
   usePageSeo(
     'packages',
@@ -91,7 +48,7 @@ export function PackagesPage() {
   const [attempt, setAttempt] = useState(0);
   const [expandedMap, setExpandedMap] = useState({});
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
-  const [enquiryInitialData, setEnquiryInitialData] = useState(null);
+  const [selectedPackage, setSelectedPackage] = useState(null);
 
   useEffect(() => {
     let mounted = true;
@@ -118,20 +75,14 @@ export function PackagesPage() {
     setExpandedMap((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const handleEnquirePackage = (pkg) => {
-    setEnquiryInitialData(buildPackageEnquiryPayload(pkg));
+  const openEnquiry = (pkg = null) => {
+    setSelectedPackage(pkg);
     setIsEnquiryOpen(true);
   };
 
   return (
     <div className="packages-page-wrapper">
-      <Header
-        onOpenEnquiry={() => {
-          setEnquiryInitialData(null);
-          setIsEnquiryOpen(true);
-        }}
-        isDark={false}
-      />
+      <Header onOpenEnquiry={() => openEnquiry()} isDark={false} />
 
       {/* Hero Section */}
       <section className="internal-hero-section">
@@ -378,7 +329,7 @@ export function PackagesPage() {
 
                         <button
                           type="button"
-                          onClick={() => handleEnquirePackage(pkg)}
+                          onClick={() => openEnquiry(pkg)}
                           className="pkg-enquire-btn"
                         >
                           <Send size={15} />
@@ -396,12 +347,14 @@ export function PackagesPage() {
       </section>
 
       <Footer />
-      <MobileStickyBar onOpenEnquiry={() => setIsEnquiryOpen(true)} />
-      <EnquiryModal
-        isOpen={isEnquiryOpen}
-        onClose={() => setIsEnquiryOpen(false)}
-        initialData={enquiryInitialData}
-      />
+      <MobileStickyBar onOpenEnquiry={() => openEnquiry()} />
+      {isEnquiryOpen && (
+        <EnquiryModal
+          isOpen
+          onClose={() => setIsEnquiryOpen(false)}
+          selectedPackage={selectedPackage}
+        />
+      )}
 
       <style>{`
         .packages-page-wrapper {
