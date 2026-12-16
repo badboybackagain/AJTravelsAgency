@@ -357,7 +357,7 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
                 />
               </div>
 
-              {/* Action Buttons & Submitting Feedback */}
+              {/* Action Button & Submitting Feedback */}
               <div className="modal-actions-wrapper">
                 <button
                   type="submit"
@@ -367,25 +367,15 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
                   {isSubmitting ? (
                     <>
                       <Loader2 size={16} className="modal-spinner" />
-                      <span>DISPATCHING ENQUIRY...</span>
+                      <span>SUBMITTING ENQUIRY...</span>
                     </>
                   ) : (
                     <>
                       <Send size={15} />
-                      <span>GET FREE FARE QUOTE</span>
+                      <span>SUBMIT ENQUIRY</span>
                     </>
                   )}
                 </button>
-
-                <a
-                  href={currentWALink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="modal-btn-whatsapp"
-                >
-                  <MessageSquare size={16} />
-                  <span>WHATSAPP CHAT</span>
-                </a>
               </div>
 
               {/* Trust Micro-Row */}
@@ -643,7 +633,7 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null }) => {
         /* Actions: Submit & WhatsApp */
         .modal-actions-wrapper {
           display: grid;
-          grid-template-columns: 1fr 1fr;
+          grid-template-columns: 1fr;
           gap: 0.75rem;
           margin-top: 1.15rem;
         }
