@@ -4,8 +4,6 @@
 // No physical files are persisted on disk.
 // ============================================================
 
-const PDFDocument = require('pdfkit');
-
 const TRIP_TYPE_LABELS = {
   ONE_WAY: 'One Way',
   ROUND_TRIP: 'Round Trip',
@@ -246,6 +244,16 @@ function generateQuotationPdfBuffer({ quote, enquiry }) {
 
   return new Promise((resolve, reject) => {
     try {
+      // Load PDFKit only on download, from its installed location so its font
+      // dependencies can resolve their adjacent binary files after bundling.
+      const { createRequire } = require('node:module');
+      const loadPdf = createRequire(__filename);
+      const PDFDocument = loadPdf('pdfkit');
+      // Explicit font imports let Vercel trace both faces used by this document.
+      PDFDocument.registerStdFonts(
+        loadPdf('pdfkit/standard-fonts/Helvetica'),
+        loadPdf('pdfkit/standard-fonts/HelveticaBold')
+      );
       const doc = new PDFDocument({
         size: 'A4',
         margin: 40,
