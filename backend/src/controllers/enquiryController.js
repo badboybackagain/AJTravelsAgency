@@ -5,6 +5,7 @@
 const prisma = require('../utils/prisma');
 const { AppError } = require('../middleware/errorHandler');
 const { calculateFareQuote } = require('../services/fareCalculationService');
+const { parseQuoteDetails, cleanTermsText } = require('./quoteController');
 const {
   sanitizePhoneNumber,
   isValidPhoneNumber,
@@ -272,14 +273,34 @@ const adminGetEnquiries = async (req, res, next) => {
 
     const enquiries = await prisma.enquiry.findMany({
       where,
+      include: {
+        quotes: {
+          orderBy: { createdAt: 'desc' },
+          include: {
+            booking: {
+              select: { id: true, status: true, fareTotal: true, createdAt: true },
+            },
+          },
+        },
+      },
       orderBy: { createdAt: 'desc' },
       take: 100,
     });
 
     const enriched = enquiries.map((enq) => {
       const enquiryNumber = idToNumberMap.get(enq.id) || `ENQ-${1000 + enquiries.length}`;
+      const normalizedQuotes = Array.isArray(enq.quotes)
+        ? enq.quotes.map((q) => ({
+            ...q,
+            terms: cleanTermsText(q.terms),
+            quoteDetails: parseQuoteDetails(q.terms),
+          }))
+        : [];
+      const activeQuote = normalizedQuotes.find((q) => q.status !== 'SUPERSEDED') || normalizedQuotes[0] || null;
       return {
         ...enq,
+        quotes: normalizedQuotes,
+        latestQuote: activeQuote,
         enquiryNumber,
         reference: enquiryNumber,
         shortCode: enq.id ? enq.id.slice(-6).toUpperCase() : null,
@@ -316,8 +337,86 @@ const adminUpdateEnquiryStatus = async (req, res, next) => {
   }
 };
 
+/**
+ * POST /api/enquiries/admin — Admin Manual Phone-Call Enquiry Creation
+ * Creates an enquiry directly from admin panel without triggering WhatsApp gateway alerts.
+ */
+const adminCreateEnquiry = async (req, res, next) => {
+  try {
+    const {
+      name,
+      phone,
+      pickup,
+      destination,
+      drop,
+      pickupAddress,
+      dropAddress,
+      travelDate,
+      date,
+      vehicle,
+      message,
+    } = req.body;
+
+    const resolvedPickup = (pickup || pickupAddress || '').trim();
+    const resolvedDestination = (destination || drop || dropAddress || '').trim();
+    const resolvedTravelDate = (travelDate || date || '').trim() || null;
+    const resolvedVehicle = (vehicle || '').trim() || null;
+    const resolvedMessage = (message || '').trim() || null;
+
+    if (!name || !name.trim()) {
+      return next(new AppError('Customer name is required.', 400));
+    }
+    if (!phone || !phone.trim()) {
+      return next(new AppError('Mobile number is required.', 400));
+    }
+    if (!resolvedPickup) {
+      return next(new AppError('Pickup location is required.', 400));
+    }
+    if (!resolvedDestination) {
+      return next(new AppError('Drop location is required.', 400));
+    }
+
+    const cleanPhone = sanitizePhoneNumber(phone);
+    if (!isValidPhoneNumber(cleanPhone)) {
+      return next(new AppError('Please enter a valid 10-digit mobile number.', 400));
+    }
+
+    const enquiry = await prisma.enquiry.create({
+      data: {
+        name: name.trim(),
+        phone: cleanPhone,
+        pickup: resolvedPickup,
+        destination: resolvedDestination,
+        travelDate: resolvedTravelDate,
+        vehicle: resolvedVehicle,
+        message: resolvedMessage,
+        status: 'NEW',
+      },
+    });
+
+    const totalCount = await prisma.enquiry.count();
+    const enquiryNumber = `ENQ-${1000 + totalCount}`;
+
+    return res.status(201).json({
+      success: true,
+      message: `Enquiry ${enquiryNumber} created for ${enquiry.name}.`,
+      data: {
+        ...enquiry,
+        quotes: [],
+        latestQuote: null,
+        enquiryNumber,
+        reference: enquiryNumber,
+        shortCode: enquiry.id ? enquiry.id.slice(-6).toUpperCase() : null,
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
+};
+
 module.exports = {
   createEnquiry,
   adminGetEnquiries,
   adminUpdateEnquiryStatus,
+  adminCreateEnquiry,
 };

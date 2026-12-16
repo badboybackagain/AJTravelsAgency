@@ -89,6 +89,45 @@ const mockPrisma = {
     findUnique: async ({ where }) => {
       return mockDb.enquiries.find((e) => e.id === where.id) || null;
     },
+    findMany: async ({ select, orderBy, include } = {}) => {
+      let list = [...mockDb.enquiries];
+      if (orderBy?.createdAt === 'asc') {
+        list.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+      } else if (orderBy?.createdAt === 'desc') {
+        list.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+      }
+      return list.map((enq) => {
+        if (select) {
+          const picked = {};
+          for (const k of Object.keys(select)) {
+            if (select[k]) picked[k] = enq[k];
+          }
+          return picked;
+        }
+        const copy = { ...enq };
+        if (include?.quotes) {
+          copy.quotes = mockDb.quotes
+            .filter((q) => q.enquiryId === enq.id)
+            .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+            .map((q) => ({
+              ...q,
+              booking: mockDb.bookings.find((b) => b.quoteId === q.id) || null,
+            }));
+        }
+        return copy;
+      });
+    },
+    create: async ({ data }) => {
+      const newEnq = {
+        id: generateId('enq-uuid'),
+        ...data,
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      };
+      mockDb.enquiries.push(newEnq);
+      return { ...newEnq };
+    },
+    count: async () => mockDb.enquiries.length,
     update: async ({ where, data }) => {
       const enq = mockDb.enquiries.find((e) => e.id === where.id);
       if (!enq) throw new Error(`Enquiry ${where.id} not found`);
@@ -187,23 +226,39 @@ require.cache[require.resolve(prismaModulePath)] = {
   exports: mockPrisma,
 };
 
-// Now require controller — it will use the mocked Prisma client
+// Now require controllers — they will use the mocked Prisma client
 const quoteController = require('../src/controllers/quoteController');
+const whatsappService = require('../src/services/whatsappService');
+let enquiryNotifCalls = 0;
+whatsappService.sendEnquiryNotification = async () => {
+  enquiryNotifCalls++;
+  return { success: true };
+};
+const enquiryController = require('../src/controllers/enquiryController');
 
 // ── 4. Express Mock Helpers ────────────────────────────────────────────────
 function createMockReqRes({ params = {}, body = {}, query = {} } = {}) {
   const req = { params, body, query };
   let statusCode = 200;
   let jsonResponse = null;
+  let rawResponse = null;
   let errorResponse = null;
+  const headers = {};
 
   const res = {
+    setHeader: (name, value) => {
+      headers[String(name).toLowerCase()] = value;
+    },
     status: (code) => {
       statusCode = code;
       return res;
     },
     json: (payload) => {
       jsonResponse = payload;
+      return res;
+    },
+    send: (payload) => {
+      rawResponse = payload;
       return res;
     },
   };
@@ -218,6 +273,8 @@ function createMockReqRes({ params = {}, body = {}, query = {} } = {}) {
     next,
     getStatusCode: () => (errorResponse ? (errorResponse.statusCode || 500) : statusCode),
     getBody: () => (errorResponse ? { error: errorResponse.message, statusCode: errorResponse.statusCode || 500 } : jsonResponse),
+    getRawBody: () => rawResponse,
+    getHeaders: () => headers,
     getError: () => errorResponse,
   };
 }
@@ -606,6 +663,424 @@ async function runTestSuite() {
     });
   } catch (err) {
     results.push({ id: 10, title: 'Existing direct booking and unrelated WhatsApp functionality remain unchanged', status: 'FAIL', evidence: err.message });
+  }
+
+  // --------------------------------------------------------------------------
+  // TEST CASE 11: Admin can create a manual phone-call enquiry without sending WhatsApp alerts
+  // --------------------------------------------------------------------------
+  let manualEnquiry = null;
+  try {
+    const beforeCalls = enquiryNotifCalls;
+    const { req, res, next, getStatusCode, getBody } = createMockReqRes({
+      body: {
+        name: 'Vikram Joshi',
+        phone: '9876543210',
+        pickup: 'Wakad, Pune',
+        destination: 'Mumbai Airport T2',
+        travelDate: '2026-12-20 at 06:00 AM',
+        vehicle: 'Innova Crysta',
+        message: 'Called on desk phone',
+      },
+    });
+
+    await enquiryController.adminCreateEnquiry(req, res, next);
+    const status = getStatusCode();
+    const body = getBody();
+
+    assert.strictEqual(status, 201, `Expected status 201, got ${status}`);
+    assert.strictEqual(body.success, true);
+    assert.strictEqual(body.data.phone, '919876543210', 'Phone must normalize to 91 prefix');
+    assert.strictEqual(body.data.status, 'NEW');
+    assert.ok(body.data.enquiryNumber && body.data.enquiryNumber.startsWith('ENQ-'), 'Sequential enquiryNumber returned');
+    assert.strictEqual(enquiryNotifCalls, beforeCalls, 'Manual admin enquiry creation must NOT dispatch WASMS alerts');
+
+    manualEnquiry = body.data;
+    results.push({
+      id: 11,
+      title: 'Admin can create manual phone-call enquiry without triggering WASMS',
+      status: 'PASS',
+      evidence: `Created ${manualEnquiry.enquiryNumber} (${manualEnquiry.name}, ${manualEnquiry.phone}). WhatsApp notification calls: 0.`,
+    });
+  } catch (err) {
+    results.push({ id: 11, title: 'Admin can create manual phone-call enquiry without triggering WASMS', status: 'FAIL', evidence: err.message });
+  }
+
+  // --------------------------------------------------------------------------
+  // TEST CASE 12: Admin can manually mark quotation DECLINED / ACCEPTED and convert to booking
+  // --------------------------------------------------------------------------
+  try {
+    // 1. Prepare quote A for manual enquiry and mark DECLINED
+    const q1Res = createMockReqRes({
+      params: { id: manualEnquiry.id },
+      body: { vehicleCategory: 'SUV', vehicleName: 'Innova Crysta', tripType: 'ONE_WAY', baseFare: 4800, tollCharges: 430 },
+    });
+    await quoteController.prepareQuote(q1Res.req, q1Res.res, q1Res.next);
+    assert.strictEqual(q1Res.getStatusCode(), 201);
+    const qDeclineTarget = q1Res.getBody().data;
+
+    const decRes = createMockReqRes({
+      params: { id: manualEnquiry.id, quoteId: qDeclineTarget.id },
+      body: { status: 'DECLINED', reason: 'Customer opted for Sedan instead' },
+    });
+    await quoteController.adminUpdateQuoteStatus(decRes.req, decRes.res, decRes.next);
+    assert.strictEqual(decRes.getStatusCode(), 200);
+    assert.strictEqual(decRes.getBody().data.status, 'DECLINED');
+    assert.ok(decRes.getBody().data.declinedAt, 'declinedAt timestamp set');
+
+    // 2. Prepare revised quote B and manually mark ACCEPTED
+    const q2Res = createMockReqRes({
+      params: { id: manualEnquiry.id },
+      body: { vehicleCategory: 'SEDAN', vehicleName: 'Swift Dzire', tripType: 'ONE_WAY', baseFare: 2600, tollCharges: 430 },
+    });
+    await quoteController.prepareQuote(q2Res.req, q2Res.res, q2Res.next);
+    assert.strictEqual(q2Res.getStatusCode(), 201);
+    const qAcceptTarget = q2Res.getBody().data;
+
+    const accRes = createMockReqRes({
+      params: { id: manualEnquiry.id, quoteId: qAcceptTarget.id },
+      body: { status: 'ACCEPTED' },
+    });
+    await quoteController.adminUpdateQuoteStatus(accRes.req, accRes.res, accRes.next);
+    assert.strictEqual(accRes.getStatusCode(), 200);
+    assert.strictEqual(accRes.getBody().data.status, 'ACCEPTED');
+    assert.ok(accRes.getBody().data.acceptedAt, 'acceptedAt timestamp set');
+
+    // 3. Convert manually accepted quote to confirmed booking
+    const convRes = createMockReqRes({
+      params: { id: manualEnquiry.id, quoteId: qAcceptTarget.id },
+    });
+    await quoteController.convertToBooking(convRes.req, convRes.res, convRes.next);
+    assert.strictEqual(convRes.getStatusCode(), 201);
+    assert.strictEqual(convRes.getBody().data.fareTotal, 3030);
+
+    // 4. Verify already-booked quote status cannot be overwritten
+    const blockedRes = createMockReqRes({
+      params: { id: manualEnquiry.id, quoteId: qAcceptTarget.id },
+      body: { status: 'DECLINED' },
+    });
+    await quoteController.adminUpdateQuoteStatus(blockedRes.req, blockedRes.res, blockedRes.next);
+    assert.strictEqual(blockedRes.getStatusCode(), 409);
+
+    results.push({
+      id: 12,
+      title: 'Admin manual Accept/Decline status update & booking conversion works end-to-end',
+      status: 'PASS',
+      evidence: `Manual DECLINED & ACCEPTED persisted cleanly; quote #${qAcceptTarget.id} converted to confirmed booking (₹3030); booked quote status mutation blocked (409).`,
+    });
+  } catch (err) {
+    results.push({ id: 12, title: 'Admin manual Accept/Decline status update & booking conversion works end-to-end', status: 'FAIL', evidence: err.message });
+  }
+
+  // --------------------------------------------------------------------------
+  // TEST CASE 13: Simplified quotation builder calculations (calendar days, per-day rent/KM, charges, self-drive)
+  // --------------------------------------------------------------------------
+  try {
+    // 1. Per Day Rent: 15 Dec to 16 Dec = 2 Days, 2500/day = 5000 + Fixed Toll 300 = 5300; Extra as Actuals excluded
+    const perDayReq = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Vikas Kadam',
+        customerPhone: '9822334455',
+        pickupLocation: 'Pune',
+        destination: 'Akkalkot',
+        pickupDate: '2026-12-15',
+        returnDate: '2026-12-16',
+        vehicleType: 'SUV',
+        tripType: 'ROUND_TRIP',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'PER_DAY',
+        rateAmount: 2500,
+        kmCovered: 250,
+        kmAllowanceType: 'PER_DAY',
+        extraKmCharge: 15,
+        additionalInfo: 'Early morning 6 AM pickup',
+        charges: {
+          toll: { status: 'EXTRA_AS_ACTUALS', amount: 0 },
+          parking: { status: 'EXTRA_AS_ACTUALS', amount: 0 },
+          driverFood: { status: 'EXTRA_AS_ACTUALS', amount: 0 },
+          fuel: { status: 'INCLUDED', amount: 0 },
+        },
+      },
+    });
+    await quoteController.prepareQuote(perDayReq.req, perDayReq.res, perDayReq.next);
+    assert.strictEqual(perDayReq.getStatusCode(), 201);
+    const savedPerDay = perDayReq.getBody().data;
+    assert.strictEqual(savedPerDay.totalFare, 5000, '2 days * 2500 = 5000');
+    assert.strictEqual(savedPerDay.quoteDetails.totalRentalDays, 2, '15 Dec to 16 Dec = 2 calendar days');
+    assert.strictEqual(savedPerDay.quoteDetails.totalKmCovered, 500, '250 km/day * 2 days = 500 km');
+    assert.strictEqual(savedPerDay.quoteDetails.appliesReturnPolicy, true, 'Midnight return policy applies to Round Trip Per Day');
+
+    // 2. Self-drive ignores driverFood fixed charges even if sent, and includes fixed toll/fuel once
+    const selfDriveReq = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Sneha Patil',
+        customerPhone: '9822001122',
+        pickupLocation: 'Pune',
+        destination: 'Lonavala',
+        pickupDate: '2026-12-18',
+        returnDate: '2026-12-18',
+        vehicleType: 'Other',
+        customVehicleName: 'Toyota Fortuner',
+        tripType: 'OUTSTATION_RENTAL',
+        rentalType: 'SELF_DRIVE',
+        pricingType: 'FIXED',
+        rateAmount: 4500,
+        kmCovered: 300,
+        kmAllowanceType: 'TOTAL_TRIP',
+        extraKmCharge: 18,
+        charges: {
+          toll: { status: 'FIXED', amount: 300 },
+          parking: { status: 'NOT_APPLICABLE', amount: 0 },
+          driverFood: { status: 'FIXED', amount: 999 }, // Must be stripped for SELF_DRIVE
+          fuel: { status: 'FIXED', amount: 1200 },
+        },
+      },
+    });
+    await quoteController.prepareQuote(selfDriveReq.req, selfDriveReq.res, selfDriveReq.next);
+    assert.strictEqual(selfDriveReq.getStatusCode(), 201);
+    const savedSelfDrive = selfDriveReq.getBody().data;
+    assert.strictEqual(savedSelfDrive.totalFare, 6000, '4500 + 300 toll + 1200 fuel = 6000 (driverFood ignored)');
+    assert.strictEqual(savedSelfDrive.quoteDetails.charges.driverFood.status, 'NOT_APPLICABLE');
+    assert.strictEqual(savedSelfDrive.quoteDetails.totalRentalDays, 1);
+
+    // 3. Verify getEnquiryQuotes restores parsed quoteDetails cleanly
+    const listRes = createMockReqRes({ params: { id: 'enq-uuid-102' } });
+    await quoteController.getEnquiryQuotes(listRes.req, listRes.res, listRes.next);
+    assert.strictEqual(listRes.getStatusCode(), 200);
+    const foundSelfDrive = listRes.getBody().data.find((q) => q.id === savedSelfDrive.id);
+    assert.ok(foundSelfDrive && foundSelfDrive.quoteDetails, 'quoteDetails restored from saved record');
+    assert.strictEqual(foundSelfDrive.quoteDetails.vehicleDisplay, 'Toyota Fortuner');
+
+    results.push({
+      id: 13,
+      title: 'Simplified quotation calculations & quoteDetails persistence work accurately',
+      status: 'PASS',
+      evidence: 'Verified calendar-day calculation (15->16 Dec = 2d, ₹5000, 500km), fixed charge summing (₹6000), and Self-Drive driver charge exclusion.',
+    });
+  } catch (err) {
+    results.push({ id: 13, title: 'Simplified quotation calculations & quoteDetails persistence work accurately', status: 'FAIL', evidence: err.message });
+  }
+
+  // --------------------------------------------------------------------------
+  // TEST CASE 14: Validation rejects invalid dates, negative amounts, and missing custom vehicle
+  // --------------------------------------------------------------------------
+  try {
+    // 1. Return date before pickup date
+    const badDate = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Test',
+        customerPhone: '9876543210',
+        pickupLocation: 'Pune',
+        destination: 'Mumbai',
+        pickupDate: '2026-12-20',
+        returnDate: '2026-12-18',
+        vehicleType: 'Sedan',
+        tripType: 'ROUND_TRIP',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'PER_DAY',
+        rateAmount: 2000,
+      },
+    });
+    await quoteController.prepareQuote(badDate.req, badDate.res, badDate.next);
+    assert.strictEqual(badDate.getStatusCode(), 400);
+
+    // 2. Negative extraKmCharge
+    const negExtra = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Test',
+        customerPhone: '9876543210',
+        pickupLocation: 'Pune',
+        destination: 'Mumbai',
+        pickupDate: '2026-12-20',
+        vehicleType: 'Sedan',
+        tripType: 'ONE_WAY',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'FIXED',
+        rateAmount: 2500,
+        extraKmCharge: -10,
+      },
+    });
+    await quoteController.prepareQuote(negExtra.req, negExtra.res, negExtra.next);
+    assert.strictEqual(negExtra.getStatusCode(), 400);
+
+    // 3. Other vehicle without customVehicleName
+    const missingOther = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Test',
+        customerPhone: '9876543210',
+        pickupLocation: 'Pune',
+        destination: 'Mumbai',
+        pickupDate: '2026-12-20',
+        vehicleType: 'Other',
+        tripType: 'ONE_WAY',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'FIXED',
+        rateAmount: 2500,
+      },
+    });
+    await quoteController.prepareQuote(missingOther.req, missingOther.res, missingOther.next);
+    assert.strictEqual(missingOther.getStatusCode(), 400);
+
+    results.push({
+      id: 14,
+      title: 'Validation blocks invalid dates, negative amounts, and missing custom vehicle',
+      status: 'PASS',
+      evidence: 'HTTP 400 strictly returned for returnDate < pickupDate, negative extraKmCharge, and Other vehicle without customVehicleName.',
+    });
+  } catch (err) {
+    results.push({ id: 14, title: 'Validation blocks invalid dates, negative amounts, and missing custom vehicle', status: 'FAIL', evidence: err.message });
+  }
+
+  // ── Test 15: adminGetEnquiries persists quotes + latestQuote across reload ──
+  try {
+    const adminList = createMockReqRes({ query: { status: 'ALL' } });
+    await enquiryController.adminGetEnquiries(adminList.req, adminList.res, adminList.next);
+    assert.strictEqual(adminList.getStatusCode(), 200);
+    const body = adminList.getBody();
+    assert.strictEqual(body.success, true);
+    assert.ok(Array.isArray(body.data));
+
+    const targetEnq = body.data.find((e) => e.id === 'enq-uuid-102');
+    assert.ok(targetEnq, 'enq-uuid-102 present in admin list');
+    assert.ok(Array.isArray(targetEnq.quotes) && targetEnq.quotes.length >= 2, 'quotes hydrated in adminGetEnquiries');
+    assert.ok(targetEnq.latestQuote, 'latestQuote attached for table pill persistence');
+    const perDayQuote = targetEnq.quotes.find((q) => q.quoteDetails?.pricingType === 'PER_DAY');
+    const selfDriveQuote = targetEnq.quotes.find((q) => q.quoteDetails?.rentalType === 'SELF_DRIVE');
+    assert.ok(perDayQuote && perDayQuote.totalFare === 5000, 'PER_DAY quote (₹5000) persisted in adminGetEnquiries');
+    assert.ok(selfDriveQuote && selfDriveQuote.totalFare === 6000, 'SELF_DRIVE quote (₹6000) persisted in adminGetEnquiries');
+    assert.ok(targetEnq.latestQuote.quoteDetails, 'latestQuote includes parsed quoteDetails');
+
+    results.push({
+      id: 15,
+      title: 'adminGetEnquiries returns persisted quotes and latestQuote for admin table/reload visibility',
+      status: 'PASS',
+      evidence: `Hydrated ${targetEnq.quotes.length} quote(s) on enq-uuid-102 (PER_DAY ₹${perDayQuote.totalFare}, SELF_DRIVE ₹${selfDriveQuote.totalFare}) and attached latestQuote.`,
+    });
+  } catch (err) {
+    results.push({ id: 15, title: 'adminGetEnquiries returns persisted quotes and latestQuote for admin table/reload visibility', status: 'FAIL', evidence: err.message });
+  }
+
+  // ── Test 16: On-demand Download PDF streams valid %PDF- buffer (plus 404 & legacy fallback) ──
+  try {
+    const enq102Quotes = mockDb.quotes.filter((q) => q.enquiryId === 'enq-uuid-102');
+    const perDayQuote = enq102Quotes.find((q) => String(q.terms || '').includes('"pricingType":"PER_DAY"'));
+    const selfDriveQuote = enq102Quotes.find((q) => String(q.terms || '').includes('"rentalType":"SELF_DRIVE"'));
+    const legacyQuote = mockDb.quotes.find((q) => !String(q.terms || '').includes('<!--QUOTE_DETAILS:'));
+    assert.ok(perDayQuote && selfDriveQuote && legacyQuote, 'Found PER_DAY, SELF_DRIVE, and legacy quotes in mockDb');
+
+    // 1. Stream PDF via controller for PER_DAY quote
+    const pdfReq = createMockReqRes({
+      params: { id: perDayQuote.enquiryId, quoteId: perDayQuote.id },
+    });
+    await quoteController.downloadQuotePdf(pdfReq.req, pdfReq.res, pdfReq.next);
+    assert.strictEqual(pdfReq.getStatusCode(), 200);
+    const pdfHeaders = pdfReq.getHeaders();
+    assert.strictEqual(pdfHeaders['content-type'], 'application/pdf');
+    assert.ok(String(pdfHeaders['content-disposition']).includes('.pdf'));
+    const pdfBuf1 = pdfReq.getRawBody();
+    assert.ok(Buffer.isBuffer(pdfBuf1) && pdfBuf1.length > 500, 'Generated non-empty PER_DAY PDF buffer');
+    assert.strictEqual(pdfBuf1.subarray(0, 5).toString('ascii'), '%PDF-', 'Valid %PDF- header on PER_DAY PDF');
+
+    // 2. Stream PDF for SELF_DRIVE quote
+    const pdfSelfReq = createMockReqRes({
+      params: { id: selfDriveQuote.enquiryId, quoteId: selfDriveQuote.id },
+    });
+    await quoteController.downloadQuotePdf(pdfSelfReq.req, pdfSelfReq.res, pdfSelfReq.next);
+    assert.strictEqual(pdfSelfReq.getStatusCode(), 200);
+    const pdfBuf2 = pdfSelfReq.getRawBody();
+    assert.ok(Buffer.isBuffer(pdfBuf2) && pdfBuf2.subarray(0, 5).toString('ascii') === '%PDF-', 'Valid %PDF- header on SELF_DRIVE PDF');
+
+    // 3. Stream PDF for legacy quote fallback
+    const pdfLegacyReq = createMockReqRes({
+      params: { id: legacyQuote.enquiryId, quoteId: legacyQuote.id },
+    });
+    await quoteController.downloadQuotePdf(pdfLegacyReq.req, pdfLegacyReq.res, pdfLegacyReq.next);
+    assert.strictEqual(pdfLegacyReq.getStatusCode(), 200);
+    const pdfBuf3 = pdfLegacyReq.getRawBody();
+    assert.ok(Buffer.isBuffer(pdfBuf3) && pdfBuf3.subarray(0, 5).toString('ascii') === '%PDF-', 'Valid %PDF- header on legacy fallback PDF');
+
+    // 4. Mismatched enquiryId returns 404
+    const badPdfReq = createMockReqRes({
+      params: { id: 'enq-wrong-id', quoteId: perDayQuote.id },
+    });
+    await quoteController.downloadQuotePdf(badPdfReq.req, badPdfReq.res, badPdfReq.next);
+    assert.strictEqual(badPdfReq.getStatusCode(), 404);
+
+    results.push({
+      id: 16,
+      title: 'downloadQuotePdf streams valid on-demand %PDF- buffers (PER_DAY, SELF_DRIVE, legacy) & 404 guard',
+      status: 'PASS',
+      evidence: `Streamed PER_DAY (${pdfBuf1.length} B), SELF_DRIVE (${pdfBuf2.length} B), and legacy (${pdfBuf3.length} B) in-memory PDFs; mismatched enquiryId returned HTTP 404.`,
+    });
+  } catch (err) {
+    results.push({ id: 16, title: 'downloadQuotePdf streams valid on-demand %PDF- buffers (PER_DAY, SELF_DRIVE, legacy) & 404 guard', status: 'FAIL', evidence: err.message });
+  }
+
+  // ── Test 17: Manual Midnight Return Policy override persists across API & PDF ──
+  try {
+    const { resolvePdfData } = require('../src/services/quotePdfService');
+
+    // 1. Force appliesReturnPolicy = true on ONE_WAY + FIXED
+    const oneWayChecked = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Midnight OneWay',
+        customerPhone: '9822334455',
+        pickupLocation: 'Pune',
+        destination: 'Mumbai',
+        pickupDate: '2026-12-21',
+        vehicleType: 'Sedan',
+        tripType: 'ONE_WAY',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'FIXED',
+        rateAmount: 3000,
+        appliesReturnPolicy: true,
+      },
+    });
+    await quoteController.prepareQuote(oneWayChecked.req, oneWayChecked.res, oneWayChecked.next);
+    assert.strictEqual(oneWayChecked.getStatusCode(), 201);
+    const savedChecked = oneWayChecked.getBody().data;
+    assert.strictEqual(savedChecked.quoteDetails.appliesReturnPolicy, true);
+    const pdfChecked = resolvePdfData({ quote: savedChecked });
+    assert.ok(pdfChecked.rentalCondition && pdfChecked.rentalCondition.includes('midnight (12:00 AM)'), 'PDF includes midnight policy when manually checked on One Way');
+
+    // 2. Force appliesReturnPolicy = false on ROUND_TRIP + PER_DAY
+    const roundTripUnchecked = createMockReqRes({
+      params: { id: 'enq-uuid-102' },
+      body: {
+        customerName: 'Midnight Unchecked',
+        customerPhone: '9822334455',
+        pickupLocation: 'Pune',
+        destination: 'Lonavala',
+        pickupDate: '2026-12-22',
+        returnDate: '2026-12-23',
+        vehicleType: 'SUV',
+        tripType: 'ROUND_TRIP',
+        rentalType: 'WITH_DRIVER',
+        pricingType: 'PER_DAY',
+        rateAmount: 2500,
+        appliesReturnPolicy: false,
+      },
+    });
+    await quoteController.prepareQuote(roundTripUnchecked.req, roundTripUnchecked.res, roundTripUnchecked.next);
+    assert.strictEqual(roundTripUnchecked.getStatusCode(), 201);
+    const savedUnchecked = roundTripUnchecked.getBody().data;
+    assert.strictEqual(savedUnchecked.quoteDetails.appliesReturnPolicy, false);
+    const pdfUnchecked = resolvePdfData({ quote: savedUnchecked });
+    assert.strictEqual(pdfUnchecked.rentalCondition, null, 'PDF omits midnight policy when manually unchecked on Round Trip Per Day');
+
+    results.push({
+      id: 17,
+      title: 'Manual appliesReturnPolicy toggle overrides defaults consistently in quoteDetails & PDF',
+      status: 'PASS',
+      evidence: 'Verified ONE_WAY+FIXED with appliesReturnPolicy=true includes midnight policy, and ROUND_TRIP+PER_DAY with appliesReturnPolicy=false omits it cleanly.',
+    });
+  } catch (err) {
+    results.push({ id: 17, title: 'Manual appliesReturnPolicy toggle overrides defaults consistently in quoteDetails & PDF', status: 'FAIL', evidence: err.message });
   }
 
   // ── Print Results Table ──────────────────────────────────────────────────

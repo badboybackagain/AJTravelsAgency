@@ -906,7 +906,7 @@ export const AdminBlogForm = ({ isOpen, blog, onClose, onSuccess, availableArtic
                     <span>Section B — Featured Cover Photo</span>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: '240px 1fr', gap: '1.5rem', alignItems: 'flex-start' }}>
+                  <div className="admin-blog-hero-grid">
                     {/* Thumbnail Preview */}
                     <div
                       style={{
@@ -1221,7 +1221,7 @@ export const AdminBlogForm = ({ isOpen, blog, onClose, onSuccess, availableArtic
                       )}
 
                       {block.type === 'heading' && (
-                        <div style={{ display: 'grid', gridTemplateColumns: '120px 1fr', gap: '0.85rem' }}>
+                        <div className="admin-blog-faq-grid">
                           <div>
                             <label className="admin-form-label">Level</label>
                             <select
@@ -1551,7 +1551,7 @@ export const AdminBlogForm = ({ isOpen, blog, onClose, onSuccess, availableArtic
                   <div
                     style={{
                       display: 'grid',
-                      gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+                      gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 240px), 1fr))',
                       gap: '0.65rem',
                       maxHeight: '260px',
                       overflowY: 'auto',

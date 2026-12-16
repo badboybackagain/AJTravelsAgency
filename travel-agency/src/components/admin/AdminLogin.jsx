@@ -96,7 +96,7 @@ export const AdminLogin = ({ onLoginSuccess }) => {
           </div>
 
           <button type="submit" className="btn-admin-submit" disabled={loading}>
-            {loading ? 'Authenticating...' : 'Sign In to Control Center'}
+            {loading ? 'Signing in...' : 'Sign In'}
             <ArrowRight size={18} />
           </button>
         </form>
@@ -109,8 +109,13 @@ export const AdminLogin = ({ onLoginSuccess }) => {
           align-items: center;
           justify-content: center;
           background: #F8FAFC;
-          padding: 2rem;
+          padding: 1rem;
           font-family: var(--font-body, system-ui, sans-serif);
+          box-sizing: border-box;
+        }
+
+        .admin-login-wrapper * {
+          box-sizing: border-box;
         }
 
         .admin-login-card {
@@ -119,9 +124,19 @@ export const AdminLogin = ({ onLoginSuccess }) => {
           background: #FFFFFF;
           border: 1px solid #E2E8F0;
           border-radius: 20px;
-          padding: 2.5rem;
+          padding: 2rem 1.75rem;
           box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
           color: #0F172A;
+        }
+
+        @media (max-width: 480px) {
+          .admin-login-card {
+            padding: 1.5rem 1.15rem;
+            border-radius: 16px;
+          }
+          .input-with-icon input {
+            font-size: 16px;
+          }
         }
 
         .admin-login-header {

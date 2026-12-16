@@ -82,6 +82,12 @@ export const Header = ({ isDark = false, onOpenEnquiry }) => {
             Services
           </Link>
           <Link
+            to="/packages"
+            className={`header-nav-link ${isActive('/packages') ? 'active' : ''}`}
+          >
+            Packages
+          </Link>
+          <Link
             to="/vehicles"
             className={`header-nav-link ${isActive('/vehicles') ? 'active' : ''}`}
           >
@@ -176,6 +182,12 @@ export const Header = ({ isDark = false, onOpenEnquiry }) => {
               className={`mobile-nav-link ${isActive('/services') ? 'active' : ''}`}
             >
               Our Services
+            </Link>
+            <Link
+              to="/packages"
+              className={`mobile-nav-link ${isActive('/packages') ? 'active' : ''}`}
+            >
+              Packages
             </Link>
             <Link
               to="/vehicles"

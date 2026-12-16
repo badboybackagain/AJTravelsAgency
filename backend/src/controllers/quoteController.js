@@ -7,6 +7,7 @@
 const crypto = require('crypto');
 const prisma = require('../utils/prisma');
 const { AppError } = require('../middleware/errorHandler');
+const { generateQuotationPdfBuffer } = require('../services/quotePdfService');
 
 /**
  * Mask phone number for customer privacy on public quote review (e.g. +91 98•••••210)
@@ -112,10 +113,69 @@ async function resolveAdditionalRates(pickupStr, dropStr, vehicleCategory, tripT
   };
 }
 
+function parseQuoteDetails(termsStr) {
+  if (!termsStr || typeof termsStr !== 'string') return null;
+  const match = termsStr.match(/<!--QUOTE_DETAILS:([\s\S]+?)-->/);
+  if (!match) return null;
+  try {
+    return JSON.parse(match[1]);
+  } catch {
+    return null;
+  }
+}
+
 function cleanTermsText(termsStr) {
   if (!termsStr) return 'Driver allowance included. Tolls paid as actuals or included as per quote.';
-  return termsStr.replace(/<!--EXTRA_CHARGES:.+?-->/g, '').trim();
+  return termsStr
+    .replace(/<!--QUOTE_DETAILS:[\s\S]+?-->/g, '')
+    .replace(/<!--EXTRA_CHARGES:[\s\S]+?-->/g, '')
+    .trim();
 }
+
+function normalizePhoneDigits(phone) {
+  if (!phone) return '';
+  let digits = String(phone).replace(/\D/g, '');
+  if (digits.startsWith('0') && digits.length === 11) {
+    digits = digits.slice(1);
+  }
+  if (digits.length === 10) {
+    digits = `91${digits}`;
+  }
+  return digits;
+}
+
+function calculateCalendarDays(pickupStr, returnStr) {
+  if (!pickupStr || !returnStr) return null;
+  const pMatch = String(pickupStr).trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+  const rMatch = String(returnStr).trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!pMatch || !rMatch) return null;
+  const utcStart = Date.UTC(parseInt(pMatch[1], 10), parseInt(pMatch[2], 10) - 1, parseInt(pMatch[3], 10));
+  const utcEnd = Date.UTC(parseInt(rMatch[1], 10), parseInt(rMatch[2], 10) - 1, parseInt(rMatch[3], 10));
+  if (isNaN(utcStart) || isNaN(utcEnd)) return null;
+  return Math.floor((utcEnd - utcStart) / 86400000) + 1;
+}
+
+function isValidIsoDateStr(val) {
+  if (!val || typeof val !== 'string') return false;
+  const m = val.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return false;
+  const y = parseInt(m[1], 10);
+  const mo = parseInt(m[2], 10);
+  const d = parseInt(m[3], 10);
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;
+}
+
+const ALLOWED_SIMPLIFIED_TRIP_TYPES = [
+  'ONE_WAY',
+  'ROUND_TRIP',
+  'LOCAL',
+  'AIRPORT_TRANSFER',
+  'OUTSTATION_RENTAL',
+];
+const ALLOWED_RENTAL_TYPES = ['WITH_DRIVER', 'SELF_DRIVE'];
+const ALLOWED_PRICING_TYPES = ['FIXED', 'PER_DAY'];
+const ALLOWED_CHARGE_STATUSES = ['INCLUDED', 'EXTRA_AS_ACTUALS', 'FIXED', 'NOT_APPLICABLE'];
 
 function maskPhoneForPublic(phone) {
   if (!phone) return '';
@@ -176,6 +236,293 @@ const prepareQuote = async (req, res, next) => {
 
     if (!enquiry) {
       return next(new AppError('Enquiry not found.', 404));
+    }
+
+    // Check if simplified quotation builder payload was submitted
+    const isSimplifiedFlow = Boolean(
+      req.body.pricingType ||
+      req.body.rentalType ||
+      req.body.charges ||
+      req.body.rateAmount !== undefined ||
+      req.body.vehicleType
+    );
+
+    if (isSimplifiedFlow) {
+      const resolvedCustomerName = (req.body.customerName ?? enquiry.name ?? '').trim() || 'Customer';
+      const resolvedPhoneRaw = (req.body.customerPhone ?? enquiry.phone ?? '').trim();
+      const cleanPhone = normalizePhoneDigits(resolvedPhoneRaw);
+      const resolvedPickup = (req.body.pickupLocation ?? enquiry.pickup ?? '').trim();
+      const resolvedDestination = (req.body.destination ?? enquiry.destination ?? '').trim();
+
+      if (!resolvedCustomerName) {
+        return next(new AppError('Customer name is required.', 400));
+      }
+      if (!/^\d{10,15}$/.test(cleanPhone)) {
+        return next(new AppError('Please enter a valid 10-digit WhatsApp number.', 400));
+      }
+      if (!resolvedPickup) {
+        return next(new AppError('Pickup location is required.', 400));
+      }
+      if (!resolvedDestination) {
+        return next(new AppError('Destination is required.', 400));
+      }
+
+      const resolvedTripType = ALLOWED_SIMPLIFIED_TRIP_TYPES.includes(tripType) ? tripType : 'ONE_WAY';
+      const resolvedRentalType = ALLOWED_RENTAL_TYPES.includes(req.body.rentalType) ? req.body.rentalType : 'WITH_DRIVER';
+      const resolvedPricingType = ALLOWED_PRICING_TYPES.includes(req.body.pricingType) ? req.body.pricingType : 'FIXED';
+      const isSelfDrive = resolvedRentalType === 'SELF_DRIVE';
+
+      const vehicleType = (req.body.vehicleType || req.body.vehicleCategory || '').trim();
+      if (!vehicleType) {
+        return next(new AppError('Vehicle type is required.', 400));
+      }
+      const customVehicleName = (req.body.customVehicleName || '').trim();
+      if (vehicleType === 'Other' && !customVehicleName) {
+        return next(new AppError('Please enter the custom vehicle name.', 400));
+      }
+      const resolvedVehicleDisplay = vehicleType === 'Other' ? customVehicleName : vehicleType;
+
+      const pickupDateStr = (req.body.pickupDate || '').trim();
+      if (!isValidIsoDateStr(pickupDateStr)) {
+        return next(new AppError('Please select a valid pickup date.', 400));
+      }
+
+      const requiresReturnDate =
+        resolvedPricingType === 'PER_DAY' ||
+        ['ROUND_TRIP', 'LOCAL', 'OUTSTATION_RENTAL'].includes(resolvedTripType);
+
+      let returnDateStr = (req.body.returnDate || '').trim();
+      if (requiresReturnDate && !returnDateStr) {
+        returnDateStr = pickupDateStr;
+      }
+
+      let totalRentalDays = 1;
+      if (returnDateStr) {
+        if (!isValidIsoDateStr(returnDateStr)) {
+          return next(new AppError('Please select a valid return date.', 400));
+        }
+        const computedDays = calculateCalendarDays(pickupDateStr, returnDateStr);
+        if (computedDays === null || computedDays < 1) {
+          return next(new AppError('Return date cannot be earlier than pickup date.', 400));
+        }
+        totalRentalDays = computedDays;
+      }
+
+      const rateAmount = Number(req.body.rateAmount);
+      if (!Number.isFinite(rateAmount) || rateAmount <= 0) {
+        return next(
+          new AppError(
+            resolvedPricingType === 'PER_DAY'
+              ? 'Rent per day must be a valid number greater than zero.'
+              : 'Fixed trip fare must be a valid number greater than zero.',
+            400
+          )
+        );
+      }
+
+      const kmAllowanceType = req.body.kmAllowanceType === 'PER_DAY' ? 'PER_DAY' : 'TOTAL_TRIP';
+      let kmCoveredNum = 0;
+      if (req.body.kmCovered !== undefined && req.body.kmCovered !== null && req.body.kmCovered !== '') {
+        kmCoveredNum = Number(req.body.kmCovered);
+        if (!Number.isFinite(kmCoveredNum) || kmCoveredNum < 0) {
+          return next(new AppError('KM covered cannot be negative.', 400));
+        }
+      }
+      const totalKmCovered =
+        kmCoveredNum > 0
+          ? kmAllowanceType === 'PER_DAY'
+            ? parseFloat((kmCoveredNum * totalRentalDays).toFixed(2))
+            : parseFloat(kmCoveredNum.toFixed(2))
+          : 0;
+
+      let extraKmChargeNum = 0;
+      if (req.body.extraKmCharge !== undefined && req.body.extraKmCharge !== null && req.body.extraKmCharge !== '') {
+        extraKmChargeNum = Number(req.body.extraKmCharge);
+        if (!Number.isFinite(extraKmChargeNum) || extraKmChargeNum < 0) {
+          return next(new AppError('Extra KM charge cannot be negative.', 400));
+        }
+      }
+
+      const rawCharges = req.body.charges || {};
+      const normalizeCharge = (key, defaultStatus) => {
+        if (isSelfDrive && key === 'driverFood') {
+          return { status: 'NOT_APPLICABLE', amount: 0 };
+        }
+        const item = rawCharges[key] || {};
+        const st = ALLOWED_CHARGE_STATUSES.includes(item.status) ? item.status : defaultStatus;
+        if (st === 'FIXED') {
+          const amt = Number(item.amount);
+          if (!Number.isFinite(amt) || amt < 0) {
+            throw new AppError(`Fixed amount for ${key} charges must be zero or greater.`, 400);
+          }
+          return { status: st, amount: parseFloat(amt.toFixed(2)) };
+        }
+        return { status: st, amount: 0 };
+      };
+
+      let normalizedCharges;
+      try {
+        normalizedCharges = {
+          toll: normalizeCharge('toll', 'INCLUDED'),
+          parking: normalizeCharge('parking', 'EXTRA_AS_ACTUALS'),
+          driverFood: normalizeCharge('driverFood', isSelfDrive ? 'NOT_APPLICABLE' : 'INCLUDED'),
+          fuel: normalizeCharge('fuel', 'INCLUDED'),
+        };
+      } catch (chargeErr) {
+        return next(chargeErr);
+      }
+
+      const totalVehicleRent =
+        resolvedPricingType === 'PER_DAY'
+          ? parseFloat((rateAmount * totalRentalDays).toFixed(2))
+          : parseFloat(rateAmount.toFixed(2));
+
+      const fixedAdditionalTotal =
+        normalizedCharges.toll.amount +
+        normalizedCharges.parking.amount +
+        normalizedCharges.driverFood.amount +
+        normalizedCharges.fuel.amount;
+
+      const serverCalculatedTotal = parseFloat((totalVehicleRent + fixedAdditionalTotal).toFixed(2));
+      const additionalInfo = typeof req.body.additionalInfo === 'string' ? req.body.additionalInfo.trim().slice(0, 600) : '';
+
+      const includedParts = ['Vehicle rental'];
+      const actualParts = [];
+      const chargeLabels = {
+        toll: 'Toll charges',
+        parking: 'Parking charges',
+        driverFood: 'Driver food charges',
+        fuel: 'Fuel charges',
+      };
+      for (const [k, label] of Object.entries(chargeLabels)) {
+        const ch = normalizedCharges[k];
+        if (ch.status === 'INCLUDED' || (ch.status === 'FIXED' && ch.amount > 0)) {
+          includedParts.push(label);
+        } else if (ch.status === 'EXTRA_AS_ACTUALS') {
+          actualParts.push(label);
+        }
+      }
+      if (extraKmChargeNum > 0) {
+        actualParts.push(`Extra KM (₹${extraKmChargeNum}/km beyond limit)`);
+      }
+
+      const finalInclusions = `${includedParts.join(', ')}.`;
+      const finalExclusions = actualParts.length > 0 ? `${actualParts.join(', ')} payable extra.` : 'None.';
+
+      const appliesReturnPolicy =
+        typeof req.body.appliesReturnPolicy === 'boolean'
+          ? req.body.appliesReturnPolicy
+          : resolvedPricingType === 'PER_DAY' ||
+            ['ROUND_TRIP', 'LOCAL', 'OUTSTATION_RENTAL'].includes(resolvedTripType);
+
+      const readableTerms = appliesReturnPolicy
+        ? 'The vehicle must be returned by midnight (12:00 AM) at the end of the final rental day. If the rental extends beyond midnight, an additional day\'s rental charges will apply.'
+        : 'Pay directly to chauffeur on trip arrival.';
+
+      const quoteDetails = {
+        version: 2,
+        customerName: resolvedCustomerName,
+        customerPhone: cleanPhone,
+        pickupLocation: resolvedPickup,
+        destination: resolvedDestination,
+        pickupDate: pickupDateStr,
+        returnDate: returnDateStr || null,
+        totalRentalDays,
+        vehicleType,
+        customVehicleName: vehicleType === 'Other' ? customVehicleName : '',
+        vehicleDisplay: resolvedVehicleDisplay,
+        tripType: resolvedTripType,
+        rentalType: resolvedRentalType,
+        pricingType: resolvedPricingType,
+        rateAmount: parseFloat(rateAmount.toFixed(2)),
+        totalVehicleRent,
+        kmCovered: kmCoveredNum,
+        kmAllowanceType,
+        totalKmCovered,
+        extraKmCharge: parseFloat(extraKmChargeNum.toFixed(2)),
+        additionalInfo,
+        charges: normalizedCharges,
+        appliesReturnPolicy,
+        totalQuotedAmount: serverCalculatedTotal,
+      };
+
+      const extraChargesMeta = {
+        extraKmRate: extraKmChargeNum > 0 ? extraKmChargeNum : null,
+        extraHourRate: null,
+        includedKm: totalKmCovered > 0 ? totalKmCovered : null,
+      };
+
+      const finalTerms = `${readableTerms}\n<!--QUOTE_DETAILS:${JSON.stringify(quoteDetails)}--><!--EXTRA_CHARGES:${JSON.stringify(extraChargesMeta)}-->`;
+      const quoteToken = crypto.randomBytes(24).toString('hex');
+      const numValidHours = Math.min(168, Math.max(1, parseInt(validHours, 10) || 48));
+      const validUntil = new Date(Date.now() + numValidHours * 3600 * 1000);
+
+      const quoteData = {
+        enquiryId: enquiry.id,
+        vehicleCategory: vehicleType === 'Other' ? 'OTHER' : vehicleType.toUpperCase().replace(/\s+/g, '_'),
+        vehicleName: resolvedVehicleDisplay,
+        tripType: resolvedTripType,
+        baseFare: totalVehicleRent,
+        tollCharges: normalizedCharges.toll.amount,
+        driverAllowance: normalizedCharges.driverFood.amount,
+        parkingCharges: normalizedCharges.parking.amount,
+        totalFare: serverCalculatedTotal,
+        inclusions: finalInclusions,
+        exclusions: finalExclusions,
+        terms: finalTerms,
+        status: 'QUOTED',
+        quoteToken,
+        validUntil,
+      };
+
+      let quote;
+      try {
+        const [, newQuote] = await prisma.$transaction([
+          prisma.quote.updateMany({
+            where: {
+              enquiryId: enquiry.id,
+              status: 'QUOTED',
+            },
+            data: {
+              status: 'SUPERSEDED',
+            },
+          }),
+          prisma.quote.create({
+            data: quoteData,
+          }),
+          prisma.enquiry.update({
+            where: { id: enquiry.id },
+            data: {
+              name: resolvedCustomerName,
+              phone: cleanPhone,
+              pickup: resolvedPickup,
+              destination: resolvedDestination,
+              travelDate: returnDateStr && returnDateStr !== pickupDateStr ? `${pickupDateStr} to ${returnDateStr}` : pickupDateStr,
+              vehicle: resolvedVehicleDisplay,
+              status: 'CONTACTED',
+            },
+          }),
+        ]);
+        quote = newQuote;
+      } catch (dbErr) {
+        return handleMigrationPendingError(dbErr, next);
+      }
+
+      return res.status(201).json({
+        success: true,
+        message: `Quotation saved successfully for ₹${serverCalculatedTotal}.`,
+        data: {
+          ...quote,
+          terms: readableTerms,
+          quoteDetails,
+          additionalCharges: {
+            isConfigured: Boolean(extraKmChargeNum > 0 || totalKmCovered > 0),
+            extraKmRate: extraKmChargeNum > 0 ? extraKmChargeNum : null,
+            extraHourRate: null,
+            includedKm: totalKmCovered > 0 ? totalKmCovered : null,
+          },
+        },
+      });
     }
 
     if (!vehicleCategory || !vehicleCategory.trim()) {
@@ -305,7 +652,16 @@ const prepareQuote = async (req, res, next) => {
     return res.status(201).json({
       success: true,
       message: `Quotation #${quote.id.slice(-6).toUpperCase()} created successfully for ₹${serverCalculatedTotal}.`,
-      data: quote,
+      data: {
+        ...quote,
+        terms: cleanTermsText(quote.terms),
+        additionalCharges: {
+          isConfigured: Boolean(extraKmNum || extraHourNum || includedKmNum),
+          extraKmRate: extraKmNum,
+          extraHourRate: extraHourNum,
+          includedKm: includedKmNum,
+        },
+      },
     });
   } catch (err) {
     next(err);
@@ -341,6 +697,7 @@ const getEnquiryQuotes = async (req, res, next) => {
           return {
             ...q,
             terms: cleanTermsText(q.terms),
+            quoteDetails: parseQuoteDetails(q.terms),
             additionalCharges: addCharges,
           };
         })
@@ -681,13 +1038,15 @@ const convertToBooking = async (req, res, next) => {
         }
 
         const enquiry = lockedQuote.enquiry;
+        const lockedQuoteDetails = parseQuoteDetails(lockedQuote.terms);
 
-        // Parse travel date & time safely from enquiry.travelDate or enquiry.message
+        // Parse travel date & time safely from quoteDetails, enquiry.travelDate, or current date
         let validPickupDate = new Date();
         let validPickupTime = '08:00 AM';
 
-        if (enquiry.travelDate) {
-          const rawStr = enquiry.travelDate.trim();
+        const dateSource = lockedQuoteDetails?.pickupDate || enquiry.travelDate;
+        if (dateSource) {
+          const rawStr = String(dateSource).trim();
 
           // Check for time pattern e.g. "06:30 AM", "6:30 PM", "18:30", "06:30"
           const timeMatch = rawStr.match(/(\d{1,2}:\d{2}(?:\s*(?:AM|PM|am|pm))?)/);
@@ -725,6 +1084,7 @@ const convertToBooking = async (req, res, next) => {
           total: lockedQuote.totalFare,
           quoteId: lockedQuote.id,
           enquiryId: enquiry.id,
+          ...(lockedQuoteDetails && { quoteDetails: lockedQuoteDetails }),
           paymentInfo: {
             paymentStatus: 'PAY_TO_DRIVER',
             paymentMethod: 'Pay to Driver (Cash / UPI on Arrival)',
@@ -741,13 +1101,13 @@ const convertToBooking = async (req, res, next) => {
             pickupDate: validPickupDate,
             pickupTime: validPickupTime,
             passengers: 1,
-            pickupAddress: enquiry.pickup,
-            dropAddress: enquiry.destination,
+            pickupAddress: lockedQuoteDetails?.pickupLocation || enquiry.pickup,
+            dropAddress: lockedQuoteDetails?.destination || enquiry.destination,
             fareTotal: lockedQuote.totalFare,
             fareDetails: JSON.stringify(fareDetails),
             status: 'CONFIRMED',
-            customerName: enquiry.name,
-            customerPhone: enquiry.phone,
+            customerName: lockedQuoteDetails?.customerName || enquiry.name,
+            customerPhone: lockedQuoteDetails?.customerPhone || enquiry.phone,
             notes: `Converted from Customer Enquiry #${enquiry.id.slice(-6).toUpperCase()} & Quote #${lockedQuote.id.slice(-6).toUpperCase()}`,
             enquiryId: enquiry.id,
             quoteId: lockedQuote.id,
@@ -785,8 +1145,210 @@ const convertToBooking = async (req, res, next) => {
   }
 };
 
+/**
+ * PATCH /api/enquiries/admin/:id/quotes/:quoteId/status
+ * Allows admin to manually mark a quotation as ACCEPTED or DECLINED
+ * based on customer confirmation via WhatsApp or phone call.
+ */
+const adminUpdateQuoteStatus = async (req, res, next) => {
+  try {
+    const { id: enquiryId, quoteId } = req.params;
+    const { status, reason } = req.body || {};
+
+    const allowedStatuses = ['ACCEPTED', 'DECLINED'];
+    if (!status || !allowedStatuses.includes(status)) {
+      return next(new AppError(`Status must be one of: ${allowedStatuses.join(', ')}`, 400));
+    }
+
+    let quote;
+    try {
+      quote = await prisma.quote.findUnique({
+        where: { id: quoteId },
+      });
+    } catch (dbErr) {
+      return handleMigrationPendingError(dbErr, next);
+    }
+
+    if (!quote || quote.enquiryId !== enquiryId) {
+      return next(new AppError('Quotation not found for this enquiry.', 404));
+    }
+
+    if (quote.bookingId) {
+      return next(
+        new AppError(
+          `A booking (#${quote.bookingId.slice(-6).toUpperCase()}) has already been created for this quotation.`,
+          409
+        )
+      );
+    }
+
+    if (quote.status === 'SUPERSEDED') {
+      return next(new AppError('Superseded quotation status cannot be modified.', 400));
+    }
+
+    const now = new Date();
+    const cleanReason =
+      typeof reason === 'string' && reason.trim() ? reason.trim().slice(0, 300) : null;
+
+    const updateData =
+      status === 'ACCEPTED'
+        ? {
+            status: 'ACCEPTED',
+            acceptedAt: now,
+            declinedAt: null,
+            declinedReason: null,
+          }
+        : {
+            status: 'DECLINED',
+            declinedAt: now,
+            declinedReason: cleanReason || 'Declined by customer via WhatsApp / Phone',
+            acceptedAt: null,
+          };
+
+    let updated;
+    try {
+      updated = await prisma.quote.update({
+        where: { id: quote.id },
+        data: updateData,
+      });
+    } catch (dbErr) {
+      return handleMigrationPendingError(dbErr, next);
+    }
+
+    return res.json({
+      success: true,
+      message: `Quotation #${updated.id.slice(-6).toUpperCase()} marked as ${status}.`,
+      data: {
+        ...updated,
+        terms: cleanTermsText(updated.terms),
+        quoteDetails: parseQuoteDetails(updated.terms),
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
+};
+
+/**
+ * GET /api/enquiries/admin/:id/quotes/:quoteId/pdf
+ * Generates and streams an on-demand branded PDF for a saved quotation.
+ */
+const downloadQuotePdf = async (req, res, next) => {
+  try {
+    const { id: enquiryId, quoteId } = req.params;
+
+    let quote;
+    try {
+      quote = await prisma.quote.findUnique({
+        where: { id: quoteId },
+        include: { enquiry: true },
+      });
+    } catch (dbErr) {
+      return handleMigrationPendingError(dbErr, next);
+    }
+
+    if (!quote || quote.enquiryId !== enquiryId) {
+      return next(new AppError('Quotation not found for this enquiry.', 404));
+    }
+
+    const addCharges = await resolveAdditionalRates(
+      quote.enquiry?.pickup,
+      quote.enquiry?.destination,
+      quote.vehicleCategory,
+      quote.tripType,
+      quote.terms
+    );
+
+    const enrichedQuote = {
+      ...quote,
+      terms: cleanTermsText(quote.terms),
+      quoteDetails: parseQuoteDetails(quote.terms),
+      additionalCharges: addCharges,
+    };
+
+    const pdfBuffer = await generateQuotationPdfBuffer({
+      quote: enrichedQuote,
+      enquiry: quote.enquiry,
+    });
+
+    const quoteRef = `Q-${quote.id.slice(-6).toUpperCase()}`;
+    res.setHeader('Content-Type', 'application/pdf');
+    res.setHeader('Content-Disposition', `attachment; filename="AJ-Travels-Quotation-${quoteRef}.pdf"`);
+    res.setHeader('Cache-Control', 'no-store');
+    return res.send(pdfBuffer);
+  } catch (err) {
+    next(err);
+  }
+};
+
+/**
+ * POST /api/enquiries/admin/quick-quote — Atomically creates Phone Enquiry + Quotation
+ */
+const quickCreateQuote = async (req, res, next) => {
+  try {
+    const resolvedCustomerName = (req.body.customerName || '').trim() || 'Customer';
+    const rawPhone = (req.body.customerPhone || '').trim();
+    const digits = rawPhone.replace(/\D/g, '');
+    if (digits.length < 10 || digits.length > 15) {
+      return next(new AppError('Please enter a valid 10-digit mobile number.', 400));
+    }
+    const cleanPhone = digits.length === 10 ? `91${digits}` : digits;
+
+    const pickup = (req.body.pickupLocation || '').trim();
+    const destination = (req.body.destination || '').trim();
+    if (!pickup || !destination) {
+      return next(new AppError('Pickup location and destination are required.', 400));
+    }
+
+    const vehicleLabel =
+      req.body.vehicleType === 'Other'
+        ? (req.body.customVehicleName || 'Custom Vehicle').trim()
+        : (req.body.vehicleType || 'Sedan').trim();
+
+    const travelDate = req.body.returnDate && req.body.returnDate !== req.body.pickupDate
+      ? `${req.body.pickupDate} to ${req.body.returnDate}`
+      : (req.body.pickupDate || null);
+
+    const createdEnquiry = await prisma.enquiry.create({
+      data: {
+        name: resolvedCustomerName,
+        phone: cleanPhone,
+        pickup,
+        destination,
+        travelDate,
+        vehicle: vehicleLabel,
+        message: 'Manual Phone Enquiry (Quick Quotation)',
+        status: 'NEW',
+      },
+    });
+
+    // Delegate to prepareQuote using the newly created enquiry; rollback enquiry if quote creation fails
+    req.params.id = createdEnquiry.id;
+    req.body.customerName = resolvedCustomerName;
+
+    const originalNext = next;
+    let quoteFailed = false;
+    await prepareQuote(req, res, async (err) => {
+      quoteFailed = true;
+      try {
+        await prisma.enquiry.delete({ where: { id: createdEnquiry.id } });
+      } catch (_) {}
+      return originalNext(err);
+    });
+
+    if (quoteFailed) return;
+  } catch (err) {
+    next(err);
+  }
+};
+
 module.exports = {
+  adminUpdateQuoteStatus,
+  downloadQuotePdf,
+  parseQuoteDetails,
+  cleanTermsText,
   prepareQuote,
+  quickCreateQuote,
   getEnquiryQuotes,
   getPublicQuoteByToken,
   acceptQuote,

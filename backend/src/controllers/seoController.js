@@ -1074,6 +1074,16 @@ const getSitemap = async (req, res) => {
       }
     }
 
+    // 4. Main Tour Packages Page (/packages/)
+    if (!urlMap.has(`${domain}/packages/`)) {
+      urlMap.set(`${domain}/packages/`, {
+        loc: `${domain}/packages/`,
+        lastmod: null,
+        changefreq: 'weekly',
+        priority: '0.8',
+      });
+    }
+
     // Deterministic sorting: / (home) first, then /booking/, /fare/, then alphabetical
     const entries = Array.from(urlMap.values()).sort((a, b) => {
       if (a.loc === `${domain}/`) return -1;

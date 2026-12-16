@@ -129,6 +129,16 @@ export const localVehicleApi = {
   getById: (id) => api.get(`/local-vehicles/${id}`),
 };
 
+// Unified Packages API (Public + Admin)
+export const packageApi = {
+  getPublic: () => api.get('/packages'),
+  getBySlug: (slug) => api.get(`/packages/${slug}`),
+  adminGetAll: () => api.get('/packages/admin'),
+  adminCreate: (data) => api.post('/packages/admin', data),
+  adminUpdate: (id, data) => api.put(`/packages/admin/${id}`, data),
+  adminDelete: (id) => api.delete(`/packages/admin/${id}`),
+};
+
 // Public & Admin Locations API with In-Flight De-duplication and Session Caching
 let sharedLocationsCache = null;
 let sharedLocationsPromise = null;
@@ -338,13 +348,17 @@ export const enquiryApi = {
   create: (data) => api.post('/enquiries', data),
   createEnquiry: (data) => api.post('/enquiries', data),
   adminGetAll: (params) => api.get('/enquiries/admin', { params }),
+  adminCreate: (data) => api.post('/enquiries/admin', data),
   adminUpdateStatus: (id, status) => api.put(`/enquiries/admin/${id}/status`, { status }),
 };
 
 export const quoteApi = {
   // Admin endpoints
+  adminQuickQuote: (data) => api.post('/enquiries/admin/quick-quote', data),
   adminPrepareQuote: (enquiryId, data) => api.post(`/enquiries/admin/${enquiryId}/quote`, data),
   adminGetQuotes: (enquiryId) => api.get(`/enquiries/admin/${enquiryId}/quotes`),
+  adminDownloadPdf: (enquiryId, quoteId) => api.get(`/enquiries/admin/${enquiryId}/quotes/${quoteId}/pdf`, { responseType: 'blob' }),
+  adminUpdateStatus: (enquiryId, quoteId, data) => api.patch(`/enquiries/admin/${enquiryId}/quotes/${quoteId}/status`, data),
   adminConvertToBooking: (enquiryId, quoteId) => api.post(`/enquiries/admin/${enquiryId}/quotes/${quoteId}/convert-to-booking`),
 
   // Public customer endpoints

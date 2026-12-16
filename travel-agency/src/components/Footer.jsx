@@ -64,6 +64,7 @@ export const Footer = () => {
             <ul className="footer-links-list">
               <li><Link to="/">Home</Link></li>
               <li><Link to="/services">Our Services</Link></li>
+              <li><Link to="/packages">Tour Packages</Link></li>
               <li><Link to="/vehicles">Fleet & Vehicles</Link></li>
               <li><Link to="/fare">Fare Calculator & Tolls</Link></li>
               <li><Link to="/booking">Book Cab Online</Link></li>

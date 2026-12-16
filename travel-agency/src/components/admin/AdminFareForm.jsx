@@ -470,10 +470,20 @@ export const AdminFareForm = ({ isOpen, onClose, onSuccess, initialData = null }
                 {isEditMode ? 'Edit Fare Configuration' : 'Create Unified Fare Configuration'}
               </h2>
               <p style={{ fontSize: '0.75rem', color: '#64748B', margin: '0.15rem 0 0 0', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                Manage Route, Fleet Vehicle, Base Fare, Tolls, Parking, Stay & Availability in one flow
+                Manage route, vehicle, base pricing, tolls, and stay rules
               </p>
             </div>
           </div>
+          <button
+            type="button"
+            onClick={onClose}
+            className="admin-modal-btn-close"
+            aria-label="Close modal"
+            title="Close"
+            style={{ flexShrink: 0 }}
+          >
+            <X size={18} />
+          </button>
         </div>
 
         {/* Modal Form */}
@@ -512,7 +522,7 @@ export const AdminFareForm = ({ isOpen, onClose, onSuccess, initialData = null }
               
               {/* Section 1: Route Details */}
               <div className="admin-form-section" style={{ margin: 0, padding: '1rem 1.25rem' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
                   <div className="admin-form-section-title" style={{ margin: 0 }}>
                     <div className="admin-section-num">1</div>
                     <span>Route Selection</span>
@@ -628,7 +638,7 @@ export const AdminFareForm = ({ isOpen, onClose, onSuccess, initialData = null }
 
               {/* Section 2: Vehicle Details */}
               <div className="admin-form-section" style={{ margin: 0, padding: '1rem 1.25rem' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
                   <div className="admin-form-section-title" style={{ margin: 0 }}>
                     <div className="admin-section-num">2</div>
                     <span>Vehicle Details</span>
@@ -759,7 +769,7 @@ export const AdminFareForm = ({ isOpen, onClose, onSuccess, initialData = null }
                   <span>Trip Mode & Base Pricing</span>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                <div className="admin-form-grid-2" style={{ gap: '0.5rem', marginBottom: '0.75rem' }}>
                   <button
                     type="button"
                     onClick={() => setTripType('ONE_WAY')}

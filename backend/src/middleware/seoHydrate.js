@@ -326,7 +326,13 @@ function seoHydrate() {
     const migratedMeta  = (!publicPageKey && !staticPage && cleanSlug) ? migratedPagesMap[cleanSlug] : null;
 
     let dbBlog = null;
-    if (!isAdminRoute && !publicPageKey && !staticPage && !migratedMeta && cleanSlug) {
+    const isPackagesListing = normPath === '/packages';
+    if (/^\/packages\/[^/]+$/.test(normPath)) {
+      res.set({ 'Cache-Control': 'no-store' });
+      return res.redirect(301, '/packages');
+    }
+
+    if (!isAdminRoute && !publicPageKey && !staticPage && !migratedMeta && !isPackagesListing && cleanSlug) {
       try {
         dbBlog = await prisma.blogPost.findUnique({
           where: { slug: cleanSlug },
@@ -336,7 +342,7 @@ function seoHydrate() {
     }
 
     // Unknown routes fall through to the 404 handler
-    if (!isAdminRoute && !publicPageKey && !staticPage && !migratedMeta && !(dbBlog && dbBlog.isPublished)) return next();
+    if (!isAdminRoute && !publicPageKey && !staticPage && !migratedMeta && !isPackagesListing && !(dbBlog && dbBlog.isPublished)) return next();
 
     // Re-read template if dist has been rebuilt since last load
     const html0 = loadTemplate();
@@ -394,6 +400,26 @@ function seoHydrate() {
         'Content-Type':  'text/html; charset=utf-8',
         'Cache-Control': 'no-store',
       });
+      return res.status(200).send(html);
+    }
+
+    if (isPackagesListing) {
+      const pageTitle = 'Tour & Travel Packages from Pune | AJ Travels';
+      const pageDesc = 'Explore curated pilgrimage, hill station, and weekend tour packages from Pune with AJ Travels.';
+      const canon = SITE_DOMAIN ? `${SITE_DOMAIN}/packages/` : null;
+      html = replaceTitle(html, pageTitle);
+      html = replaceMetaByName(html, 'description', pageDesc);
+      html = replaceMetaByName(html, 'robots', 'index, follow');
+      html = replaceMetaByProperty(html, 'og:title', pageTitle);
+      html = replaceMetaByProperty(html, 'twitter:title', pageTitle);
+      html = replaceMetaByProperty(html, 'og:description', pageDesc);
+      html = replaceMetaByProperty(html, 'twitter:description', pageDesc);
+      if (canon) {
+        html = replaceCanonical(html, canon);
+        html = replaceMetaByProperty(html, 'og:url', canon);
+        html = replaceMetaByProperty(html, 'twitter:url', canon);
+      }
+      res.set({ 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
       return res.status(200).send(html);
     }
 

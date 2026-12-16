@@ -166,7 +166,7 @@ export const AdminLocalVehicles = () => {
         </div>
 
         {/* Search */}
-        <div style={{ position: 'relative', flex: 1, maxWidth: '320px', marginLeft: 'auto' }}>
+        <div className="admin-search-wrapper" style={{ marginLeft: 'auto' }}>
           <Search
             size={16}
             style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: '#94A3B8' }}
@@ -196,18 +196,18 @@ export const AdminLocalVehicles = () => {
         </div>
       ) : (
         <div className="admin-table-container">
-          <table className="admin-table">
+          <table className="admin-table admin-mobile-cards">
             <thead>
               <tr>
-                <th style={{ minWidth: '190px' }}>Vehicle & Class</th>
-                <th style={{ minWidth: '95px' }}>City</th>
-                <th style={{ minWidth: '130px' }}>Package Duration</th>
-                <th style={{ minWidth: '100px' }}>Base Fare</th>
-                <th style={{ minWidth: '100px' }}>Extra Hr Rate</th>
-                <th style={{ minWidth: '90px' }}>Parking</th>
-                <th style={{ minWidth: '80px' }}>Capacity</th>
-                <th style={{ minWidth: '95px' }}>Status</th>
-                <th style={{ minWidth: '95px', textAlign: 'right' }}>Actions</th>
+                <th style={{ minWidth: '170px' }}>Vehicle & Class</th>
+                <th>City</th>
+                <th>Package Duration</th>
+                <th>Base Fare</th>
+                <th>Extra Hr Rate</th>
+                <th>Parking</th>
+                <th>Capacity</th>
+                <th>Status</th>
+                <th style={{ textAlign: 'right' }}>Actions</th>
               </tr>
             </thead>
             <tbody>
@@ -218,7 +218,7 @@ export const AdminLocalVehicles = () => {
                 return (
                   <tr key={v.id} style={{ opacity: v.isActive ? 1 : 0.65 }}>
                     {/* Vehicle & Category */}
-                    <td>
+                    <td data-full="true">
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                         <img
                           src={v.image || '/assets/sedan.webp'}
@@ -236,7 +236,7 @@ export const AdminLocalVehicles = () => {
                             e.target.src = '/assets/sedan.webp';
                           }}
                         />
-                        <div>
+                        <div style={{ minWidth: 0 }}>
                           <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.86rem' }}>{v.name}</div>
                           <span
                             style={{
@@ -257,7 +257,7 @@ export const AdminLocalVehicles = () => {
                     </td>
 
                     {/* City */}
-                    <td>
+                    <td data-label="City">
                       <span
                         style={{
                           padding: '0.2rem 0.55rem',
@@ -273,29 +273,29 @@ export const AdminLocalVehicles = () => {
                     </td>
 
                     {/* Package Duration */}
-                    <td>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontWeight: 700, color: '#1E293B', fontSize: '0.82rem' }}>
+                    <td data-label="Duration">
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontWeight: 700, color: '#1E293B', fontSize: '0.82rem' }}>
                         <Clock size={13} color="#0284C7" />
                         <span>{v.durationHours}h ({v.durationHours * 10}km)</span>
                       </div>
                     </td>
 
                     {/* Base Fare */}
-                    <td>
+                    <td data-label="Base Fare">
                       <div style={{ fontWeight: 800, fontSize: '0.94rem', color: '#0F172A' }}>
-                        ₹{parseFloat(v.baseFare).toLocaleString()}
+                        ₹{parseFloat(v.baseFare).toLocaleString('en-IN')}
                       </div>
                     </td>
 
                     {/* Extra Hour Rate */}
-                    <td>
+                    <td data-label="Extra Hr Rate">
                       <span style={{ fontSize: '0.8rem', color: '#475569', fontWeight: 600 }}>
                         ₹{parseFloat(v.extraHourCharge)}/hr
                       </span>
                     </td>
 
                     {/* Parking */}
-                    <td>
+                    <td data-label="Parking">
                       {v.parkingEnabled ? (
                         <span style={{ fontSize: '0.75rem', color: '#15803D', fontWeight: 700 }}>
                           +₹{parseFloat(v.parkingAmount)}
@@ -306,15 +306,15 @@ export const AdminLocalVehicles = () => {
                     </td>
 
                     {/* Capacity */}
-                    <td>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.8rem', color: '#475569' }}>
+                    <td data-label="Capacity">
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.8rem', color: '#475569' }}>
                         <Users size={13} />
                         <span>{v.seatingCapacity} Seats</span>
                       </div>
                     </td>
 
                     {/* Status Toggle */}
-                    <td>
+                    <td data-label="Status">
                       <button
                         onClick={() => handleToggleActive(v)}
                         disabled={isActionLoading}
@@ -333,7 +333,7 @@ export const AdminLocalVehicles = () => {
                     </td>
 
                     {/* Actions */}
-                    <td style={{ textAlign: 'right' }}>
+                    <td data-label="Actions" style={{ textAlign: 'right' }}>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.45rem' }}>
                         <button
                           onClick={() => {
@@ -341,19 +341,19 @@ export const AdminLocalVehicles = () => {
                             setIsModalOpen(true);
                           }}
                           className="admin-btn-secondary"
-                          style={{ height: '30px', padding: '0 0.55rem', fontSize: '0.74rem' }}
+                          style={{ height: '36px', padding: '0 0.7rem', fontSize: '0.74rem' }}
                           title="Edit Package"
                         >
-                          <Edit2 size={12} />
+                          <Edit2 size={13} />
                         </button>
                         <button
                           onClick={() => handleDelete(v)}
                           disabled={isActionLoading}
                           className="admin-btn-logout"
-                          style={{ height: '30px', padding: '0 0.55rem' }}
+                          style={{ height: '36px', padding: '0 0.7rem' }}
                           title="Delete Package"
                         >
-                          <Trash2 size={12} />
+                          <Trash2 size={13} />
                         </button>
                       </div>
                     </td>

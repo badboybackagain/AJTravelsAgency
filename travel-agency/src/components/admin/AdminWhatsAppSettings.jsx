@@ -381,8 +381,8 @@ export const AdminWhatsAppSettings = () => {
         </div>
       )}
 
-      {/* Main Two-Column Layout */}
-      <div style={{ display: 'grid', gridTemplateColumns: '1.35fr 1fr', gap: '1.25rem', alignItems: 'start' }}>
+      {/* Main Responsive Two-Column Layout */}
+      <div className="admin-2col-responsive">
         
         {/* Left Column: Configuration Form */}
         <form onSubmit={handleSave} style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
@@ -444,7 +444,7 @@ export const AdminWhatsAppSettings = () => {
 
           {/* Section 2 — Outbound Provider */}
           <div className="admin-card" style={{ padding: '1rem 1.1rem' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.35rem', marginBottom: '0.65rem' }}>
               <span style={{ fontSize: '0.82rem', fontWeight: 800, color: '#334155', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                 Outbound Provider
               </span>
@@ -453,7 +453,7 @@ export const AdminWhatsAppSettings = () => {
               </span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
+            <div className="admin-form-grid-2" style={{ gap: '0.75rem' }}>
               {/* Radio 1: Current WhatsApp */}
               <label
                 style={{
@@ -776,7 +776,7 @@ export const AdminWhatsAppSettings = () => {
                 />
               </div>
 
-              <div style={{ display: 'flex', gap: '1.5rem', marginTop: '0.25rem' }}>
+              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '0.25rem' }}>
                 <label style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.82rem', fontWeight: 600, color: '#0F172A', cursor: 'pointer' }}>
                   <input
                     type="checkbox"
@@ -1027,7 +1027,7 @@ export const AdminWhatsAppSettings = () => {
               No notification events recorded yet.
             </div>
           ) : (
-            <table className="admin-table">
+            <table className="admin-table admin-mobile-cards">
               <thead>
                 <tr>
                   <th>Timestamp</th>
@@ -1052,7 +1052,7 @@ export const AdminWhatsAppSettings = () => {
 
                   return (
                     <tr key={log.id}>
-                      <td style={{ whiteSpace: 'nowrap', fontSize: '0.75rem', color: '#64748B' }}>
+                      <td data-label="Time" style={{ whiteSpace: 'nowrap', fontSize: '0.75rem', color: '#64748B' }}>
                         {new Date(log.createdAt).toLocaleString('en-IN', {
                           day: 'numeric',
                           month: 'short',
@@ -1060,10 +1060,10 @@ export const AdminWhatsAppSettings = () => {
                           minute: '2-digit',
                         })}
                       </td>
-                      <td style={{ fontWeight: 600, fontSize: '0.8rem', color: '#0F172A' }}>
+                      <td data-label="Event" style={{ fontWeight: 600, fontSize: '0.8rem', color: '#0F172A' }}>
                         {log.eventType === 'ENQUIRY' ? 'Enquiry' : log.eventType === 'BOOKING_CREATED' ? 'Booking' : log.eventType === 'ADMIN_TEST' ? 'Test' : log.eventType}
                       </td>
-                      <td>
+                      <td data-label="Provider">
                         <span
                           style={{
                             padding: '0.15rem 0.45rem',
@@ -1077,10 +1077,10 @@ export const AdminWhatsAppSettings = () => {
                           {isWasmsNext ? 'WASMS Next' : 'Current'}
                         </span>
                       </td>
-                      <td style={{ fontFamily: 'monospace', fontSize: '0.8rem', color: '#334155' }}>
+                      <td data-label="Recipient" style={{ fontFamily: 'monospace', fontSize: '0.8rem', color: '#334155' }}>
                         {log.recipient}
                       </td>
-                      <td>
+                      <td data-label="Status">
                         <span
                           style={{
                             padding: '0.15rem 0.45rem',
@@ -1094,7 +1094,7 @@ export const AdminWhatsAppSettings = () => {
                           {color.label}
                         </span>
                       </td>
-                      <td style={{ fontSize: '0.75rem', color: log.errorMessage ? '#B91C1C' : '#64748B', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                      <td data-label="Details" style={{ fontSize: '0.75rem', color: log.errorMessage ? '#B91C1C' : '#64748B', maxWidth: '280px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {log.errorMessage || 'Success'}
                       </td>
                     </tr>

@@ -149,8 +149,8 @@ export const AdminFares = () => {
       <div className="admin-card" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1.5rem', flexWrap: 'wrap' }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-            <h1 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
-              Unified Fare Management
+            <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
+              Intercity Fares
             </h1>
             <span style={{
               padding: '0.2rem 0.65rem',
@@ -160,15 +160,15 @@ export const AdminFares = () => {
               fontSize: '0.75rem',
               fontWeight: 800
             }}>
-              {fares.length} Configs
+              {fares.length} Routes
             </span>
           </div>
           <p style={{ fontSize: '0.8rem', color: '#64748B', margin: '0.35rem 0 0 0' }}>
-            Single control hub to configure routes, fleet vehicles, base pricing, tolls, parking, stay & availability.
+            Set prices for Pune, Mumbai &amp; outstation routes shown on the website.
           </p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
           <button
             onClick={fetchFares}
             disabled={loading}
@@ -181,7 +181,7 @@ export const AdminFares = () => {
 
           <button onClick={handleOpenCreate} className="admin-btn-primary">
             <Plus size={16} />
-            <span>+ ADD FARE CONFIGURATION</span>
+            <span>Add Fare</span>
           </button>
         </div>
       </div>
@@ -274,22 +274,22 @@ export const AdminFares = () => {
             </button>
           </div>
         ) : (
-          <div style={{ overflowX: 'auto' }}>
-            <table className="admin-table">
+          <div>
+            <table className="admin-table admin-mobile-cards">
               <thead>
                 <tr>
-                  <th style={{ minWidth: '220px' }}>Route & Origin/Destination</th>
-                  <th style={{ minWidth: '200px' }}>Vehicle & Class</th>
-                  <th style={{ minWidth: '110px' }}>Base Fare</th>
-                  <th style={{ minWidth: '110px' }}>Tolls</th>
-                  <th style={{ minWidth: '140px' }}>Parking / Stay</th>
-                  <th style={{ minWidth: '130px' }}>
+                  <th style={{ minWidth: '190px' }}>Route & Origin/Destination</th>
+                  <th style={{ minWidth: '170px' }}>Vehicle & Class</th>
+                  <th>Base Fare</th>
+                  <th>Tolls</th>
+                  <th>Parking / Stay</th>
+                  <th>
                     Estimated Total
                     <span style={{ fontSize: '0.68rem', fontWeight: 500, color: '#64748B', display: 'block' }}>
                       (incl. 1 hr waiting)
                     </span>
                   </th>
-                  <th style={{ minWidth: '130px', textAlign: 'right' }}>Actions</th>
+                  <th style={{ textAlign: 'right' }}>Actions</th>
                 </tr>
               </thead>
               <tbody>
@@ -299,14 +299,11 @@ export const AdminFares = () => {
                     ? `${API_BASE_URL}${f.vehicle.image}`
                     : (f.vehicle?.image || '/assets/sedan.webp');
 
-                  const isAvail = f.availability?.status === 'AVAILABLE';
-                  const isLimited = f.availability?.status === 'LIMITED';
-
                   return (
                     <tr key={f.id} style={{ opacity: f.isActive ? 1 : 0.65 }}>
                       
                       {/* Route */}
-                      <td>
+                      <td data-full="true">
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
                           <span style={{ fontWeight: 800, color: '#0F172A', fontSize: '0.88rem' }}>
                             {f.route?.routeName || 'Unnamed Route'}
@@ -326,7 +323,7 @@ export const AdminFares = () => {
                             {(f.tripType || '').toUpperCase() === 'ROUND_TRIP' ? 'ROUND TRIP' : 'ONE WAY'}
                           </span>
                         </div>
-                        <div style={{ fontSize: '0.74rem', color: '#64748B', display: 'flex', alignItems: 'center', gap: '0.35rem', marginTop: '0.25rem' }}>
+                        <div style={{ fontSize: '0.74rem', color: '#64748B', display: 'flex', alignItems: 'center', gap: '0.35rem', marginTop: '0.25rem', flexWrap: 'wrap' }}>
                           <MapPin size={12} color="#0284C7" />
                           <span>{f.route?.pickupLocation?.name || 'Pickup'}</span>
                           <span style={{ color: '#94A3B8' }}>➔</span>
@@ -335,8 +332,8 @@ export const AdminFares = () => {
                       </td>
 
                       {/* Vehicle */}
-                      <td>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                      <td data-label="Vehicle">
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
                           <img
                             src={vehicleImgUrl}
                             alt={f.vehicle?.name || 'Vehicle'}
@@ -344,7 +341,7 @@ export const AdminFares = () => {
                             onError={(e) => { e.target.src = '/assets/sedan.webp'; }}
                           />
                           <div>
-                            <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.86rem' }}>
+                            <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.84rem' }}>
                               {f.vehicle?.name}
                             </div>
                             <div style={{ fontSize: '0.72rem', color: '#64748B', marginTop: '0.15rem' }}>
@@ -355,18 +352,18 @@ export const AdminFares = () => {
                       </td>
  
                       {/* Base Fare */}
-                      <td style={{ whiteSpace: 'nowrap' }}>
+                      <td data-label="Base Fare" style={{ whiteSpace: 'nowrap' }}>
                         <span style={{ fontWeight: 800, color: '#0F172A', fontSize: '0.92rem' }}>
-                          ₹{f.baseFare?.toLocaleString()}
+                          ₹{f.baseFare?.toLocaleString('en-IN')}
                         </span>
                       </td>
 
                       {/* Tolls */}
-                      <td style={{ whiteSpace: 'nowrap' }}>
+                      <td data-label="Tolls" style={{ whiteSpace: 'nowrap' }}>
                         {f.totalToll > 0 ? (
                           <div>
                             <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.86rem' }}>
-                              ₹{f.totalToll?.toLocaleString()}
+                              ₹{f.totalToll?.toLocaleString('en-IN')}
                             </div>
                             <div style={{ fontSize: '0.68rem', color: '#94A3B8' }}>
                               ({f.tolls?.length || 0} tolls)
@@ -378,7 +375,7 @@ export const AdminFares = () => {
                       </td>
 
                       {/* Parking / Stay */}
-                      <td style={{ whiteSpace: 'nowrap' }}>
+                      <td data-label="Parking / Stay" style={{ whiteSpace: 'nowrap' }}>
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
                           {f.parking?.enabled && f.parking.amount > 0 ? (
                             <span style={{ color: '#0284C7', fontWeight: 700, fontSize: '0.75rem' }}>
@@ -398,21 +395,23 @@ export const AdminFares = () => {
                       </td>
 
                       {/* Calculated Estimated Total */}
-                      <td style={{ whiteSpace: 'nowrap' }}>
-                        <span
-                          className="admin-total-badge"
-                          title={`Base (₹${f.baseFare}) + Tolls (₹${f.totalToll}) + Parking (₹${f.parking?.amount || 0}) + 1 hr Waiting (₹${f.waiting?.perHourCharge || 0})`}
-                        >
-                          ₹{f.estimatedTotal?.toLocaleString()}
-                        </span>
-                        <span style={{ fontSize: '0.68rem', color: '#64748B', display: 'block', marginTop: '0.2rem' }}>
-                          Cust. quote: ₹{(f.baseFare + f.totalToll + (f.parking?.enabled ? f.parking.amount : 0))?.toLocaleString()}
-                        </span>
+                      <td data-label="Estimated Total" style={{ whiteSpace: 'nowrap' }}>
+                        <div>
+                          <span
+                            className="admin-total-badge"
+                            title={`Base (₹${f.baseFare}) + Tolls (₹${f.totalToll}) + Parking (₹${f.parking?.amount || 0}) + 1 hr Waiting (₹${f.waiting?.perHourCharge || 0})`}
+                          >
+                            ₹{f.estimatedTotal?.toLocaleString('en-IN')}
+                          </span>
+                          <span style={{ fontSize: '0.68rem', color: '#64748B', display: 'block', marginTop: '0.2rem' }}>
+                            Cust. quote: ₹{(f.baseFare + f.totalToll + (f.parking?.enabled ? f.parking.amount : 0))?.toLocaleString('en-IN')}
+                          </span>
+                        </div>
                       </td>
 
 
                       {/* Actions */}
-                      <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
+                      <td data-label="Actions" style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
                         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
                           <button
                             onClick={() => handleOpenEdit(f)}
@@ -420,7 +419,7 @@ export const AdminFares = () => {
                             className="admin-action-btn edit"
                             title="Edit Fare Configuration"
                           >
-                            <Edit2 size={13} />
+                            <Edit2 size={14} />
                           </button>
 
 
@@ -435,7 +434,7 @@ export const AdminFares = () => {
                             }}
                             title={f.isActive ? 'Deactivate Fare' : 'Activate Fare'}
                           >
-                            {f.isActive ? <XCircle size={13} /> : <CheckCircle size={13} />}
+                            {f.isActive ? <XCircle size={14} /> : <CheckCircle size={14} />}
                           </button>
 
                           <button
@@ -444,7 +443,7 @@ export const AdminFares = () => {
                             className="admin-action-btn delete"
                             title="Permanently Delete Fare"
                           >
-                            <Trash2 size={13} />
+                            <Trash2 size={14} />
                           </button>
                         </div>
                       </td>

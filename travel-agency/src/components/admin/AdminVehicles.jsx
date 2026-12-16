@@ -158,7 +158,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
           </p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
           <button
             onClick={loadVehicles}
             className="admin-btn-secondary"
@@ -229,7 +229,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
         </div>
 
         {/* Search Input */}
-        <div style={{ position: 'relative', flex: 1, maxWidth: '280px', marginLeft: 'auto' }}>
+        <div className="admin-search-wrapper" style={{ marginLeft: 'auto' }}>
           <Search
             size={16}
             style={{
@@ -273,15 +273,15 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
         </div>
       ) : (
         <div className="admin-table-container">
-          <table className="admin-table">
+          <table className="admin-table admin-mobile-cards">
             <thead>
               <tr>
-                <th style={{ minWidth: '220px' }}>Vehicle & Model</th>
-                <th style={{ minWidth: '110px' }}>Category</th>
-                <th style={{ minWidth: '100px' }}>Capacity</th>
-                <th style={{ minWidth: '100px' }}>Order</th>
-                <th style={{ minWidth: '100px' }}>Status</th>
-                <th style={{ minWidth: '110px', textAlign: 'right' }}>Actions</th>
+                <th style={{ minWidth: '200px' }}>Vehicle & Model</th>
+                <th>Category</th>
+                <th>Capacity</th>
+                <th>Order</th>
+                <th>Status</th>
+                <th style={{ textAlign: 'right' }}>Actions</th>
               </tr>
             </thead>
             <tbody>
@@ -294,7 +294,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                 return (
                   <tr key={v.id} style={{ opacity: v.isActive ? 1 : 0.65 }}>
                     {/* Vehicle & Image Preview */}
-                    <td>
+                    <td data-full="true">
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
                         <div
                           style={{
@@ -319,7 +319,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                             }}
                           />
                         </div>
-                        <div>
+                        <div style={{ minWidth: 0 }}>
                           <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.88rem' }}>
                             {v.name}
                           </div>
@@ -343,7 +343,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                     </td>
 
                     {/* Category */}
-                    <td>
+                    <td data-label="Category">
                       <span
                         style={{
                           fontSize: '0.72rem',
@@ -361,15 +361,15 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                     </td>
 
                     {/* Capacity */}
-                    <td>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: '#334155', fontWeight: 600, fontSize: '0.84rem' }}>
+                    <td data-label="Capacity">
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#334155', fontWeight: 600, fontSize: '0.84rem' }}>
                         <Users size={14} color="#64748B" />
                         <span>{v.seatingCapacity} Seats</span>
                       </div>
                     </td>
 
                     {/* Display Order */}
-                    <td>
+                    <td data-label="Order">
                       <span
                         style={{
                           fontSize: '0.75rem',
@@ -385,7 +385,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                     </td>
 
                     {/* Active Status Toggle */}
-                    <td>
+                    <td data-label="Status">
                       <button
                         type="button"
                         onClick={() => handleToggleActive(v)}
@@ -394,7 +394,8 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: '0.35rem',
-                          padding: '0.25rem 0.65rem',
+                          padding: '0.3rem 0.7rem',
+                          minHeight: '34px',
                           borderRadius: '20px',
                           border: '1px solid',
                           borderColor: v.isActive ? '#BBF7D0' : '#E2E8F0',
@@ -418,18 +419,23 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                     </td>
 
                     {/* Actions */}
-                    <td style={{ textAlign: 'right' }}>
+                    <td data-label="Actions" style={{ textAlign: 'right' }}>
                       <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
                         <button
                           type="button"
                           onClick={() => handleOpenEdit(v)}
                           style={{
-                            padding: '0.35rem',
+                            padding: '0.45rem 0.55rem',
                             border: '1px solid #E2E8F0',
                             backgroundColor: '#FFFFFF',
-                            borderRadius: '6px',
+                            borderRadius: '8px',
                             color: '#0284C7',
                             cursor: 'pointer',
+                            minWidth: '36px',
+                            minHeight: '36px',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
                           }}
                           title="Edit Vehicle"
                         >
@@ -441,12 +447,17 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                           onClick={() => handleDelete(v)}
                           disabled={isActionLoading}
                           style={{
-                            padding: '0.35rem',
+                            padding: '0.45rem 0.55rem',
                             border: '1px solid #FEE2E2',
                             backgroundColor: '#FEF2F2',
-                            borderRadius: '6px',
+                            borderRadius: '8px',
                             color: '#DC2626',
                             cursor: isActionLoading ? 'not-allowed' : 'pointer',
+                            minWidth: '36px',
+                            minHeight: '36px',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
                           }}
                           title="Deactivate Vehicle"
                         >

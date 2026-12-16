@@ -47,3 +47,4 @@ router.get('/admin/audit', auth, adminOnly, getAuditLog);
 router.get('/audit', auth, adminOnly, getAuditLog);
 
 module.exports = router;
+

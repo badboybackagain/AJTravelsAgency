@@ -205,7 +205,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
           </p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
           <button
             onClick={loadBlogs}
             disabled={loading}
@@ -232,9 +232,9 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))',
-          gap: '1rem',
-          marginBottom: '1.5rem',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 190px), 1fr))',
+          gap: '0.85rem',
+          marginBottom: '1.25rem',
         }}
       >
         <div className="admin-stat-card" style={{ padding: '1.15rem' }}>
@@ -344,7 +344,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
           </div>
 
           {/* Search Input */}
-          <div style={{ position: 'relative', width: '260px' }}>
+          <div style={{ position: 'relative', flex: '1 1 200px', maxWidth: '100%' }}>
             <Search
               size={15}
               style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', color: '#94A3B8' }}
@@ -378,25 +378,25 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
           </div>
         ) : (
           <div className="admin-table-container">
-            <table className="admin-table">
+            <table className="admin-table admin-mobile-cards">
               <thead>
                 <tr>
                   <th style={{ width: '60px' }}>Photo</th>
-                  <th style={{ minWidth: '220px' }}>Article Title &amp; Slug</th>
+                  <th style={{ minWidth: '200px' }}>Article Title &amp; Slug</th>
                   <th>Category</th>
                   <th>Author</th>
                   <th>Published Date</th>
                   <th>Read Time</th>
                   <th>Status</th>
                   <th>Featured</th>
-                  <th style={{ textAlign: 'right', minWidth: '160px' }}>Actions</th>
+                  <th style={{ textAlign: 'right' }}>Actions</th>
                 </tr>
               </thead>
               <tbody>
                 {filteredBlogs.map((b) => (
                   <tr key={b.id}>
                     {/* 1. Featured image thumbnail */}
-                    <td>
+                    <td data-label="Cover">
                       <div
                         style={{
                           width: '52px',
@@ -419,7 +419,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 2. Article Title & Slug */}
-                    <td>
+                    <td data-full="true">
                       <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.86rem', lineHeight: 1.35 }}>
                         {b.title}
                       </div>
@@ -439,7 +439,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 3. Category */}
-                    <td>
+                    <td data-label="Category">
                       <span
                         style={{
                           padding: '0.2rem 0.55rem',
@@ -456,15 +456,15 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 4. Author */}
-                    <td>
-                      <span style={{ fontSize: '0.8rem', color: '#475569', whiteSpace: 'nowrap' }}>
+                    <td data-label="Author">
+                      <span style={{ fontSize: '0.8rem', color: '#475569' }}>
                         {b.author || 'AJ Travels'}
                       </span>
                     </td>
 
                     {/* 5. Publication Date */}
-                    <td>
-                      <span style={{ fontSize: '0.78rem', color: '#64748B', whiteSpace: 'nowrap' }}>
+                    <td data-label="Published">
+                      <span style={{ fontSize: '0.78rem', color: '#64748B' }}>
                         {b.publishedAt
                           ? new Date(b.publishedAt).toLocaleDateString('en-US', {
                               month: 'short',
@@ -476,14 +476,14 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 6. Reading Time */}
-                    <td>
-                      <span style={{ fontSize: '0.78rem', color: '#64748B', whiteSpace: 'nowrap' }}>
+                    <td data-label="Read Time">
+                      <span style={{ fontSize: '0.78rem', color: '#64748B' }}>
                         {b.readTime || '5 min'}
                       </span>
                     </td>
 
                     {/* 7. Publication Status */}
-                    <td>
+                    <td data-label="Status">
                       <button
                         type="button"
                         onClick={() => handleTogglePublish(b)}
@@ -509,7 +509,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 8. Featured Status */}
-                    <td>
+                    <td data-label="Featured">
                       <button
                         type="button"
                         onClick={() => handleToggleFeatured(b)}
@@ -536,8 +536,8 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                     </td>
 
                     {/* 9. Actions */}
-                    <td style={{ textAlign: 'right' }}>
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.35rem' }}>
+                    <td data-label="Actions" style={{ textAlign: 'right' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: '0.35rem', flexWrap: 'wrap' }}>
                         {/* Open live article on website */}
                         {b.isPublished && (
                           <a

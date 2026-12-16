@@ -25,7 +25,7 @@ import './admin.css';
 
 const AdminFares = React.lazy(() => import('./AdminFares').then(m => ({ default: m.AdminFares })));
 const AdminVehicles = React.lazy(() => import('./AdminVehicles').then(m => ({ default: m.AdminVehicles })));
-const AdminLocalVehicles = React.lazy(() => import('./AdminLocalVehicles').then(m => ({ default: m.AdminLocalVehicles })));
+const AdminPackages = React.lazy(() => import('./AdminPackages').then(m => ({ default: m.AdminPackages })));
 const AdminBookings = React.lazy(() => import('./AdminBookings').then(m => ({ default: m.AdminBookings })));
 const AdminEnquiries = React.lazy(() => import('./AdminEnquiries').then(m => ({ default: m.AdminEnquiries })));
 const AdminFareForm = React.lazy(() => import('./AdminFareForm').then(m => ({ default: m.AdminFareForm })));
@@ -76,7 +76,7 @@ export const AdminDashboard = ({ onLogout }) => {
       dashboard: 'Admin Dashboard | AJ Travels',
       fares: 'Intercity Fares | AJ Travels Admin',
       vehicles: 'Fleet Vehicles | AJ Travels Admin',
-      local: 'Local Packages | AJ Travels Admin',
+      local: 'Packages | AJ Travels Admin',
       bookings: 'Bookings | AJ Travels Admin',
       enquiries: 'Enquiries | AJ Travels Admin',
       blogs: 'Blog & Travel Guides | AJ Travels Admin',
@@ -182,7 +182,7 @@ export const AdminDashboard = ({ onLogout }) => {
       )}
 
       {/* ── Left Sidebar ── */}
-      <aside className={`admin-sidebar ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
+      <aside className={`admin-sidebar ${isMobileMenuOpen ? 'open mobile-open' : ''}`}>
         
         {/* Brand Logo & Title */}
         <div className="admin-brand">
@@ -228,9 +228,6 @@ export const AdminDashboard = ({ onLogout }) => {
           >
             <Tag size={18} />
             <span>Intercity Fares</span>
-            {stats.activeFares > 0 && (
-              <span className="admin-nav-badge">{stats.activeFares}</span>
-            )}
           </button>
 
           <button
@@ -242,11 +239,6 @@ export const AdminDashboard = ({ onLogout }) => {
           >
             <Car size={18} />
             <span>Fleet Vehicles</span>
-            {stats.vehiclesCount > 0 && (
-              <span className="admin-nav-badge" style={{ backgroundColor: '#ECFDF5', color: '#047857' }}>
-                {stats.vehiclesCount}
-              </span>
-            )}
           </button>
 
           <button
@@ -257,7 +249,7 @@ export const AdminDashboard = ({ onLogout }) => {
             className={`admin-nav-item ${activeTab === 'local' ? 'active' : ''}`}
           >
             <Clock size={18} />
-            <span>Local Packages</span>
+            <span>Packages</span>
           </button>
 
           <button
@@ -269,11 +261,6 @@ export const AdminDashboard = ({ onLogout }) => {
           >
             <BookOpen size={18} />
             <span>Bookings</span>
-            {stats.bookingsCount > 0 && (
-              <span className="admin-nav-badge" style={{ backgroundColor: '#DCFCE7', color: '#15803D' }}>
-                {stats.bookingsCount}
-              </span>
-            )}
           </button>
 
           <button
@@ -285,15 +272,11 @@ export const AdminDashboard = ({ onLogout }) => {
           >
             <HelpCircle size={18} />
             <span>Enquiries</span>
-            {stats.newEnquiriesCount > 0 ? (
+            {stats.newEnquiriesCount > 0 && (
               <span className="admin-nav-badge" style={{ backgroundColor: '#FEF3C7', color: '#B45309' }}>
                 {stats.newEnquiriesCount} New
               </span>
-            ) : stats.enquiriesCount > 0 ? (
-              <span className="admin-nav-badge" style={{ backgroundColor: '#E0F2FE', color: '#0369A1' }}>
-                {stats.enquiriesCount}
-              </span>
-            ) : null}
+            )}
           </button>
 
           <button
@@ -305,11 +288,6 @@ export const AdminDashboard = ({ onLogout }) => {
           >
             <FileText size={18} />
             <span>Blog Management</span>
-            {stats.blogsCount > 0 && (
-              <span className="admin-nav-badge" style={{ backgroundColor: '#EDE9FE', color: '#6D28D9' }}>
-                {stats.blogsCount}
-              </span>
-            )}
           </button>
 
           <button
@@ -371,8 +349,10 @@ export const AdminDashboard = ({ onLogout }) => {
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             {/* Mobile Menu Hamburger Button */}
             <button
+              type="button"
               onClick={() => setIsMobileMenuOpen(true)}
               className="admin-mobile-menu-btn"
+              aria-label="Open Navigation Menu"
               title="Open Navigation Menu"
             >
               <Menu size={20} />
@@ -387,7 +367,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   : activeTab === 'vehicles'
                   ? 'Fleet Vehicle Management'
                   : activeTab === 'local'
-                  ? 'Local Hourly Packages'
+                  ? 'Packages'
                   : activeTab === 'bookings'
                   ? 'Customer Bookings'
                   : activeTab === 'enquiries'
@@ -409,7 +389,7 @@ export const AdminDashboard = ({ onLogout }) => {
               <span>API Live</span>
             </div>
 
-            {(activeTab === 'fares' || activeTab === 'local') && (
+            {activeTab === 'fares' && (
               <button onClick={() => setIsQuickCreateOpen(true)} className="admin-btn-primary admin-header-add-btn">
                 <Plus size={16} />
                 <span>Add Fare</span>
@@ -425,34 +405,88 @@ export const AdminDashboard = ({ onLogout }) => {
           {activeTab === 'dashboard' && (
             <div>
               
-              {/* Welcome Banner */}
+              {/* Welcome Banner & Primary Quick Shortcuts */}
               <div className="admin-banner">
                 <div style={{ maxWidth: '650px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
-                    <Sparkles size={18} color="#BAE6FD" />
-                    <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#FFFFFF', margin: 0 }}>
-                      AJ Travels — Fares & Vehicle Rental Control
+                    <Sparkles size={18} color="#BAE6FD" style={{ flexShrink: 0 }} />
+                    <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#FFFFFF', margin: 0 }}>
+                      AJ Travels — Admin Control Panel
                     </h2>
                   </div>
                   <p style={{ fontSize: '0.82rem', color: '#E0F2FE', margin: 0 }}>
-                    Configure base fares, tolls, parking, and availability in one unified form. The customer website and booking engine reflect all updates in real-time.
+                    Manage customer trip enquiries, send WhatsApp quotes &amp; PDFs, and confirm bookings from your phone or computer.
                   </p>
                 </div>
 
-                <button
-                  onClick={() => setActiveTab('fares')}
-                  className="admin-btn-secondary"
-                  style={{ height: '40px', padding: '0 1.25rem', fontWeight: 700, fontSize: '0.82rem' }}
-                >
-                  <Tag size={15} />
-                  <span>Go to Fare Management</span>
-                </button>
+                <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+                  <button
+                    type="button"
+                    onClick={() => handleTabChange('enquiries')}
+                    className="admin-btn-primary"
+                    style={{ height: '42px', padding: '0 1.15rem', fontSize: '0.82rem' }}
+                  >
+                    <HelpCircle size={15} />
+                    <span>Enquiries &amp; Quotes</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleTabChange('bookings')}
+                    className="admin-btn-secondary"
+                    style={{ height: '42px', padding: '0 1.1rem', fontWeight: 700, fontSize: '0.82rem' }}
+                  >
+                    <BookOpen size={15} />
+                    <span>Bookings</span>
+                  </button>
+                </div>
               </div>
 
-              {/* 6 Metric Cards */}
+              {/* 6 Metric Cards (Clickable for Quick Navigation) */}
               <div className="admin-stats-grid">
                 
-                <div className="admin-stat-card">
+                <div
+                  className="admin-stat-card"
+                  onClick={() => handleTabChange('enquiries')}
+                  style={{ cursor: 'pointer' }}
+                  title="Open Customer Enquiries & Quotations"
+                >
+                  <div className="admin-stat-icon" style={{ backgroundColor: '#FEF3C7', color: '#B45309' }}>
+                    <HelpCircle size={24} />
+                  </div>
+                  <div>
+                    <div className="admin-stat-label">Enquiries &amp; Quotes</div>
+                    <div className="admin-stat-val" style={{ display: 'flex', alignItems: 'baseline', gap: '0.4rem' }}>
+                      <span>{stats.enquiriesCount}</span>
+                      {stats.newEnquiriesCount > 0 && (
+                        <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#B45309' }}>
+                          ({stats.newEnquiriesCount} New)
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  className="admin-stat-card"
+                  onClick={() => handleTabChange('bookings')}
+                  style={{ cursor: 'pointer' }}
+                  title="Open Bookings"
+                >
+                  <div className="admin-stat-icon purple">
+                    <BookOpen size={24} />
+                  </div>
+                  <div>
+                    <div className="admin-stat-label">Total Bookings</div>
+                    <div className="admin-stat-val">{stats.bookingsCount}</div>
+                  </div>
+                </div>
+
+                <div
+                  className="admin-stat-card"
+                  onClick={() => handleTabChange('fares')}
+                  style={{ cursor: 'pointer' }}
+                  title="Open Intercity Fares"
+                >
                   <div className="admin-stat-icon blue">
                     <Tag size={24} />
                   </div>
@@ -466,7 +500,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   className="admin-stat-card"
                   onClick={() => handleTabChange('vehicles')}
                   style={{ cursor: 'pointer' }}
-                  title="Click to view Fleet Vehicles"
+                  title="Open Fleet Vehicles"
                 >
                   <div className="admin-stat-icon green">
                     <Car size={24} />
@@ -487,38 +521,11 @@ export const AdminDashboard = ({ onLogout }) => {
                   </div>
                 </div>
 
-                <div className="admin-stat-card">
-                  <div className="admin-stat-icon purple">
-                    <BookOpen size={24} />
-                  </div>
-                  <div>
-                    <div className="admin-stat-label">Total Bookings</div>
-                    <div className="admin-stat-val">{stats.bookingsCount}</div>
-                  </div>
-                </div>
-
-                <div className="admin-stat-card">
-                  <div className="admin-stat-icon" style={{ backgroundColor: '#FEF3C7', color: '#B45309' }}>
-                    <HelpCircle size={24} />
-                  </div>
-                  <div>
-                    <div className="admin-stat-label">Customer Enquiries</div>
-                    <div className="admin-stat-val" style={{ display: 'flex', alignItems: 'baseline', gap: '0.4rem' }}>
-                      <span>{stats.enquiriesCount}</span>
-                      {stats.newEnquiriesCount > 0 && (
-                        <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#B45309' }}>
-                          ({stats.newEnquiriesCount} New)
-                        </span>
-                      )}
-                    </div>
-                  </div>
-                </div>
-
                 <div
                   className="admin-stat-card"
                   onClick={() => handleTabChange('blogs')}
                   style={{ cursor: 'pointer' }}
-                  title="Click to view Blog Management"
+                  title="Open Blog Management"
                 >
                   <div className="admin-stat-icon" style={{ backgroundColor: '#EDE9FE', color: '#6D28D9' }}>
                     <FileText size={24} />
@@ -538,7 +545,7 @@ export const AdminDashboard = ({ onLogout }) => {
                     Recent Fare Configurations
                   </h3>
                   <button
-                    onClick={() => setActiveTab('fares')}
+                    onClick={() => handleTabChange('fares')}
                     style={{ marginLeft: 'auto', fontSize: '0.78rem', fontWeight: 700, color: '#0284C7', display: 'flex', alignItems: 'center', gap: '0.2rem', cursor: 'pointer', background: 'none', border: 'none' }}
                   >
                     <span>View All</span>
@@ -556,7 +563,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   </div>
                 ) : (
                   <div className="admin-table-container">
-                    <table className="admin-table">
+                    <table className="admin-table admin-mobile-cards">
                       <thead>
                         <tr>
                           <th>Route</th>
@@ -570,30 +577,30 @@ export const AdminDashboard = ({ onLogout }) => {
                       <tbody>
                         {recentFares.map((fare) => (
                           <tr key={fare.id}>
-                            <td>
+                            <td data-full="true">
                               <span style={{ fontWeight: 700, color: '#0F172A' }}>
                                 {fare.route?.origin?.name} → {fare.route?.destination?.name}
                               </span>
                             </td>
-                            <td>
+                            <td data-label="Vehicle">
                               <span style={{ fontWeight: 600 }}>{fare.vehicle?.name}</span>
                             </td>
-                            <td>
+                            <td data-label="Trip Type">
                               <span className="admin-badge badge-blue">
                                 {fare.tripType === 'ONE_WAY' ? 'One Way' : 'Round Trip'}
                               </span>
                             </td>
-                            <td>
+                            <td data-label="Base Fare">
                               <span style={{ fontWeight: 700, color: '#0F172A' }}>
                                 ₹{fare.baseFare?.toLocaleString('en-IN')}
                               </span>
                             </td>
-                            <td>
+                            <td data-label="Total">
                               <span style={{ fontWeight: 800, color: '#0284C7' }}>
                                 ₹{fare.calculatedTotal?.toLocaleString('en-IN')}
                               </span>
                             </td>
-                            <td>
+                            <td data-label="Status">
                               <span className={`admin-badge ${fare.isActive ? 'badge-green' : 'badge-gray'}`}>
                                 {fare.isActive ? 'Active' : 'Disabled'}
                               </span>
@@ -622,9 +629,9 @@ export const AdminDashboard = ({ onLogout }) => {
               )}
             </div>
 
-            {/* TAB 3: LOCAL HOURLY PACKAGES */}
+            {/* TAB 3: PACKAGES */}
             <div style={{ display: activeTab === 'local' ? 'block' : 'none' }}>
-              {(visitedTabs.has('local') || activeTab === 'local') && <AdminLocalVehicles />}
+              {(visitedTabs.has('local') || activeTab === 'local') && <AdminPackages />}
             </div>
 
             {/* TAB 4: BOOKINGS */}

@@ -202,8 +202,8 @@ export const AdminBookings = () => {
       >
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
-            <h1 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
-              Customer Bookings & Reservations
+            <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
+              Bookings
             </h1>
             <span
               style={{
@@ -247,7 +247,7 @@ export const AdminBookings = () => {
             )}
           </div>
           <p style={{ fontSize: '0.8rem', color: '#64748B', margin: '0.35rem 0 0 0' }}>
-            Real-time customer travel reservations verified with WhatsApp OTP. Driver collects trip payment on arrival.
+            Confirmed trip bookings. Chauffeur collects trip payment on arrival unless marked paid.
           </p>
         </div>
 
@@ -295,11 +295,11 @@ export const AdminBookings = () => {
 
       {/* Toolbar: Search */}
       <div className="admin-toolbar">
-        <div className="admin-search-wrapper" style={{ width: '380px' }}>
+        <div className="admin-search-wrapper">
           <Search size={16} className="admin-search-icon" />
           <input
             type="text"
-            placeholder="Search customer name, phone, email, route..."
+            placeholder="Search customer, phone, route..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="admin-search-input"
@@ -309,6 +309,17 @@ export const AdminBookings = () => {
 
       {/* Table of Bookings */}
       <div className="admin-table-container">
+        <style>{`
+          .aj-bookings-table {
+            width: 100%;
+            table-layout: fixed;
+          }
+          @media (max-width: 959px) {
+            .aj-bookings-table {
+              table-layout: auto;
+            }
+          }
+        `}</style>
         {loading ? (
           <div style={{ padding: '4rem', textAlign: 'center', color: '#94A3B8' }}>
             <Loader2 size={30} className="animate-spin text-sky-500" style={{ margin: '0 auto 0.75rem auto' }} />
@@ -330,17 +341,17 @@ export const AdminBookings = () => {
             </p>
           </div>
         ) : (
-          <div style={{ width: '100%', overflowX: 'hidden' }}>
-            <table className="admin-table" style={{ width: '100%', tableLayout: 'fixed' }}>
+          <div style={{ width: '100%' }}>
+            <table className="admin-table admin-mobile-cards aj-bookings-table">
               <thead>
                 <tr>
-                  <th style={{ width: '14%' }}>Booking ID</th>
-                  <th style={{ width: '20%' }}>Customer</th>
-                  <th style={{ width: '24%' }}>Route & Time</th>
-                  <th style={{ width: '14%' }}>Vehicle</th>
+                  <th style={{ width: '13%' }}>Booking ID</th>
+                  <th style={{ width: '16%' }}>Customer</th>
+                  <th style={{ width: '23%' }}>Route & Time</th>
+                  <th style={{ width: '13%' }}>Vehicle</th>
                   <th style={{ width: '10%' }}>Fare</th>
-                  <th style={{ width: '10%' }}>Status</th>
-                  <th style={{ width: '8%', textAlign: 'center' }}>Contact</th>
+                  <th style={{ width: '14%' }}>Status</th>
+                  <th style={{ width: '11%', textAlign: 'center' }}>Contact</th>
                 </tr>
               </thead>
               <tbody>
@@ -366,18 +377,20 @@ export const AdminBookings = () => {
                   return (
                     <tr key={b.id}>
                       {/* 1. Clean Booking ID & Date */}
-                      <td style={{ padding: '0.7rem 0.85rem' }}>
-                        <div
-                          style={{
-                            fontWeight: 800,
-                            color: '#0F172A',
-                            fontSize: '0.85rem',
-                            letterSpacing: '0.02em',
-                          }}
-                        >
-                          {displayId}
+                      <td data-full="true" style={{ padding: '0.7rem 0.85rem' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.35rem' }}>
+                          <div
+                            style={{
+                              fontWeight: 800,
+                              color: '#0F172A',
+                              fontSize: '0.85rem',
+                              letterSpacing: '0.02em',
+                            }}
+                          >
+                            {displayId}
+                          </div>
+                          <div style={{ fontSize: '0.68rem', color: '#94A3B8' }}>{bookingDate}</div>
                         </div>
-                        <div style={{ fontSize: '0.68rem', color: '#94A3B8', marginTop: '0.1rem' }}>{bookingDate}</div>
                         {b.enquiryId && (
                           <div
                             style={{
@@ -402,105 +415,111 @@ export const AdminBookings = () => {
                       </td>
 
                       {/* 2. Customer Details */}
-                      <td style={{ padding: '0.7rem 0.85rem' }}>
-                        <div
-                          style={{
-                            fontWeight: 700,
-                            color: '#0F172A',
-                            fontSize: '0.82rem',
-                            whiteSpace: 'nowrap',
-                            overflow: 'hidden',
-                            textOverflow: 'ellipsis',
-                          }}
-                        >
-                          {b.customerName || 'Guest Customer'}
-                        </div>
-                        <div
-                          style={{
-                            fontSize: '0.74rem',
-                            color: '#475569',
-                            display: 'flex',
-                            alignItems: 'center',
-                            gap: '0.3rem',
-                            marginTop: '0.15rem',
-                          }}
-                        >
-                          <Phone size={11} color="#16A34A" />
-                          <span>{b.customerPhone}</span>
+                      <td data-label="Customer" style={{ padding: '0.7rem 0.85rem' }}>
+                        <div>
+                          <div
+                            style={{
+                              fontWeight: 700,
+                              color: '#0F172A',
+                              fontSize: '0.82rem',
+                            }}
+                          >
+                            {b.customerName || 'Guest Customer'}
+                          </div>
+                          <div
+                            style={{
+                              fontSize: '0.74rem',
+                              color: '#475569',
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '0.3rem',
+                              marginTop: '0.15rem',
+                            }}
+                          >
+                            <Phone size={11} color="#16A34A" />
+                            <span>{b.customerPhone}</span>
+                          </div>
                         </div>
                       </td>
 
                       {/* 3. Route & Travel Date */}
-                      <td style={{ padding: '0.7rem 0.85rem' }}>
-                        <div
-                          style={{
-                            fontWeight: 700,
-                            color: '#0F172A',
-                            fontSize: '0.82rem',
-                            display: 'flex',
-                            alignItems: 'center',
-                            gap: '0.3rem',
-                            whiteSpace: 'nowrap',
-                            overflow: 'hidden',
-                            textOverflow: 'ellipsis',
-                          }}
-                        >
-                          <MapPin size={12} color="#0284C7" style={{ flexShrink: 0 }} />
-                          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                            {b.route?.routeName ||
-                              `${b.route?.pickupLocation?.name || b.pickupAddress || 'Pune'} ➔ ${
-                                b.route?.dropLocation?.name || b.dropAddress || 'Mumbai'
-                              }`}
-                          </span>
-                        </div>
-                        <div
-                          style={{
-                            fontSize: '0.7rem',
-                            color: '#64748B',
-                            display: 'flex',
-                            alignItems: 'center',
-                            gap: '0.3rem',
-                            marginTop: '0.15rem',
-                          }}
-                        >
-                          <Calendar size={11} color="#94A3B8" style={{ flexShrink: 0 }} />
-                          <span>
-                            {travelDate} • {b.pickupTime || '08:00 AM'}
-                          </span>
+                      <td data-label="Route" style={{ padding: '0.65rem 0.65rem', wordBreak: 'break-word' }}>
+                        <div>
+                          <div
+                            style={{
+                              fontWeight: 700,
+                              color: '#0F172A',
+                              fontSize: '0.8rem',
+                              display: 'inline-flex',
+                              alignItems: 'flex-start',
+                              gap: '0.3rem',
+                            }}
+                          >
+                            <MapPin size={12} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
+                            <span>
+                              {b.route?.routeName ||
+                                `${b.route?.pickupLocation?.name || b.pickupAddress || 'Pune'} ➔ ${
+                                  b.route?.dropLocation?.name || b.dropAddress || 'Mumbai'
+                                }`}
+                            </span>
+                          </div>
+                          <div
+                            style={{
+                              fontSize: '0.7rem',
+                              color: '#64748B',
+                              display: 'flex',
+                              alignItems: 'center',
+                              gap: '0.3rem',
+                              marginTop: '0.15rem',
+                            }}
+                          >
+                            <Calendar size={11} color="#94A3B8" style={{ flexShrink: 0 }} />
+                            <span>
+                              {travelDate} • {b.pickupTime || '08:00 AM'}
+                            </span>
+                          </div>
                         </div>
                       </td>
 
                       {/* 4. Vehicle */}
-                      <td style={{ padding: '0.7rem 0.85rem' }}>
-                        <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.8rem' }}>
-                          {b.vehicle?.name || b.localVehicle?.name || 'Executive Cab'}
-                        </div>
-                        <div style={{ fontSize: '0.7rem', color: '#64748B' }}>
-                          {b.passengers || 1} Pax
+                      <td data-label="Vehicle" style={{ padding: '0.7rem 0.85rem' }}>
+                        <div>
+                          <div style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.8rem' }}>
+                            {b.vehicle?.name || b.localVehicle?.name || 'Executive Cab'}
+                          </div>
+                          <div style={{ fontSize: '0.7rem', color: '#64748B' }}>
+                            {b.passengers || 1} Pax
+                          </div>
                         </div>
                       </td>
 
                       {/* 5. Fare & Payment Mode */}
-                      <td style={{ padding: '0.7rem 0.85rem' }}>
-                        <div style={{ fontSize: '0.9rem', fontWeight: 900, color: '#0369A1' }}>
-                          ₹{b.fareTotal ? parseFloat(b.fareTotal).toLocaleString('en-IN') : '0'}
-                        </div>
-                        <div style={{ fontSize: '0.66rem', color: '#15803D', fontWeight: 700 }}>
-                          Pay to Driver
+                      <td data-label="Fare" style={{ padding: '0.7rem 0.85rem' }}>
+                        <div>
+                          <div style={{ fontSize: '0.9rem', fontWeight: 900, color: '#0369A1' }}>
+                            ₹{b.fareTotal ? parseFloat(b.fareTotal).toLocaleString('en-IN') : '0'}
+                          </div>
+                          <div style={{ fontSize: '0.66rem', color: '#15803D', fontWeight: 700 }}>
+                            Pay to Driver
+                          </div>
                         </div>
                       </td>
 
                       {/* 6. Status Dropdown */}
-                      <td style={{ padding: '0.7rem 0.65rem' }}>
-                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                      <td data-label="Status" style={{ padding: '0.65rem 0.5rem' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', maxWidth: '100%' }}>
                           <select
                             value={b.status || 'CONFIRMED'}
                             disabled={isUpdatingThis}
                             onChange={(e) => handleStatusChange(b.id, e.target.value)}
                             style={{
-                              padding: '0.26rem 0.45rem',
+                              width: '100%',
+                              maxWidth: '116px',
+                              boxSizing: 'border-box',
+                              padding: '0.32rem 0.4rem',
+                              minHeight: '34px',
                               borderRadius: '6px',
-                              fontSize: '0.72rem',
+                              fontSize: '0.75rem',
                               fontWeight: 700,
                               border: '1px solid #CBD5E1',
                               backgroundColor:
@@ -529,7 +548,7 @@ export const AdminBookings = () => {
                       </td>
 
                       {/* 7. Quick Contact Icons Only */}
-                      <td style={{ padding: '0.7rem 0.65rem', textAlign: 'center' }}>
+                      <td data-label="Contact" style={{ padding: '0.65rem 0.45rem', textAlign: 'center' }}>
                         <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem' }}>
                           <a
                             href={`https://wa.me/91${b.customerPhone?.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
@@ -542,16 +561,17 @@ export const AdminBookings = () => {
                               display: 'inline-flex',
                               alignItems: 'center',
                               justifyContent: 'center',
-                              width: '28px',
-                              height: '28px',
-                              borderRadius: '6px',
+                              width: '32px',
+                              height: '32px',
+                              flexShrink: 0,
+                              borderRadius: '8px',
                               backgroundColor: '#DCFCE7',
                               border: '1px solid #BBF7D0',
                               color: '#15803D',
                               textDecoration: 'none',
                             }}
                           >
-                            <MessageSquare size={13} />
+                            <MessageSquare size={15} />
                           </a>
 
                           <a
@@ -561,16 +581,17 @@ export const AdminBookings = () => {
                               display: 'inline-flex',
                               alignItems: 'center',
                               justifyContent: 'center',
-                              width: '28px',
-                              height: '28px',
-                              borderRadius: '6px',
+                              width: '32px',
+                              height: '32px',
+                              flexShrink: 0,
+                              borderRadius: '8px',
                               backgroundColor: '#E0F2FE',
                               border: '1px solid #BAE6FD',
                               color: '#0369A1',
                               textDecoration: 'none',
                             }}
                           >
-                            <Phone size={13} />
+                            <Phone size={15} />
                           </a>
                         </div>
                       </td>

@@ -252,7 +252,7 @@ export const AdminLocalVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) =
             <label style={{ display: 'block', fontSize: '0.75rem', fontWeight: 700, color: '#475569', textTransform: 'uppercase', marginBottom: '0.5rem' }}>
               Quick Vehicle Preset
             </label>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '0.5rem' }}>
+            <div className="admin-pack-duration-grid">
               {PRESET_IMAGES.map((p) => {
                 const isSelected = formData.category === p.category;
                 return (
@@ -317,7 +317,7 @@ export const AdminLocalVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) =
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
+          <div className="admin-form-grid-2" style={{ marginBottom: '1rem' }}>
             {/* City */}
             <div>
               <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
@@ -368,7 +368,7 @@ export const AdminLocalVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) =
             />
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
+          <div className="admin-form-grid-2" style={{ marginBottom: '1rem' }}>
             {/* Base Fare */}
             <div>
               <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
@@ -402,7 +402,7 @@ export const AdminLocalVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) =
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
+          <div className="admin-form-grid-2" style={{ marginBottom: '1rem' }}>
             {/* Seating Capacity */}
             <div>
               <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>

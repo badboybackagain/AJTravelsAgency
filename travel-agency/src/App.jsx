@@ -33,6 +33,7 @@ const ContactPage    = lazy(() => import('./pages/ContactPage').then(m => ({ def
 const BlogPage       = lazy(() => import('./pages/BlogPage').then(m => ({ default: m.BlogPage })));
 const BlogPostPage   = lazy(() => import('./pages/BlogPostPage').then(m => ({ default: m.BlogPostPage })));
 const ServicesPage   = lazy(() => import('./pages/ServicesPage').then(m => ({ default: m.ServicesPage })));
+const PackagesPage   = lazy(() => import('./pages/PackagesPage').then(m => ({ default: m.PackagesPage })));
 const ServiceDetailPage = lazy(() => import('./pages/ServiceDetailPage').then(m => ({ default: m.ServiceDetailPage })));
 const VehiclesPage   = lazy(() => import('./pages/VehiclesPage').then(m => ({ default: m.VehiclesPage })));
 const VehicleDetailPage = lazy(() => import('./pages/VehicleDetailPage').then(m => ({ default: m.VehicleDetailPage })));
@@ -305,6 +306,8 @@ function App() {
 
           {/* Specialized Services & Corridors Architecture */}
           <Route path="/services" element={<ServicesPage />} />
+          <Route path="/packages" element={<PackagesPage />} />
+          <Route path="/packages/:slug" element={<Navigate to="/packages" replace />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
 
           {/* Fleet & Vehicles Architecture */}

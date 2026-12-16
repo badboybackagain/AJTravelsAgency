@@ -331,10 +331,11 @@ async function calculateFareQuote(params) {
       pickupLoc = await prisma.location.findUnique({ where: { id: pickupLocationId } });
     }
 
-    // Query Local Vehicles matching city & passenger capacity
+    // Query Local Vehicles matching city & passenger capacity (exclude tour packages)
     let localVehicles = await prisma.localVehicle.findMany({
       where: {
         city: { contains: targetCity, mode: 'insensitive' },
+        category: { not: 'PACKAGE' },
         isActive: true,
         seatingCapacity: { gte: numPassengers },
       },

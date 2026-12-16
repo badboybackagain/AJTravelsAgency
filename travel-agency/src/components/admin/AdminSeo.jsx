@@ -1130,7 +1130,7 @@ function PageEditor({ page, onBack, onSaved, domain = 'https://www.ajtravelspune
               flexWrap: 'wrap',
               gap: '0.65rem',
             }}>
-              <div style={{ flex: 1, minWidth: '260px' }}>
+              <div style={{ flex: '1 1 200px', minWidth: 0 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.25rem' }}>
                   <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#92400E', background: '#FEF3C7', padding: '0.1rem 0.45rem', borderRadius: '4px' }}>
                     Title Length: {titleLen} / 60 chars {titleLen > 65 ? '• Too Long' : '• Too Short'}
@@ -1176,7 +1176,7 @@ function PageEditor({ page, onBack, onSaved, domain = 'https://www.ajtravelspune
               flexWrap: 'wrap',
               gap: '0.65rem',
             }}>
-              <div style={{ flex: 1, minWidth: '260px' }}>
+              <div style={{ flex: '1 1 200px', minWidth: 0 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.25rem' }}>
                   <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#1E40AF', background: '#DBEAFE', padding: '0.1rem 0.45rem', borderRadius: '4px' }}>
                     Description: {descLen} / 160 chars {descLen > 160 ? '• Too Long' : '• Too Short'}
@@ -1435,7 +1435,7 @@ function PageEditor({ page, onBack, onSaved, domain = 'https://www.ajtravelspune
           <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#0F172A', marginBottom: '0.75rem' }}>
             Social Media Sharing (OpenGraph)
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
+          <div className="admin-form-grid-2" style={{ marginBottom: '1rem' }}>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.25rem' }}>
                 <label style={{ fontSize: '0.75rem', fontWeight: 700, color: '#475569' }}>
@@ -1587,7 +1587,7 @@ function StaticPageMetaModal({ page, onClose, domain = 'https://www.ajtravelspun
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.85rem' }}>
+          <div className="admin-form-grid-2" style={{ gap: '0.85rem' }}>
             <div>
               <span style={{ fontSize: '0.74rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.25rem' }}>Canonical URL</span>
               <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: '6px', padding: '0.55rem 0.75rem', fontSize: '0.75rem', color: '#0284C7', wordBreak: 'break-all' }}>
@@ -1602,7 +1602,7 @@ function StaticPageMetaModal({ page, onClose, domain = 'https://www.ajtravelspun
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.85rem' }}>
+          <div className="admin-form-grid-2" style={{ gap: '0.85rem' }}>
             <div>
               <span style={{ fontSize: '0.74rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.25rem' }}>Sitemap Status</span>
               <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: '6px', padding: '0.55rem 0.75rem', fontSize: '0.75rem', color: '#334155' }}>
@@ -1892,7 +1892,7 @@ function PageInspectorView({ pageAnalysis, onBack, onEditSeo, onReanalyze, isAna
             </div>
 
             {/* Impact & Fix */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem', fontSize: '0.75rem', color: '#475569' }}>
+            <div className="admin-form-grid-2" style={{ gap: '0.75rem', fontSize: '0.75rem', color: '#475569' }}>
               <div>
                 <strong style={{ color: '#0F172A' }}>SEO Impact:</strong> {f.impact}
               </div>
@@ -3324,9 +3324,9 @@ function SeoOverviewView({
         }}>
           {/* Left Column: Overall SEO Donut / Pie Chart */}
           <div style={{
-            flex: '1 1 320px',
-            maxWidth: '380px',
-            minWidth: '280px',
+            flex: '1 1 280px',
+            maxWidth: '100%',
+            minWidth: 0,
             background: '#F8FAFC',
             border: '1px solid #E2E8F0',
             borderRadius: '12px',
@@ -3375,8 +3375,8 @@ function SeoOverviewView({
 
           {/* Right Column: 6 Category Progress Bars in Lines */}
           <div style={{
-            flex: '2 1 450px',
-            minWidth: '300px',
+            flex: '2 1 320px',
+            minWidth: 0,
             display: 'flex',
             flexDirection: 'column',
             gap: '1.1rem',
@@ -3940,7 +3940,7 @@ export const AdminSeo = () => {
       </div>
 
       {/* Top Summary Cards (3 Clean Metrics - Section 1) */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
         {/* Card 1: Overall SEO Score */}
         <div className="admin-card" style={{ padding: '1.25rem 1.5rem', display: 'flex', alignItems: 'center', gap: '1rem', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '12px' }}>
           <div style={{
@@ -4159,7 +4159,7 @@ export const AdminSeo = () => {
               ))}
             </div>
 
-            <div style={{ position: 'relative', minWidth: '240px', flex: '1 1 240px', maxWidth: '360px' }}>
+            <div style={{ position: 'relative', minWidth: 'min(100%, 220px)', flex: '1 1 220px', maxWidth: '360px' }}>
               <Search size={14} color="#94A3B8" style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)' }} />
               <input
                 type="text"
@@ -4394,7 +4394,7 @@ export const AdminSeo = () => {
             </div>
 
             {/* Sandbox 2-Column: Live Draft Inputs on Left, Real-Time Google Preview on Right */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'minmax(280px, 1fr) minmax(360px, 1.25fr)', gap: '1.5rem', alignItems: 'start' }}>
+            <div className="admin-2col-responsive" style={{ gap: '1.25rem' }}>
               {/* Draft Inputs */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', background: '#F8FAFC', padding: '1.25rem', borderRadius: '10px', border: '1px solid #E2E8F0' }}>
                 <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#0F172A', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -4525,7 +4525,7 @@ export const AdminSeo = () => {
                 </button>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(360px, 1fr))', gap: '1.25rem' }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '1.25rem' }}>
                 <SerpPreview
                   title={p.seoTitle}
                   description={p.metaDescription}
