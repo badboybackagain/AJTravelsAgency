@@ -87,7 +87,8 @@ export function PackagesPage() {
   );
 
   const [packages, setPackages] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [status, setStatus] = useState('loading');
+  const [attempt, setAttempt] = useState(0);
   const [expandedMap, setExpandedMap] = useState({});
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [enquiryInitialData, setEnquiryInitialData] = useState(null);
@@ -97,18 +98,21 @@ export function PackagesPage() {
     packageApi
       .getPublic()
       .then((res) => {
-        if (mounted) setPackages(res.data?.data || []);
+        if (!mounted) return;
+        if (res.data?.success !== true || !Array.isArray(res.data.data)) {
+          setStatus('error');
+          return;
+        }
+        setPackages(res.data.data);
+        setStatus('ready');
       })
       .catch(() => {
-        if (mounted) setPackages([]);
-      })
-      .finally(() => {
-        if (mounted) setLoading(false);
+        if (mounted) setStatus('error');
       });
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [attempt]);
 
   const toggleExpand = (id) => {
     setExpandedMap((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -156,10 +160,25 @@ export function PackagesPage() {
       {/* Packages Catalogue */}
       <section className="packages-main-section">
         <div className="container">
-          {loading ? (
-            <div className="packages-empty-state">
+          {status === 'loading' ? (
+            <div className="packages-empty-state" role="status">
               <Loader2 size={28} className="animate-spin" style={{ margin: '0 auto 0.65rem', color: '#0284C7' }} />
               <div>Loading packages...</div>
+            </div>
+          ) : status === 'error' ? (
+            <div className="packages-empty-state" role="alert">
+              <p>We couldn't load the packages. Please try again.</p>
+              <button
+                type="button"
+                className="pkg-enquire-btn"
+                style={{ width: 'auto', marginTop: '1rem' }}
+                onClick={() => {
+                  setStatus('loading');
+                  setAttempt(n => n + 1);
+                }}
+              >
+                Retry
+              </button>
             </div>
           ) : packages.length === 0 ? (
             <div className="packages-empty-state">

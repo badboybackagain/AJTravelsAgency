@@ -64,81 +64,6 @@ function normalizeVehiclesArray(val) {
   return [];
 }
 
-const DEFAULT_INITIAL_PACKAGES = [
-  {
-    name: 'Ashtavinayak Darshan',
-    slug: 'ashtavinayak-darshan',
-    image: '/assets/pkg-ashtavinayak.jpg',
-    pickupLocation: 'Pune',
-    destination: 'Ashtavinayak Temples (8 Ganpati)',
-    durationDays: 2,
-    durationNights: 1,
-    duration: '2 Days / 1 Night',
-    availableVehicles: ['Sedan', 'Ertiga', 'Innova Crysta', 'Tempo Traveller 13 Seater'],
-    pricingType: 'STARTING_FROM',
-    priceOnRequest: false,
-    packagePrice: 8499,
-    kmCovered: '',
-    extraKmCharge: '',
-    facilities: { ...DEFAULT_FACILITIES },
-    customFacilities: [],
-    placesCovered: ['Morgaon', 'Siddhatek', 'Pali', 'Mahad', 'Theur', 'Lenyadri', 'Ozar', 'Ranjangaon'],
-    itinerary: [],
-    description:
-      'Complete 2-day sacred Ashtavinayak Darshan yatra covering all eight auspicious Ganpati temples across Maharashtra with comfortable AC vehicles and experienced drivers.',
-    additionalConditions: '',
-    isPublished: true,
-  },
-  {
-    name: 'Shirdi & Shani Shingnapur',
-    slug: 'shirdi-and-shani-shingnapur',
-    image: '/assets/pkg-shirdi.jpg',
-    pickupLocation: 'Pune',
-    destination: 'Shirdi & Shani Shingnapur',
-    durationDays: 1,
-    durationNights: 0,
-    duration: '1 Day',
-    availableVehicles: ['Sedan', 'Ertiga', 'Innova Crysta', 'Tempo Traveller 13 Seater'],
-    pricingType: 'STARTING_FROM',
-    priceOnRequest: false,
-    packagePrice: 5999,
-    kmCovered: '',
-    extraKmCharge: '',
-    facilities: { ...DEFAULT_FACILITIES },
-    customFacilities: [],
-    placesCovered: ['Shirdi Sai Baba Temple', 'Shani Shingnapur Temple'],
-    itinerary: [],
-    description:
-      'Same-day peaceful pilgrimage trip from Pune to Shri Sai Baba Samadhi Mandir in Shirdi and Shani Shingnapur Temple with punctual doorstep pickup and drop.',
-    additionalConditions: '',
-    isPublished: true,
-  },
-  {
-    name: 'Mahabaleshwar & Panchgani',
-    slug: 'mahabaleshwar-and-panchgani',
-    image: '/assets/pkg-mahabaleshwar.jpg',
-    pickupLocation: 'Pune',
-    destination: 'Mahabaleshwar & Panchgani',
-    durationDays: 2,
-    durationNights: 1,
-    duration: '2 Days / 1 Night',
-    availableVehicles: ['Sedan', 'Ertiga', 'Innova Crysta', 'Tempo Traveller 13 Seater'],
-    pricingType: 'STARTING_FROM',
-    priceOnRequest: false,
-    packagePrice: 5999,
-    kmCovered: '',
-    extraKmCharge: '',
-    facilities: { ...DEFAULT_FACILITIES },
-    customFacilities: [],
-    placesCovered: ['Panchgani Table Land', 'Mapro Garden', 'Venna Lake', 'Arthur Seat', 'Mahabaleshwar Temple'],
-    itinerary: [],
-    description:
-      'Refreshing 2-day hill station getaway covering Panchgani Table Land, Mapro Garden, Venna Lake, Arthur Seat, and Mahabaleshwar viewpoints with hill-experienced drivers.',
-    additionalConditions: '',
-    isPublished: true,
-  },
-];
-
 function serializePackageMeta(body) {
   const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(body.pricingType)
     ? body.pricingType
@@ -209,44 +134,21 @@ function formatPackageRow(row) {
     }
   }
 
-  const LOCAL_PREVIEW_DEFAULTS = {
-    'ashtavinayak-darshan': { price: 8499, image: '/assets/pkg-ashtavinayak.jpg' },
-    'shirdi-and-shani-shingnapur': { price: 5999, image: '/assets/pkg-shirdi.jpg' },
-    'mahabaleshwar-and-panchgani': { price: 5999, image: '/assets/pkg-mahabaleshwar.jpg' },
-  };
-  const resolvedSlug = meta.slug || slugifyPackageName(row.name);
-  const previewDefault =
-    process.env.NODE_ENV !== 'production' && !meta.priceConfirmedByOwner
-      ? LOCAL_PREVIEW_DEFAULTS[resolvedSlug]
-      : null;
-
-  let pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(meta.pricingType)
+  const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(meta.pricingType)
     ? meta.pricingType
     : meta.priceOnRequest === false && row.baseFare > 0
       ? 'FIXED'
       : 'ON_REQUEST';
-  let priceOnRequest = pricingType === 'ON_REQUEST';
-  let packagePrice = priceOnRequest ? 0 : parseFloat(meta.packagePrice ?? row.baseFare ?? 0);
-
-  if (previewDefault && priceOnRequest) {
-    pricingType = 'STARTING_FROM';
-    priceOnRequest = false;
-    packagePrice = previewDefault.price;
-  }
-
-  const genericImages = new Set(['/assets/sedan.webp', '/assets/suv.webp', '/assets/luxury.jpg', '/assets/minibus.jpg']);
-  const resolvedImage =
-    previewDefault && (!row.image || genericImages.has(row.image))
-      ? previewDefault.image
-      : row.image || '/assets/pkg-mahabaleshwar.jpg';
+  const priceOnRequest = pricingType === 'ON_REQUEST';
+  const packagePrice = priceOnRequest ? 0 : parseFloat(meta.packagePrice ?? row.baseFare ?? 0);
 
   const vehiclesArr = normalizeVehiclesArray(meta.availableVehicles);
 
   return {
     id: row.id,
-    slug: resolvedSlug,
+    slug: meta.slug || slugifyPackageName(row.name),
     name: row.name,
-    image: resolvedImage,
+    image: row.image || '/assets/pkg-mahabaleshwar.jpg',
     pickupLocation: meta.pickupLocation || row.city || 'Pune',
     destination: meta.destination || '',
     durationDays: meta.durationDays ?? null,
@@ -271,38 +173,8 @@ function formatPackageRow(row) {
   };
 }
 
-async function ensureInitialPackagesSeeded() {
-  const count = await prisma.localVehicle.count({
-    where: { category: 'PACKAGE' },
-  });
-  if (count > 0) return;
-
-  for (let i = 0; i < DEFAULT_INITIAL_PACKAGES.length; i++) {
-    const pkg = DEFAULT_INITIAL_PACKAGES[i];
-    await prisma.localVehicle.create({
-      data: {
-        name: pkg.name,
-        city: pkg.pickupLocation,
-        category: 'PACKAGE',
-        image: pkg.image,
-        description: serializePackageMeta(pkg),
-        seatingCapacity: 4,
-        durationHours: 24,
-        baseFare: 0,
-        extraHourCharge: 0,
-        parkingEnabled: false,
-        parkingAmount: 0,
-        status: 'AVAILABLE',
-        isActive: pkg.isPublished,
-        displayOrder: i + 1,
-      },
-    });
-  }
-}
-
 const listPublicPackages = async (req, res, next) => {
   try {
-    await ensureInitialPackagesSeeded();
     const rows = await prisma.localVehicle.findMany({
       where: { category: 'PACKAGE', isActive: true },
       orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }],
@@ -321,7 +193,6 @@ const getPublicPackageBySlug = async (req, res, next) => {
       return next(new AppError('Package slug is required.', 400));
     }
 
-    await ensureInitialPackagesSeeded();
     const rows = await prisma.localVehicle.findMany({
       where: { category: 'PACKAGE', isActive: true },
     });
@@ -341,7 +212,6 @@ const getPublicPackageBySlug = async (req, res, next) => {
 
 const listAdminPackages = async (req, res, next) => {
   try {
-    await ensureInitialPackagesSeeded();
     const rows = await prisma.localVehicle.findMany({
       where: { category: 'PACKAGE' },
       orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }],

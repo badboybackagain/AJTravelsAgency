@@ -62,9 +62,19 @@
     <meta property="twitter:description" content="AJ Travels is a trusted vehicle rental service based in Pune offering chauffeur-driven car rentals, intercity cabs, airport transfers, and Tempo Travellers across Maharashtra." />
     <meta property="twitter:image" content="https://www.ajtravelspune.com/assets/pune-to-mumbai-premium-travel-banner.webp" />
 
-    <!-- Preload Critical Above-The-Fold Assets Responsively -->
-    <link rel="preload" as="image" href="/assets/hero-luxury-cars-mobile.webp" media="(max-width: 768px)" type="image/webp" fetchpriority="high" />
-    <link rel="preload" as="image" href="/assets/hero-luxury-cars.webp" media="(min-width: 769px)" type="image/webp" fetchpriority="high" />
+    <!-- The same HTML shell can serve deep links. Start the home hero before React loads. -->
+    <script>
+      if (location.pathname === '/') {
+        for (const [href, media] of [
+          ['/assets/hero-luxury-cars-mobile.webp', '(max-width: 768px)'],
+          ['/assets/hero-luxury-cars.webp', '(min-width: 769px)'],
+        ]) {
+          const link = document.createElement('link');
+          Object.assign(link, { rel: 'preload', as: 'image', type: 'image/webp', fetchPriority: 'high', href, media });
+          document.head.appendChild(link);
+        }
+      }
+    </script>
 
     <!-- Fonts (Non-Blocking Async Load) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
