@@ -35,7 +35,7 @@ function formatDurationLabel(days, nights, fallbackDuration = '') {
     }
     return dayStr;
   }
-  return fallbackDuration || '1 Day';
+  return fallbackDuration;
 }
 
 function normalizeFacilities(raw) {
@@ -137,7 +137,7 @@ function serializePackageMeta(body) {
 
   return JSON.stringify({
     slug: (body.slug || slugifyPackageName(body.name)).trim(),
-    pickupLocation: (body.pickupLocation || 'Pune').trim(),
+    pickupLocation: (body.pickupLocation || '').trim(),
     destination: (body.destination || '').trim(),
     durationDays,
     durationNights,
@@ -183,8 +183,8 @@ function formatPackageRow(row) {
     id: row.id,
     slug: meta.slug || slugifyPackageName(row.name),
     name: row.name,
-    image: row.image || '/assets/pkg-mahabaleshwar.jpg',
-    pickupLocation: meta.pickupLocation || row.city || 'Pune',
+    image: row.image || '',
+    pickupLocation: meta.pickupLocation || row.city || '',
     destination: meta.destination || '',
     durationDays: meta.durationDays ?? null,
     durationNights: meta.durationNights ?? null,
@@ -287,9 +287,9 @@ const createPackage = async (req, res, next) => {
     const created = await packageTable(req).create({
       data: {
         name: name.trim(),
-        city: (pickupLocation || 'Pune').trim(),
+        city: (pickupLocation || '').trim(),
         category: 'PACKAGE',
-        image: (image || '/assets/pkg-mahabaleshwar.jpg').trim(),
+        image: (image || '').trim(),
         description: serializePackageMeta({ ...req.body, pricingType: resolvedPricingType }),
         seatingCapacity: 4,
         durationHours: 24,
@@ -362,8 +362,8 @@ const updatePackage = async (req, res, next) => {
       where: { id },
       data: {
         name: merged.name.trim(),
-        city: (merged.pickupLocation || 'Pune').trim(),
-        image: (merged.image || '/assets/pkg-mahabaleshwar.jpg').trim(),
+        city: (merged.pickupLocation || '').trim(),
+        image: (merged.image || '').trim(),
         description: serializePackageMeta({ ...merged, pricingType: resolvedPricingType }),
         baseFare: numericPrice,
         isActive: merged.isPublished !== undefined ? Boolean(merged.isPublished) : existing.isActive,

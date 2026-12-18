@@ -127,9 +127,9 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
       setFormData({
         name: editingPackage.name || '',
         image: editingPackage.image || '',
-        pickupLocation: editingPackage.pickupLocation || 'Pune',
+        pickupLocation: editingPackage.pickupLocation || '',
         destination: editingPackage.destination || '',
-        durationDays: editingPackage.durationDays || 1,
+        durationDays: editingPackage.durationDays ?? '',
         durationNights: editingPackage.durationNights ?? 0,
         availableVehicles: Array.isArray(editingPackage.availableVehicles)
           ? editingPackage.availableVehicles
@@ -604,7 +604,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                   borderRadius: '10px',
                 }}
               >
-                {VEHICLE_CHOICES.map((veh) => {
+                {[...new Set([...VEHICLE_CHOICES, ...(editingPackage?.availableVehicles || [])])].map((veh) => {
                   const selected = formData.availableVehicles.includes(veh);
                   return (
                     <button

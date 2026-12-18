@@ -1,40 +1,19 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  Clock,
-  MapPin,
-  Car,
-  Send,
-  Loader2,
-  Sparkles,
-  ArrowRight,
-  CheckCircle2,
-  AlertCircle,
-  Navigation,
-} from 'lucide-react';
+import { Loader2, Sparkles } from 'lucide-react';
+import { PackageCard } from '../components/PackageCard';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { EnquiryModal } from '../components/EnquiryModal';
 import { MobileStickyBar } from '../components/MobileStickyBar';
 import { usePageSeo } from '../hooks/usePageSeo';
 import { packageApi } from '../services/api';
-import { resolveMediaUrl } from '../utils/mediaUtils';
-
-const FACILITY_LABELS = {
-  food: 'Food / Meals',
-  hotelStay: 'Hotel Stay',
-  sightseeing: 'Sightseeing',
-  fuel: 'Fuel',
-  toll: 'Toll Charges',
-  parking: 'Parking Charges',
-  driverFood: 'Driver Food',
-};
 
 export function PackagesPage() {
   usePageSeo(
     'packages',
     'Tour & Travel Packages from Pune | AJ Travels',
-    'Explore curated pilgrimage, hill station, and weekend tour packages from Pune including Ashtavinayak Darshan, Shirdi & Shani Shingnapur, and Mahabaleshwar.',
+    'Explore curated pilgrimage, hill station, and weekend tour packages from Pune with vehicle options, pricing and trip details.',
     'https://www.ajtravelspune.com/packages/'
   );
 
@@ -46,22 +25,29 @@ export function PackagesPage() {
 
   useEffect(() => {
     let mounted = true;
-    packageApi
-      .getPublic()
-      .then((res) => {
+    let loading = false;
+    const load = async (background = false) => {
+      if (loading) return;
+      loading = true;
+      try {
+        const { data } = await packageApi.getPublic();
         if (!mounted) return;
-        if (res.data?.success !== true || !Array.isArray(res.data.data)) {
-          setStatus('error');
-          return;
-        }
-        setPackages(res.data.data);
+        if (!data?.success || !Array.isArray(data.data)) throw new Error('Invalid package response');
+        setPackages(data.data);
         setStatus('ready');
-      })
-      .catch(() => {
-        if (mounted) setStatus('error');
-      });
+      } catch {
+        // Keep the last successful list during a temporary refresh failure.
+        if (mounted && !background) setStatus('error');
+      } finally {
+        loading = false;
+      }
+    };
+    const refresh = () => load(true);
+    load();
+    window.addEventListener('focus', refresh);
     return () => {
       mounted = false;
+      window.removeEventListener('focus', refresh);
     };
   }, [attempt]);
 
@@ -129,121 +115,9 @@ export function PackagesPage() {
             </div>
           ) : (
             <div className="packages-grid">
-              {packages.map((pkg) => {
-                const fare = pkg.distanceFare;
-                const facs = pkg.facilities || {};
-                const includedItems = [];
-                const extraItems = [];
-
-                Object.entries(FACILITY_LABELS).forEach(([key, label]) => {
-                  const f = facs[key];
-                  if (!f || f.status === 'NOT_APPLICABLE') return;
-                  const text = f.details ? `${label} (${f.details})` : label;
-                  if (f.status === 'INCLUDED') includedItems.push(text);
-                  if (f.status === 'EXTRA') extraItems.push(f.amount ? `${text}: ${f.amount}` : text);
-                });
-
-                (pkg.customFacilities || []).forEach((cf) => {
-                  if (!cf?.name) return;
-                  const text = cf.details ? `${cf.name} (${cf.details})` : cf.name;
-                  if (cf.status === 'EXTRA') extraItems.push(cf.amount ? text + ': ' + cf.amount : text);
-                  else includedItems.push(text);
-                });
-
-                const vehiclesText = Array.isArray(pkg.availableVehicles)
-                  ? pkg.availableVehicles.join(', ')
-                  : pkg.availableVehicles || '';
-
-                return (
-                  <article key={pkg.id} className="pkg-card">
-                    <div className="pkg-card-media">
-                      <img
-                        src={resolveMediaUrl(pkg.image || '/assets/pkg-mahabaleshwar.jpg')}
-                        alt={pkg.name}
-                        loading="lazy"
-                        className="pkg-card-img"
-                      />
-                      <div className="pkg-card-media-overlay" />
-                      <span className="pkg-duration-badge">
-                        <Clock size={13} />
-                        <span>{pkg.duration}</span>
-                      </span>
-                    </div>
-
-                    <div className="pkg-card-body">
-                      <h2 className="pkg-card-title">{pkg.name}</h2>
-
-                      <div className="pkg-meta-item">
-                        <MapPin size={15} />
-                        <span>
-                          From {pkg.pickupLocation}
-                          {pkg.destination && pkg.destination !== pkg.name && <> → {pkg.destination}</>}
-                          {fare && <> · {fare.tripType}</>}
-                        </span>
-                      </div>
-                      {vehiclesText && <div className="pkg-meta-item"><Car size={15} /><span>{vehiclesText}</span></div>}
-                      {pkg.description && <p>{pkg.description}</p>}
-                      {pkg.placesCovered?.length > 0 && (
-                        <div className="pkg-meta-item"><Navigation size={15} /><span>{pkg.placesCovered.join(' · ')}</span></div>
-                      )}
-                      {pkg.itinerary?.map((day, index) => (
-                        <p key={index}><strong>Day {day.day || index + 1} {day.title}</strong> {day.description}</p>
-                      ))}
-                      {pkg.kmCovered && <p><strong>KM covered</strong> {pkg.kmCovered}</p>}
-                      {pkg.extraKmCharge && <p><strong>Extra km</strong> {pkg.extraKmCharge}</p>}
-                      {includedItems.length > 0 && (
-                        <div className="pkg-meta-item"><CheckCircle2 size={15} color="#059669" />
-                          <span><strong>Included:</strong> {includedItems.join(', ')}</span>
-                        </div>
-                      )}
-                      {pkg.additionalConditions && <p className="pkg-conditions">{pkg.additionalConditions}</p>}
-
-                      <div className="pkg-card-footer">
-                        {fare && (
-                          <>
-                            <div className="pkg-row">
-                              <span>{fare.km} km × ₹{fare.rate}/km</span>
-                              <strong>₹{fare.base.toLocaleString('en-IN')}</strong>
-                            </div>
-                            {fare.permit != null && (
-                              <div className="pkg-row">
-                                <span>RTO Permit ({pkg.duration})</span>
-                                <strong>₹{fare.permit.toLocaleString('en-IN')}</strong>
-                              </div>
-                            )}
-                            {fare.charges.map((charge, i) => (
-                              <div key={i} className="pkg-row">
-                                <span>{charge.name}</span><strong>₹{charge.amount.toLocaleString('en-IN')}</strong>
-                              </div>
-                            ))}
-                          </>
-                        )}
-                        <div className="pkg-row pkg-total">
-                          <span>{fare ? 'Estimated Total' : pkg.pricingType === 'STARTING_FROM' ? 'Starting from' : 'Package fare'}</span>
-                          <strong className="pkg-price-value">
-                            {pkg.priceOnRequest ? 'Price on Request' : '₹' + Number(pkg.packagePrice).toLocaleString('en-IN')}
-                          </strong>
-                        </div>
-                        {extraItems.length > 0 && (
-                          <div className="pkg-row">
-                            <span className="pkg-meta-item"><AlertCircle size={14} color="#D97706" />{extraItems.join(', ')}</span>
-                            <strong>Extra</strong>
-                          </div>
-                        )}
-                        <button
-                          type="button"
-                          onClick={() => openEnquiry(pkg)}
-                          className="pkg-enquire-btn"
-                        >
-                          <Send size={15} />
-                          <span>Enquire Now</span>
-                          <ArrowRight size={14} className="pkg-btn-arrow" />
-                        </button>
-                      </div>
-                    </div>
-                  </article>
-                );
-              })}
+              {packages.map(pkg => (
+                <PackageCard key={pkg.id} pkg={pkg} onEnquire={openEnquiry} />
+              ))}
               <p className="pkg-fare-note">Prices are per vehicle. Final fare depends on vehicle selection, travel dates and package inclusions.</p>
             </div>
           )}
@@ -353,14 +227,19 @@ export function PackagesPage() {
         .packages-grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 1.25rem;
-          align-items: start;
+          column-gap: 1.25rem;
         }
 
         .pkg-fare-note { grid-column: 1 / -1; margin: 0; font-size: .84rem; color: #475569; }
 
         .pkg-card {
           overflow-wrap: anywhere;
+          min-width: 0;
+          margin-bottom: 1.25rem;
+          --card-pad: 1rem;
+          color: #475569;
+          font-size: .875rem;
+          line-height: 1.45;
           background-color: #FFFFFF;
           border-radius: 18px;
           border: 1px solid #E2E8F0;
@@ -369,6 +248,16 @@ export function PackagesPage() {
           flex-direction: column;
           box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
           transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        /* Share the content, fare details and action tracks across each row. */
+        @supports (grid-template-rows: subgrid) {
+          .pkg-card {
+            display: grid;
+            grid-row: span 3;
+            grid-template-rows: subgrid;
+            grid-template-columns: minmax(0, 1fr);
+          }
         }
 
         .pkg-card:hover {
@@ -405,6 +294,7 @@ export function PackagesPage() {
         .pkg-duration-badge {
           position: absolute;
           bottom: 0.85rem;
+          max-width: calc(100% - 1.8rem);
           left: 0.9rem;
           padding: 0.25rem 0.6rem;
           border-radius: 999px;
@@ -418,18 +308,20 @@ export function PackagesPage() {
           border: 1px solid rgba(255, 255, 255, 0.16);
         }
 
-        .pkg-card-body {
+        .pkg-card-body, .pkg-card-details {
           display: grid;
-          grid-template-columns: minmax(0, 1fr);
-          padding: 1rem;
-          gap: .45rem;
-          color: #475569;
-          font-size: .875rem;
-          line-height: 1.45;
+          align-content: start;
+          gap: .4rem;
+          padding: var(--card-pad);
         }
-
-        .pkg-card-body p { margin: 0; font: inherit; white-space: pre-line; }
-        .pkg-card-body .pkg-conditions { font-size: .82rem; color: #475569; }
+        .pkg-card-details {
+          margin: 0 var(--card-pad);
+          padding: .6rem 0;
+          border-top: 1px solid #E2E8F0;
+        }
+        .pkg-card-details:empty { border: 0; padding: 0; }
+        .pkg-card p { margin: 0; font: inherit; white-space: pre-line; }
+        .pkg-card .pkg-conditions { font-size: .82rem; }
         .pkg-card-title {
           margin: 0;
           font-size: 1.1rem;
@@ -449,8 +341,8 @@ export function PackagesPage() {
         .pkg-card-footer {
           display: grid;
           gap: .35rem;
-          padding-top: .6rem;
-          margin-top: .15rem;
+          margin: auto var(--card-pad) 0;
+          padding: .6rem 0 var(--card-pad);
           border-top: 1px solid #E2E8F0;
         }
         .pkg-row {
@@ -516,14 +408,13 @@ export function PackagesPage() {
             padding: 2rem 0 6.5rem;
           }
           .packages-grid {
-            grid-template-columns: 1fr;
-            gap: 1.25rem;
+            grid-template-columns: minmax(0, 1fr);
           }
           .pkg-card-media {
             height: 165px;
           }
-          .pkg-card-body {
-            padding: .875rem;
+          .pkg-card {
+            --card-pad: .875rem;
           }
         }
       `}</style>
