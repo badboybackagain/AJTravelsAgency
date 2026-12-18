@@ -7,7 +7,7 @@ const where = { service: 'ADMIN_MAGIC_LOGIN' };
 const { ownerId, isActiveOwner } = require('../config/adminOwner');
 const keyHex = process.env.MAGIC_LINK_KEY;
 const key = /^[a-f\d]{64}$/i.test(keyHex || '') ? Buffer.from(keyHex, 'hex') : null;
-const configured = Boolean(ownerId && key);
+const configured = Boolean(key && process.env.MAGIC_LINK_OWNER_ID?.trim() === ownerId);
 
 async function activeOwner() {
   if (!configured) return null;

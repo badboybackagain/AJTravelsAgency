@@ -38,6 +38,10 @@ const seoHydrate = require('./middleware/seoHydrate');
 
 const app = express();
 
+// Vercel overwrites X-Forwarded-For at ingress. Trust only its nearest hop.
+// Direct Node servers keep Express's default (no trusted proxies).
+if (process.env.VERCEL === '1') app.set('trust proxy', 1);
+
 // ============================================================
 // STATIC FILES (Uploads)
 // ============================================================

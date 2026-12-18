@@ -10,11 +10,21 @@ const bcrypt = require('bcryptjs');
 const random = () => randomBytes(32).toString('hex');
 process.env.JWT_SECRET = random();
 process.env.MAGIC_LINK_KEY = random();
-process.env.MAGIC_LINK_OWNER_ID = 'test-owner';
-process.env.ADMIN_DEFAULT_EMAIL = 'owner@example.test';
+const ownerId = 'cmx31fioq0000bom8tv04q1ak';
+process.env.MAGIC_LINK_OWNER_ID = ownerId;
+process.env.ADMIN_DEFAULT_EMAIL = 'legacy@example.test';
+const proxyTest = process.argv.includes('--vercel');
+if (proxyTest) {
+  process.env.VERCEL = '1';
+  process.env.NODE_ENV = 'production';
+  process.env.DATABASE_URL = 'postgresql://localhost:1/isolated';
+  delete process.env.MAGIC_LINK_OWNER_ID;
+  delete process.env.MAGIC_LINK_KEY;
+  require('dotenv').config = () => ({ parsed: {} });
+}
 const password = random();
 const owner = {
-  id: 'test-owner', email: 'owner@example.test', isActive: true, role: 'ADMIN',
+  id: ownerId, email: 'admin@ajtravelspune.com', isActive: true, role: 'ADMIN',
   passwordHash: bcrypt.hashSync(password, 4),
 };
 const legacy = { ...owner, id: 'old-admin', email: 'legacy@example.test' };
@@ -45,16 +55,45 @@ const db = {
 };
 require.cache[require.resolve('../src/utils/prisma')] = { loaded: true, exports: db };
 
-const app = express();
-app.use('/api/auth/magic', require('../src/middleware/magicLoginPrivacy'));
-app.use(express.json());
-app.use('/api/auth', require('../src/routes/authRoutes'));
-app.use('/api/packages', require('../src/routes/packageRoutes'));
-app.use('/api', (req, res) => res.json({ success: true, data: [], stats: {} }));
-app.use(require('../src/middleware/errorHandler').errorHandler);
-const dist = path.resolve(__dirname, '../../travel-agency/dist');
-app.use(express.static(dist));
-app.get('/admin/', (req, res) => res.sendFile(path.join(dist, 'index.html')));
+const app = proxyTest ? require('../src/app') : express();
+if (!proxyTest) {
+  app.use('/api/auth/magic', require('../src/middleware/magicLoginPrivacy'));
+  app.use(express.json());
+  app.use('/api/auth', require('../src/routes/authRoutes'));
+  app.use('/api/packages', require('../src/routes/packageRoutes'));
+  app.use('/api', (req, res) => res.json({ success: true, data: [], stats: {} }));
+  app.use(require('../src/middleware/errorHandler').errorHandler);
+  const dist = path.resolve(__dirname, '../../travel-agency/dist');
+  app.use(express.static(dist));
+  app.get('/admin/', (req, res) => res.sendFile(path.join(dist, 'index.html')));
+}
+
+async function proxyTests(origin) {
+  assert.equal(app.get('trust proxy'), 1);
+  const post = (path, body, ip) => fetch(origin + '/api/auth/' + path, {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Forwarded-For': ip },
+    body: JSON.stringify(body),
+  });
+  const login = (ip, value = password) => post('login', { email: owner.email, password: value }, ip);
+  const ip = '192.0.2.10';
+  const response = await login(ip);
+  assert.equal(response.status, 200);
+  const { token } = (await response.json()).data;
+  const headers = { Authorization: 'Bearer ' + token, 'X-Forwarded-For': ip };
+  assert.equal((await fetch(origin + '/api/packages/admin', { headers })).status, 200);
+  const status = await fetch(origin + '/api/auth/magic/status', { headers });
+  assert.deepEqual((await status.json()).data, { configured: false });
+  for (let i = 0; i < 10; i++) {
+    const chain = '198.51.100.' + (i + 1) + ', ' + ip;
+    assert.equal((await login(chain, 'wrong-password')).status, 401);
+    assert.equal((await post('magic/redeem', { secret: 'invalid' }, chain)).status, 401);
+  }
+  assert.equal((await login(ip)).status, 429);
+  assert.equal((await post('magic/redeem', { secret: 'invalid' }, ip)).status, 429);
+  assert.equal((await login('192.0.2.11')).status, 200);
+  assert.equal((await post('magic/redeem', { secret: 'invalid' }, '192.0.2.11')).status, 401);
+  console.log('PASS Vercel proxy, independent client limits, spoofed prefix, password access with magic disabled');
+}
 
 async function apiTests(origin) {
   const call = (route, token, body = {}) => fetch(origin + '/api/auth/' + route, {
@@ -236,7 +275,8 @@ async function browserTests(origin) {
   await once(server, 'listening');
   const origin = 'http://127.0.0.1:' + server.address().port;
   try {
-    if (process.argv.includes('--browser')) await browserTests(origin);
+    if (proxyTest) await proxyTests(origin);
+    else if (process.argv.includes('--browser')) await browserTests(origin);
     else await apiTests(origin);
   } finally { server.close(); server.closeAllConnections(); }
 })().catch(err => {

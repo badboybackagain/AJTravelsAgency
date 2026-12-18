@@ -1,11 +1,11 @@
-// Both identifiers must match the same active account. Password login does not
-// depend on the optional magic-link encryption key.
-const ownerId = process.env.MAGIC_LINK_OWNER_ID?.trim();
-const ownerEmail = process.env.ADMIN_DEFAULT_EMAIL?.trim().toLowerCase();
+// AJ Travels has one authorized account. A stale seed email or a magic-link
+// configuration change must never transfer administrative rights.
+const ownerId = 'cmx31fioq0000bom8tv04q1ak';
+const ownerEmail = 'admin@ajtravelspune.com';
 
 function isActiveOwner(user) {
-  return Boolean(ownerId && ownerEmail && user?.isActive && user.role === 'ADMIN' &&
-    user.id === ownerId && user.email.toLowerCase() === ownerEmail);
+  return Boolean(user?.isActive && user.role === 'ADMIN' &&
+    user.id === ownerId && user.email?.toLowerCase() === ownerEmail);
 }
 
 module.exports = { ownerId, isActiveOwner };
