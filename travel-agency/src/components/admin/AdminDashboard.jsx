@@ -21,6 +21,7 @@ import {
   FileText,
 } from 'lucide-react';
 import { adminDashboardApi, adminFareConfigApi, bookingApi, routeApi, vehicleApi, enquiryApi, adminBlogApi } from '../../services/api';
+import { MagicLoginLink } from './MagicLoginLink';
 import './admin.css';
 
 const AdminFares = React.lazy(() => import('./AdminFares').then(m => ({ default: m.AdminFares })));
@@ -537,6 +538,8 @@ export const AdminDashboard = ({ onLogout }) => {
                 </div>
 
               </div>
+
+              <MagicLoginLink />
 
               {/* Recent Fares Table */}
               <div className="admin-card">

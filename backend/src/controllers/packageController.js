@@ -64,8 +64,42 @@ function normalizeVehiclesArray(val) {
   return [];
 }
 
+// Full-trip pricing belongs only to this package, independent of route excess-km rates.
+function calculateEstimate(body) {
+  if (body.pricingType !== 'DISTANCE') return;
+  const fare = body.distanceFare || {};
+  const vehicles = normalizeVehiclesArray(body.availableVehicles);
+  if (vehicles.length !== 1 || !['Round Trip', 'One Way'].includes(fare.tripType)) {
+    throw new AppError('Select one vehicle and a trip type for distance pricing.', 400);
+  }
+  function number(value, minimum) {
+    const n = Number(value);
+    if (!['string', 'number'].includes(typeof value) || !/^\d+(\.\d{1,2})?$/.test(String(value)) ||
+        n < minimum || n > 10000000) throw new AppError('Invalid distance or charge amount.', 400);
+    return n;
+  }
+  const km = number(fare.km, 0.01);
+  const rate = number(fare.rate, 0.01);
+  const permit = fare.permit == null || fare.permit === '' ? null : number(fare.permit, 0);
+  const charges = fare.charges ?? [];
+  if (!Array.isArray(charges) || charges.length > 30) throw new AppError('Invalid custom charges.', 400);
+  const extras = charges.map(item => {
+    if (typeof item?.name !== 'string' || !item.name.trim() || item.name.length > 100)
+      throw new AppError('Enter a custom charge name.', 400);
+    return { name: item.name.trim(), amount: number(item.amount, 0) };
+  });
+  const base = Math.round(Math.round(km * 100) * Math.round(rate * 100) / 100);
+  const total = extras.reduce((sum, item) => sum + Math.round(item.amount * 100),
+    base + Math.round(permit * 100));
+  if (!Number.isSafeInteger(total) || !base) throw new AppError('Invalid fare total.', 400);
+  body.distanceFare = { tripType: fare.tripType, km, rate, permit, charges: extras, base: base / 100 };
+  body.packagePrice = total / 100;
+  body.kmCovered = '';
+  body.extraKmCharge = '';
+}
+
 function serializePackageMeta(body) {
-  const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(body.pricingType)
+  const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST', 'DISTANCE'].includes(body.pricingType)
     ? body.pricingType
     : body.priceOnRequest
       ? 'ON_REQUEST'
@@ -112,7 +146,8 @@ function serializePackageMeta(body) {
     pricingType,
     priceOnRequest,
     packagePrice: priceOnRequest ? 0 : Math.max(0, parseFloat(body.packagePrice) || 0),
-    priceConfirmedByOwner: true,
+    priceConfirmedByOwner: pricingType !== 'DISTANCE',
+    ...(pricingType === 'DISTANCE' && { distanceFare: body.distanceFare }),
     kmCovered: (body.kmCovered ?? '').toString().trim(),
     extraKmCharge: (body.extraKmCharge ?? '').toString().trim(),
     facilities: normalizeFacilities(body.facilities),
@@ -134,7 +169,7 @@ function formatPackageRow(row) {
     }
   }
 
-  const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(meta.pricingType)
+  const pricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST', 'DISTANCE'].includes(meta.pricingType)
     ? meta.pricingType
     : meta.priceOnRequest === false && row.baseFare > 0
       ? 'FIXED'
@@ -158,6 +193,7 @@ function formatPackageRow(row) {
     pricingType,
     priceOnRequest,
     packagePrice,
+    ...(pricingType === 'DISTANCE' && { distanceFare: meta.distanceFare }),
     kmCovered: meta.kmCovered ?? '',
     extraKmCharge: meta.extraKmCharge ?? '',
     facilities: normalizeFacilities(meta.facilities),
@@ -173,9 +209,12 @@ function formatPackageRow(row) {
   };
 }
 
+// Allow the local preview server to supply its own storage without replacing Prisma globally.
+const packageTable = req => req.app?.locals?.packageTable ?? prisma.localVehicle;
+
 const listPublicPackages = async (req, res, next) => {
   try {
-    const rows = await prisma.localVehicle.findMany({
+    const rows = await packageTable(req).findMany({
       where: { category: 'PACKAGE', isActive: true },
       orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }],
     });
@@ -193,7 +232,7 @@ const getPublicPackageBySlug = async (req, res, next) => {
       return next(new AppError('Package slug is required.', 400));
     }
 
-    const rows = await prisma.localVehicle.findMany({
+    const rows = await packageTable(req).findMany({
       where: { category: 'PACKAGE', isActive: true },
     });
 
@@ -212,7 +251,7 @@ const getPublicPackageBySlug = async (req, res, next) => {
 
 const listAdminPackages = async (req, res, next) => {
   try {
-    const rows = await prisma.localVehicle.findMany({
+    const rows = await packageTable(req).findMany({
       where: { category: 'PACKAGE' },
       orderBy: [{ displayOrder: 'asc' }, { createdAt: 'asc' }],
     });
@@ -225,6 +264,7 @@ const listAdminPackages = async (req, res, next) => {
 
 const createPackage = async (req, res, next) => {
   try {
+    calculateEstimate(req.body);
     const { name, image, pickupLocation, destination, pricingType, priceOnRequest, packagePrice, isPublished } = req.body;
     if (!name || !name.trim()) {
       return next(new AppError('Package name is required.', 400));
@@ -233,7 +273,7 @@ const createPackage = async (req, res, next) => {
       return next(new AppError('Destination is required.', 400));
     }
 
-    const resolvedPricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(pricingType)
+    const resolvedPricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST', 'DISTANCE'].includes(pricingType)
       ? pricingType
       : priceOnRequest
         ? 'ON_REQUEST'
@@ -244,7 +284,7 @@ const createPackage = async (req, res, next) => {
       return next(new AppError('Please enter a valid package amount or select Price on Request.', 400));
     }
 
-    const created = await prisma.localVehicle.create({
+    const created = await packageTable(req).create({
       data: {
         name: name.trim(),
         city: (pickupLocation || 'Pune').trim(),
@@ -275,7 +315,7 @@ const createPackage = async (req, res, next) => {
 const updatePackage = async (req, res, next) => {
   try {
     const { id } = req.params;
-    const existing = await prisma.localVehicle.findUnique({ where: { id } });
+    const existing = await packageTable(req).findUnique({ where: { id } });
     if (!existing || existing.category !== 'PACKAGE') {
       return next(new AppError('Package not found.', 404));
     }
@@ -285,7 +325,7 @@ const updatePackage = async (req, res, next) => {
       Object.keys(req.body).length === 1 &&
       req.body.isPublished !== undefined
     ) {
-      const updatedToggle = await prisma.localVehicle.update({
+      const updatedToggle = await packageTable(req).update({
         where: { id },
         data: { isActive: Boolean(req.body.isPublished) },
       });
@@ -298,6 +338,7 @@ const updatePackage = async (req, res, next) => {
 
     const current = formatPackageRow(existing);
     const merged = { ...current, ...req.body };
+    calculateEstimate(merged);
 
     if (!merged.name || !merged.name.trim()) {
       return next(new AppError('Package name is required.', 400));
@@ -306,7 +347,7 @@ const updatePackage = async (req, res, next) => {
       return next(new AppError('Destination is required.', 400));
     }
 
-    const resolvedPricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST'].includes(merged.pricingType)
+    const resolvedPricingType = ['FIXED', 'STARTING_FROM', 'ON_REQUEST', 'DISTANCE'].includes(merged.pricingType)
       ? merged.pricingType
       : merged.priceOnRequest
         ? 'ON_REQUEST'
@@ -317,7 +358,7 @@ const updatePackage = async (req, res, next) => {
       return next(new AppError('Please enter a valid package amount or select Price on Request.', 400));
     }
 
-    const updated = await prisma.localVehicle.update({
+    const updated = await packageTable(req).update({
       where: { id },
       data: {
         name: merged.name.trim(),
@@ -342,12 +383,12 @@ const updatePackage = async (req, res, next) => {
 const deletePackage = async (req, res, next) => {
   try {
     const { id } = req.params;
-    const existing = await prisma.localVehicle.findUnique({ where: { id } });
+    const existing = await packageTable(req).findUnique({ where: { id } });
     if (!existing || existing.category !== 'PACKAGE') {
       return next(new AppError('Package not found.', 404));
     }
 
-    await prisma.localVehicle.delete({ where: { id } });
+    await packageTable(req).delete({ where: { id } });
     res.json({
       success: true,
       message: `Package "${existing.name}" deleted successfully.`,

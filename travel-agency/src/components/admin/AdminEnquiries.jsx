@@ -289,7 +289,8 @@ export const AdminEnquiries = () => {
       pkgInfo = infoParts.join('\n');
     }
 
-    const defaultTripType = isPkgEnquiry ? 'OUTSTATION_RENTAL' : 'ONE_WAY';
+    const detailed = pkg?.pricingType === 'DISTANCE';
+    const defaultTripType = detailed ? (pkg.tripType === 'Round Trip' ? 'ROUND_TRIP' : 'ONE_WAY') : isPkgEnquiry ? 'OUTSTATION_RENTAL' : 'ONE_WAY';
 
     setIsQuickQuoteMode(false);
     setQuoteForm({
@@ -299,8 +300,8 @@ export const AdminEnquiries = () => {
       destination: enq.destination || '',
       pickupDate: parsedPickupDate,
       returnDate: parsedReturnDate,
-      vehicleType: detectedVeh.vehicleType,
-      customVehicleName: detectedVeh.customVehicleName,
+      vehicleType: detailed ? 'Other' : detectedVeh.vehicleType,
+      customVehicleName: detailed ? pkg.vehicle : detectedVeh.customVehicleName,
       tripType: defaultTripType,
       rentalType: 'WITH_DRIVER',
       pricingType: 'FIXED',
@@ -308,9 +309,14 @@ export const AdminEnquiries = () => {
       kmCovered: '',
       kmAllowanceType: 'TOTAL_TRIP',
       extraKmCharge: '',
-      additionalInfo: pkgInfo,
-      includeMidnightReturnPolicy: shouldDefaultMidnightReturn('FIXED', defaultTripType),
-      charges: {
+      additionalInfo: detailed ? '' : pkgInfo,
+      includeMidnightReturnPolicy: !detailed && shouldDefaultMidnightReturn('FIXED', defaultTripType),
+      charges: detailed ? {
+        toll: { status: 'NOT_APPLICABLE', amount: '' },
+        parking: { status: 'NOT_APPLICABLE', amount: '' },
+        driverFood: { status: pkg.driverFood === 'EXTRA' ? 'EXTRA_AS_ACTUALS' : pkg.driverFood, amount: '' },
+        fuel: { status: 'NOT_APPLICABLE', amount: '' },
+      } : {
         toll: { status: 'INCLUDED', amount: '' },
         parking: { status: 'EXTRA_AS_ACTUALS', amount: '' },
         driverFood: { status: 'INCLUDED', amount: '' },
@@ -2257,6 +2263,9 @@ export const AdminEnquiries = () => {
                     onChange={(e) => handleQuoteChargeChange('toll', 'status', e.target.value)}
                     style={{ width: '100%', padding: '0.45rem 0.55rem', borderRadius: '8px', border: '1px solid #CBD5E1', fontSize: '0.8rem', backgroundColor: '#FFFFFF', boxSizing: 'border-box' }}
                   >
+                    {!isQuickQuoteMode && selectedEnquiry?.packageDetails?.pricingType === 'DISTANCE' && (
+                      <option value="NOT_APPLICABLE">Unspecified</option>
+                    )}
                     {CHARGE_STATUS_OPTIONS.map((opt) => (
                       <option key={opt.value} value={opt.value}>{opt.label}</option>
                     ))}
@@ -2284,6 +2293,9 @@ export const AdminEnquiries = () => {
                     onChange={(e) => handleQuoteChargeChange('parking', 'status', e.target.value)}
                     style={{ width: '100%', padding: '0.45rem 0.55rem', borderRadius: '8px', border: '1px solid #CBD5E1', fontSize: '0.8rem', backgroundColor: '#FFFFFF', boxSizing: 'border-box' }}
                   >
+                    {!isQuickQuoteMode && selectedEnquiry?.packageDetails?.pricingType === 'DISTANCE' && (
+                      <option value="NOT_APPLICABLE">Unspecified</option>
+                    )}
                     {CHARGE_STATUS_OPTIONS.map((opt) => (
                       <option key={opt.value} value={opt.value}>{opt.label}</option>
                     ))}
@@ -2312,7 +2324,10 @@ export const AdminEnquiries = () => {
                       onChange={(e) => handleQuoteChargeChange('driverFood', 'status', e.target.value)}
                       style={{ width: '100%', padding: '0.45rem 0.55rem', borderRadius: '8px', border: '1px solid #CBD5E1', fontSize: '0.8rem', backgroundColor: '#FFFFFF', boxSizing: 'border-box' }}
                     >
-                      {CHARGE_STATUS_OPTIONS.map((opt) => (
+                      {!isQuickQuoteMode && selectedEnquiry?.packageDetails?.pricingType === 'DISTANCE' && (
+                      <option value="NOT_APPLICABLE">Unspecified</option>
+                    )}
+                    {CHARGE_STATUS_OPTIONS.map((opt) => (
                         <option key={opt.value} value={opt.value}>{opt.label}</option>
                       ))}
                     </select>
@@ -2340,6 +2355,9 @@ export const AdminEnquiries = () => {
                     onChange={(e) => handleQuoteChargeChange('fuel', 'status', e.target.value)}
                     style={{ width: '100%', padding: '0.45rem 0.55rem', borderRadius: '8px', border: '1px solid #CBD5E1', fontSize: '0.8rem', backgroundColor: '#FFFFFF', boxSizing: 'border-box' }}
                   >
+                    {!isQuickQuoteMode && selectedEnquiry?.packageDetails?.pricingType === 'DISTANCE' && (
+                      <option value="NOT_APPLICABLE">Unspecified</option>
+                    )}
                     {CHARGE_STATUS_OPTIONS.map((opt) => (
                       <option key={opt.value} value={opt.value}>{opt.label}</option>
                     ))}

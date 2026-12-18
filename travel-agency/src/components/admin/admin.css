@@ -369,6 +369,19 @@
 }
 
 
+.magic-login, .magic-login-actions, .magic-login h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+}
+.magic-login { justify-content: space-between; gap: 1rem; }
+.magic-login h3 { margin: 0; font-size: 1rem; color: #0f172a; }
+.magic-login p { margin: .35rem 0 0; font-size: .84rem; color: #475569; }
+.magic-login p[role="status"] { color: #1d4ed8; }
+.magic-login .magic-login-actions button { min-height: 42px; flex: 1 0 auto; }
+.magic-login button:disabled { opacity: .65; cursor: not-allowed; }
+
 .admin-page-header {
   display: flex;
   align-items: center;

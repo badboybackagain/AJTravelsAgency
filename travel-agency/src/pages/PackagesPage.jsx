@@ -8,13 +8,8 @@ import {
   Loader2,
   Sparkles,
   ArrowRight,
-  Utensils,
-  Hotel,
-  Camera,
   CheckCircle2,
   AlertCircle,
-  ChevronDown,
-  ChevronUp,
   Navigation,
 } from 'lucide-react';
 import { Header } from '../components/Header';
@@ -46,7 +41,6 @@ export function PackagesPage() {
   const [packages, setPackages] = useState([]);
   const [status, setStatus] = useState('loading');
   const [attempt, setAttempt] = useState(0);
-  const [expandedMap, setExpandedMap] = useState({});
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [selectedPackage, setSelectedPackage] = useState(null);
 
@@ -70,10 +64,6 @@ export function PackagesPage() {
       mounted = false;
     };
   }, [attempt]);
-
-  const toggleExpand = (id) => {
-    setExpandedMap((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
 
   const openEnquiry = (pkg = null) => {
     setSelectedPackage(pkg);
@@ -102,7 +92,7 @@ export function PackagesPage() {
               Pilgrimage &amp; Outstation <span className="text-gradient">Tour Packages</span>
             </h1>
             <p className="internal-hero-subtitle">
-              Private chauffeur-driven tour packages from Pune with clean AC vehicles, experienced drivers, and transparent custom quotes.
+              Private chauffeur-driven tour packages from Pune with clean vehicles, experienced drivers, and transparent custom quotes.
             </p>
           </div>
         </div>
@@ -140,6 +130,7 @@ export function PackagesPage() {
           ) : (
             <div className="packages-grid">
               {packages.map((pkg) => {
+                const fare = pkg.distanceFare;
                 const facs = pkg.facilities || {};
                 const includedItems = [];
                 const extraItems = [];
@@ -155,25 +146,13 @@ export function PackagesPage() {
                 (pkg.customFacilities || []).forEach((cf) => {
                   if (!cf?.name) return;
                   const text = cf.details ? `${cf.name} (${cf.details})` : cf.name;
-                  if (cf.status === 'EXTRA') extraItems.push(text);
+                  if (cf.status === 'EXTRA') extraItems.push(cf.amount ? text + ': ' + cf.amount : text);
                   else includedItems.push(text);
                 });
 
                 const vehiclesText = Array.isArray(pkg.availableVehicles)
                   ? pkg.availableVehicles.join(', ')
                   : pkg.availableVehicles || '';
-
-                const hasExpandableDetails =
-                  (Array.isArray(pkg.itinerary) && pkg.itinerary.length > 0) ||
-                  Boolean(pkg.additionalConditions);
-                const isExpanded = Boolean(expandedMap[pkg.id]);
-
-                const highlightChips = [
-                  { icon: Car, label: 'Private AC Cab', show: true },
-                  { icon: Utensils, label: facs.food?.status === 'INCLUDED' ? 'Meals Included' : 'Meals Available', show: facs.food?.status && facs.food.status !== 'NOT_APPLICABLE' },
-                  { icon: Hotel, label: facs.hotelStay?.status === 'INCLUDED' ? 'Stay Included' : 'Stay Available', show: facs.hotelStay?.status && facs.hotelStay.status !== 'NOT_APPLICABLE' },
-                  { icon: Camera, label: 'Sightseeing', show: facs.sightseeing?.status && facs.sightseeing.status !== 'NOT_APPLICABLE' },
-                ].filter((h) => h.show);
 
                 return (
                   <article key={pkg.id} className="pkg-card">
@@ -194,139 +173,63 @@ export function PackagesPage() {
                     <div className="pkg-card-body">
                       <h2 className="pkg-card-title">{pkg.name}</h2>
 
-                      <div className="pkg-meta-list">
-                        <div className="pkg-meta-item">
-                          <MapPin size={15} className="pkg-meta-icon" />
-                          <span>From {pkg.pickupLocation} → {pkg.destination}</span>
+                      <div className="pkg-meta-item">
+                        <MapPin size={15} />
+                        <span>
+                          From {pkg.pickupLocation}
+                          {pkg.destination && pkg.destination !== pkg.name && <> → {pkg.destination}</>}
+                          {fare && <> · {fare.tripType}</>}
+                        </span>
+                      </div>
+                      {vehiclesText && <div className="pkg-meta-item"><Car size={15} /><span>{vehiclesText}</span></div>}
+                      {pkg.description && <p>{pkg.description}</p>}
+                      {pkg.placesCovered?.length > 0 && (
+                        <div className="pkg-meta-item"><Navigation size={15} /><span>{pkg.placesCovered.join(' · ')}</span></div>
+                      )}
+                      {pkg.itinerary?.map((day, index) => (
+                        <p key={index}><strong>Day {day.day || index + 1} {day.title}</strong> {day.description}</p>
+                      ))}
+                      {pkg.kmCovered && <p><strong>KM covered</strong> {pkg.kmCovered}</p>}
+                      {pkg.extraKmCharge && <p><strong>Extra km</strong> {pkg.extraKmCharge}</p>}
+                      {includedItems.length > 0 && (
+                        <div className="pkg-meta-item"><CheckCircle2 size={15} color="#059669" />
+                          <span><strong>Included:</strong> {includedItems.join(', ')}</span>
                         </div>
-                        {vehiclesText && (
-                          <div className="pkg-meta-item">
-                            <Car size={15} className="pkg-meta-icon" />
-                            <span>{vehiclesText}</span>
+                      )}
+                      {pkg.additionalConditions && <p className="pkg-conditions">{pkg.additionalConditions}</p>}
+
+                      <div className="pkg-card-footer">
+                        {fare && (
+                          <>
+                            <div className="pkg-row">
+                              <span>{fare.km} km × ₹{fare.rate}/km</span>
+                              <strong>₹{fare.base.toLocaleString('en-IN')}</strong>
+                            </div>
+                            {fare.permit != null && (
+                              <div className="pkg-row">
+                                <span>RTO Permit ({pkg.duration})</span>
+                                <strong>₹{fare.permit.toLocaleString('en-IN')}</strong>
+                              </div>
+                            )}
+                            {fare.charges.map((charge, i) => (
+                              <div key={i} className="pkg-row">
+                                <span>{charge.name}</span><strong>₹{charge.amount.toLocaleString('en-IN')}</strong>
+                              </div>
+                            ))}
+                          </>
+                        )}
+                        <div className="pkg-row pkg-total">
+                          <span>{fare ? 'Estimated Total' : pkg.pricingType === 'STARTING_FROM' ? 'Starting from' : 'Package fare'}</span>
+                          <strong className="pkg-price-value">
+                            {pkg.priceOnRequest ? 'Price on Request' : '₹' + Number(pkg.packagePrice).toLocaleString('en-IN')}
+                          </strong>
+                        </div>
+                        {extraItems.length > 0 && (
+                          <div className="pkg-row">
+                            <span className="pkg-meta-item"><AlertCircle size={14} color="#D97706" />{extraItems.join(', ')}</span>
+                            <strong>Extra</strong>
                           </div>
                         )}
-                      </div>
-
-                      {/* Facility Highlight Pills */}
-                      <div className="pkg-card-highlights">
-                        {highlightChips.map((chip, idx) => {
-                          const Icon = chip.icon;
-                          return (
-                            <span key={idx} className="pkg-card-hl-pill">
-                              <Icon size={12} />
-                              <span>{chip.label}</span>
-                            </span>
-                          );
-                        })}
-                      </div>
-
-                      {pkg.description && (
-                        <p className="pkg-card-desc">{pkg.description}</p>
-                      )}
-
-                      {/* Places Covered */}
-                      {Array.isArray(pkg.placesCovered) && pkg.placesCovered.length > 0 && (
-                        <div className="pkg-places-section">
-                          <div className="pkg-mini-heading">
-                            <Navigation size={13} color="#0284C7" />
-                            <span>Places Covered</span>
-                          </div>
-                          <div className="pkg-places-chips">
-                            {pkg.placesCovered.map((place, i) => (
-                              <span key={i} className="pkg-place-chip">{place}</span>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-
-                      {/* Included & Extra Summary (only when configured) */}
-                      {(includedItems.length > 0 || extraItems.length > 0 || pkg.kmCovered) && (
-                        <div className="pkg-details-box">
-                          {pkg.kmCovered && (
-                            <div className="pkg-detail-line">
-                              <strong>KM Covered:</strong> {pkg.kmCovered}
-                              {pkg.extraKmCharge ? ` (Extra: ${pkg.extraKmCharge})` : ''}
-                            </div>
-                          )}
-                          {includedItems.length > 0 && (
-                            <div className="pkg-detail-line pkg-inc-line">
-                              <CheckCircle2 size={14} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
-                              <span><strong>Included:</strong> {includedItems.join(', ')}</span>
-                            </div>
-                          )}
-                          {extraItems.length > 0 && (
-                            <div className="pkg-detail-line pkg-exc-line">
-                              <AlertCircle size={14} color="#D97706" style={{ flexShrink: 0, marginTop: '2px' }} />
-                              <span><strong>Extra:</strong> {extraItems.join(', ')}</span>
-                            </div>
-                          )}
-                        </div>
-                      )}
-
-                      {/* Expandable Itinerary & Additional Conditions */}
-                      {hasExpandableDetails && (
-                        <div>
-                          <button
-                            type="button"
-                            onClick={() => toggleExpand(pkg.id)}
-                            className="pkg-more-toggle"
-                          >
-                            <span>{isExpanded ? 'Hide Details' : 'More Details (Itinerary & Terms)'}</span>
-                            {isExpanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
-                          </button>
-
-                          {isExpanded && (
-                            <div className="pkg-expanded-box">
-                              {Array.isArray(pkg.itinerary) && pkg.itinerary.length > 0 && (
-                                <div className="pkg-itinerary-list">
-                                  {pkg.itinerary.map((dayItem, idx) => (
-                                    <div key={idx} className="pkg-itinerary-row">
-                                      <span className="pkg-day-tag">Day {dayItem.day || idx + 1}</span>
-                                      <div>
-                                        {dayItem.title && <div className="pkg-day-title">{dayItem.title}</div>}
-                                        {dayItem.description && <div className="pkg-day-desc">{dayItem.description}</div>}
-                                      </div>
-                                    </div>
-                                  ))}
-                                </div>
-                              )}
-                              {pkg.additionalConditions && (
-                                <div className="pkg-conditions-note">
-                                  <strong>Conditions:</strong> {pkg.additionalConditions}
-                                </div>
-                              )}
-                            </div>
-                          )}
-                        </div>
-                      )}
-
-                      {/* Card Footer: Price + Single Enquire Now CTA */}
-                      <div className="pkg-card-footer">
-                        <div className="pkg-price-block">
-                          <div>
-                            <span className="pkg-price-label">
-                              {pkg.priceOnRequest
-                                ? 'Package Fare'
-                                : pkg.pricingType === 'STARTING_FROM'
-                                  ? 'Starting From'
-                                  : 'Fixed Package Price'}
-                            </span>
-                            {!pkg.priceOnRequest && (
-                              <span className="pkg-per-vehicle-tag">Per Vehicle</span>
-                            )}
-                          </div>
-                          {pkg.priceOnRequest ? (
-                            <span className="pkg-price-badge-request">Price on Request</span>
-                          ) : (
-                            <span className="pkg-price-value">
-                              ₹{Number(pkg.packagePrice || 0).toLocaleString('en-IN')}
-                            </span>
-                          )}
-                        </div>
-                        <p className="pkg-price-disclaimer">
-                          Final fare depends on vehicle selection, travel dates and package inclusions.
-                        </p>
-
                         <button
                           type="button"
                           onClick={() => openEnquiry(pkg)}
@@ -341,6 +244,7 @@ export function PackagesPage() {
                   </article>
                 );
               })}
+              <p className="pkg-fare-note">Prices are per vehicle. Final fare depends on vehicle selection, travel dates and package inclusions.</p>
             </div>
           )}
         </div>
@@ -432,7 +336,7 @@ export function PackagesPage() {
         }
 
         .packages-main-section {
-          padding: 3rem 0 5.5rem;
+          padding: 2rem 0 4rem;
           flex: 1;
         }
 
@@ -449,11 +353,14 @@ export function PackagesPage() {
         .packages-grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 1.75rem;
-          align-items: stretch;
+          gap: 1.25rem;
+          align-items: start;
         }
 
+        .pkg-fare-note { grid-column: 1 / -1; margin: 0; font-size: .84rem; color: #475569; }
+
         .pkg-card {
+          overflow-wrap: anywhere;
           background-color: #FFFFFF;
           border-radius: 18px;
           border: 1px solid #E2E8F0;
@@ -472,7 +379,7 @@ export function PackagesPage() {
 
         .pkg-card-media {
           position: relative;
-          height: 220px;
+          height: 180px;
           background-color: #E2E8F0;
           overflow: hidden;
         }
@@ -499,7 +406,7 @@ export function PackagesPage() {
           position: absolute;
           bottom: 0.85rem;
           left: 0.9rem;
-          padding: 0.35rem 0.78rem;
+          padding: 0.25rem 0.6rem;
           border-radius: 999px;
           font-size: 0.78rem;
           font-weight: 700;
@@ -512,244 +419,53 @@ export function PackagesPage() {
         }
 
         .pkg-card-body {
-          padding: 1.3rem 1.35rem 1.35rem;
-          display: flex;
-          flex-direction: column;
-          gap: 0.7rem;
-          flex: 1;
+          display: grid;
+          grid-template-columns: minmax(0, 1fr);
+          padding: 1rem;
+          gap: .45rem;
+          color: #475569;
+          font-size: .875rem;
+          line-height: 1.45;
         }
 
+        .pkg-card-body p { margin: 0; font: inherit; white-space: pre-line; }
+        .pkg-card-body .pkg-conditions { font-size: .82rem; color: #475569; }
         .pkg-card-title {
           margin: 0;
-          font-size: 1.22rem;
+          font-size: 1.1rem;
           font-weight: 800;
           color: #0F172A;
           line-height: 1.3;
         }
 
-        .pkg-meta-list {
-          display: flex;
-          flex-direction: column;
-          gap: 0.35rem;
-        }
-
         .pkg-meta-item {
           display: flex;
           align-items: flex-start;
-          gap: 0.45rem;
-          font-size: 0.86rem;
+          gap: .4rem;
           color: #334155;
-          line-height: 1.4;
           font-weight: 500;
         }
-
-        .pkg-meta-icon {
-          color: #0284C7;
-          flex-shrink: 0;
-          margin-top: 2px;
-        }
-
-        .pkg-card-highlights {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 0.4rem;
-        }
-
-        .pkg-card-hl-pill {
-          display: inline-flex;
-          align-items: center;
-          gap: 0.3rem;
-          padding: 0.24rem 0.55rem;
-          border-radius: 6px;
-          background-color: #F0F9FF;
-          border: 1px solid #BAE6FD;
-          color: #0369A1;
-          font-size: 0.74rem;
-          font-weight: 700;
-        }
-
-        .pkg-card-desc {
-          margin: 0;
-          font-size: 0.89rem;
-          color: #475569;
-          line-height: 1.55;
-        }
-
-        .pkg-places-section {
-          display: flex;
-          flex-direction: column;
-          gap: 0.35rem;
-        }
-
-        .pkg-mini-heading {
-          display: flex;
-          align-items: center;
-          gap: 0.35rem;
-          font-size: 0.76rem;
-          font-weight: 700;
-          color: #0F172A;
-          text-transform: uppercase;
-          letter-spacing: 0.03em;
-        }
-
-        .pkg-places-chips {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 0.35rem;
-        }
-
-        .pkg-place-chip {
-          padding: 0.2rem 0.55rem;
-          border-radius: 999px;
-          background-color: #F8FAFC;
-          border: 1px solid #E2E8F0;
-          color: #334155;
-          font-size: 0.75rem;
-          font-weight: 600;
-        }
-
-        .pkg-details-box {
-          background-color: #F8FAFC;
-          border: 1px solid #E2E8F0;
-          border-radius: 10px;
-          padding: 0.65rem 0.75rem;
-          display: flex;
-          flex-direction: column;
-          gap: 0.3rem;
-          font-size: 0.8rem;
-          color: #475569;
-          line-height: 1.45;
-        }
-
-        .pkg-detail-line {
-          display: flex;
-          align-items: flex-start;
-          gap: 0.35rem;
-        }
-
-        .pkg-more-toggle {
-          width: 100%;
-          padding: 0.45rem 0.7rem;
-          border-radius: 8px;
-          border: 1px solid #E2E8F0;
-          background-color: #F8FAFC;
-          color: #0369A1;
-          font-size: 0.82rem;
-          font-weight: 700;
-          cursor: pointer;
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-        }
-
-        .pkg-expanded-box {
-          margin-top: 0.5rem;
-          padding: 0.7rem;
-          background-color: #F8FAFC;
-          border: 1px solid #E2E8F0;
-          border-radius: 10px;
-          display: flex;
-          flex-direction: column;
-          gap: 0.55rem;
-        }
-
-        .pkg-itinerary-list {
-          display: flex;
-          flex-direction: column;
-          gap: 0.5rem;
-        }
-
-        .pkg-itinerary-row {
-          display: flex;
-          gap: 0.55rem;
-          align-items: flex-start;
-          font-size: 0.8rem;
-        }
-
-        .pkg-day-tag {
-          flex-shrink: 0;
-          padding: 0.18rem 0.48rem;
-          border-radius: 6px;
-          background-color: #E0F2FE;
-          color: #0369A1;
-          font-weight: 800;
-          font-size: 0.72rem;
-        }
-
-        .pkg-day-title {
-          font-weight: 700;
-          color: #0F172A;
-        }
-
-        .pkg-day-desc {
-          color: #475569;
-          line-height: 1.45;
-        }
-
-        .pkg-conditions-note {
-          font-size: 0.78rem;
-          color: #475569;
-          border-top: 1px solid #E2E8F0;
-          padding-top: 0.45rem;
-        }
-
+        .pkg-meta-item svg { flex: none; margin-top: .15rem; color: #0284C7; }
         .pkg-card-footer {
-          margin-top: auto;
-          padding-top: 0.95rem;
-          border-top: 1px solid #F1F5F9;
-          display: flex;
-          flex-direction: column;
-          gap: 0.75rem;
+          display: grid;
+          gap: .35rem;
+          padding-top: .6rem;
+          margin-top: .15rem;
+          border-top: 1px solid #E2E8F0;
         }
-
-        .pkg-price-block {
+        .pkg-row {
           display: flex;
-          align-items: center;
+          align-items: baseline;
           justify-content: space-between;
-          gap: 0.5rem;
+          gap: .25rem .6rem;
           flex-wrap: wrap;
+          color: #334155;
+          font-variant-numeric: tabular-nums;
         }
-
-        .pkg-price-label {
-          font-size: 0.72rem;
-          font-weight: 700;
-          color: #64748B;
-          text-transform: uppercase;
-          letter-spacing: 0.04em;
-          display: block;
-        }
-
-        .pkg-per-vehicle-tag {
-          font-size: 0.72rem;
-          font-weight: 600;
-          color: #0369A1;
-          display: block;
-        }
-
-        .pkg-price-disclaimer {
-          margin: 0;
-          font-size: 0.74rem;
-          color: #64748B;
-          line-height: 1.4;
-        }
-
-        .pkg-price-badge-request {
-          display: inline-block;
-          padding: 0.25rem 0.65rem;
-          border-radius: 6px;
-          background-color: #E0F2FE;
-          color: #0369A1;
-          font-size: 0.84rem;
-          font-weight: 700;
-          border: 1px solid #BAE6FD;
-          white-space: nowrap;
-        }
-
-        .pkg-price-value {
-          font-size: 1.18rem;
-          font-weight: 800;
-          color: #0369A1;
-        }
+        .pkg-row > span { flex: 1 1 8rem; }
+        .pkg-total { font-weight: 700; color: #0F172A; }
+        .pkg-price-value { font-size: 1.15rem; font-weight: 800; color: #0369A1; }
+        .pkg-card-footer .pkg-enquire-btn { margin-top: .3rem; }
 
         .pkg-enquire-btn {
           width: 100%;
@@ -784,6 +500,11 @@ export function PackagesPage() {
           transform: translateX(3px);
         }
 
+        @media (min-width: 1500px) {
+          .packages-main-section > .container { max-width: 1520px; }
+          .packages-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
+
         @media (max-width: 1024px) {
           .packages-grid {
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -799,10 +520,10 @@ export function PackagesPage() {
             gap: 1.25rem;
           }
           .pkg-card-media {
-            height: 200px;
+            height: 165px;
           }
           .pkg-card-body {
-            padding: 1.15rem;
+            padding: .875rem;
           }
         }
       `}</style>

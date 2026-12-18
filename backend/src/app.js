@@ -85,6 +85,7 @@ const globalLimiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: false,
 });
+app.use('/api/auth/magic', require('./middleware/magicLoginPrivacy'));
 app.use(globalLimiter);
 
 // ============================================================

@@ -87,7 +87,7 @@ const createEnquiry = async (req, res, next) => {
 
     // Server-side Authoritative Fare Calculation for enquiries:
     let calculatedFare = null;
-    let resolvedVehicleName = vehicle ? vehicle.trim() : null;
+    let resolvedVehicleName = packageDetails?.vehicle || (vehicle ? vehicle.trim() : null);
 
     if ((pickupLocationId && dropLocationId) || (tripType === 'LOCAL' && city)) {
       try {

@@ -1085,7 +1085,10 @@ const getSitemap = async (req, res) => {
     }
 
     // Deterministic sorting: / (home) first, then /booking/, /fare/, then alphabetical
-    const entries = Array.from(urlMap.values()).sort((a, b) => {
+    const entries = Array.from(urlMap.values()).filter(entry =>
+      !/\/api\/auth\/magic(?:[/?#]|$)/i.test(entry.loc)
+    );
+    entries.sort((a, b) => {
       if (a.loc === `${domain}/`) return -1;
       if (b.loc === `${domain}/`) return 1;
       if (a.loc === `${domain}/booking/` && b.loc === `${domain}/fare/`) return -1;

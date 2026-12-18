@@ -5,8 +5,15 @@ const prefix = '[AJ_PACKAGE_V1]';
 function packageSnapshot(pkg) {
   const { id, name, duration, pricingType, packagePrice, additionalConditions } = pkg;
   const price = pkg.priceOnRequest ? 'Price on request'
-    : `${pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹${packagePrice.toLocaleString('en-IN')} per vehicle`;
+    : `${pkg.distanceFare ? 'Estimated ' : pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹${packagePrice.toLocaleString('en-IN')} per vehicle`;
   const lines = [];
+  const fare = pkg.distanceFare;
+  if (fare) {
+    lines.push(fare.tripType + ' · ' + pkg.availableVehicles[0],
+      'Estimated vehicle fare: ' + fare.km + ' km × ₹' + fare.rate + '/km = ₹' + fare.base);
+    if (fare.permit != null) lines.push('RTO permit (' + duration + '): ₹' + fare.permit);
+    for (const charge of fare.charges) lines.push(charge.name + ': ₹' + charge.amount);
+  }
   if (pkg.kmCovered) {
     lines.push(`KM Covered: ${pkg.kmCovered}${pkg.extraKmCharge ? ' | Extra KM: ' + pkg.extraKmCharge : ''}`);
   }
@@ -21,7 +28,7 @@ function packageSnapshot(pkg) {
     lines.push(`${extra ? 'Extra' : 'Included'}: ${item.name}${detail}${amount}`);
   }
   if (additionalConditions) lines.push(`Conditions: ${additionalConditions}`);
-  return { id, name, duration, pricingType, packagePrice, additionalConditions, price, info: lines.join('\n') };
+  return { id, name, duration, pricingType, packagePrice, additionalConditions, price, ...(fare && { vehicle: pkg.availableVehicles[0], tripType: fare.tripType, driverFood: pkg.facilities.driverFood.status }), info: lines.join('\n') };
 }
 
 function encodePackageMessage(packageDetails, message) {

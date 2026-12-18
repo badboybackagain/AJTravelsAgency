@@ -3,7 +3,18 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { z } = require('zod');
 const prisma = require('../utils/prisma');
+const { isActiveOwner } = require('../config/adminOwner');
 const { AppError } = require('../middleware/errorHandler');
+
+function createLoginSession(user) {
+  const token = jwt.sign(
+    { userId: user.id, email: user.email, role: user.role },
+    process.env.JWT_SECRET,
+    { expiresIn: '8h' }
+  );
+  const { id, email, name, phone, role } = user;
+  return { token, user: { id, email, name, phone, role } };
+}
 
 // Zod validation schemas
 const loginSchema = z.object({
@@ -14,7 +25,7 @@ const loginSchema = z.object({
 const registerSchema = z.object({
   email: z.string().email('Invalid email address'),
   password: z.string().min(8, 'Password must be at least 8 characters'),
-  role: z.enum(['ADMIN', 'CUSTOMER']).default('CUSTOMER'),
+  role: z.literal('CUSTOMER').optional(),
 });
 
 /**
@@ -30,7 +41,7 @@ const login = async (req, res, next) => {
     const { email, password } = parsed.data;
 
     const user = await prisma.user.findUnique({ where: { email } });
-    if (!user || !user.isActive) {
+    if (!user?.isActive || (user.role !== 'CUSTOMER' && !isActiveOwner(user))) {
       return next(new AppError('Invalid email or password.', 401));
     }
 
@@ -39,32 +50,14 @@ const login = async (req, res, next) => {
       return next(new AppError('Invalid email or password.', 401));
     }
 
-    const token = jwt.sign(
-      { userId: user.id, email: user.email, role: user.role },
-      process.env.JWT_SECRET,
-      { expiresIn: '8h' }
-    );
-
-    res.json({
-      success: true,
-      data: {
-        token,
-        user: {
-          id: user.id,
-          email: user.email,
-          name: user.name || '',
-          phone: user.phone || '',
-          role: user.role,
-        }
-      }
-    });
+    res.json({ success: true, data: createLoginSession(user) });
   } catch (err) {
     next(err);
   }
 };
 
 /**
- * POST /api/auth/register — Admin only (creates new user)
+ * POST /api/auth/register — Owner only (creates customers)
  */
 const register = async (req, res, next) => {
   try {
@@ -73,7 +66,7 @@ const register = async (req, res, next) => {
       return next(new AppError(parsed.error.errors[0].message, 422));
     }
 
-    const { email, password, role, name, phone } = req.body;
+    const { email, password, name, phone } = req.body;
 
     const existing = await prisma.user.findUnique({ where: { email } });
     if (existing) {
@@ -88,7 +81,7 @@ const register = async (req, res, next) => {
         name: name ? name.trim() : null,
         phone: phone ? phone.trim() : null,
         passwordHash,
-        role: role || 'CUSTOMER',
+        role: 'CUSTOMER',
       },
       select: { id: true, email: true, name: true, phone: true, role: true, createdAt: true }
     });
@@ -175,4 +168,4 @@ const registerCustomer = async (req, res, next) => {
   }
 };
 
-module.exports = { login, register, registerCustomer, me };
+module.exports = { createLoginSession, login, register, registerCustomer, me };

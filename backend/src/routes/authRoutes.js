@@ -4,6 +4,8 @@ const { login, register, registerCustomer, me } = require('../controllers/authCo
 const auth = require('../middleware/auth');
 const adminOnly = require('../middleware/adminOnly');
 
+router.use('/magic', require('./magicLoginRoutes'));
+
 // POST /api/auth/login
 router.post('/login', login);
 

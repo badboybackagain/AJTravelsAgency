@@ -206,9 +206,11 @@ export const EnquiryModal = ({ isOpen, onClose, initialData = null, selectedPack
                 <div>
                   <span>{pkg.duration}</span>
                   <b>{pkg.priceOnRequest ? 'Price on request' : (
-                    <>{pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹{Number(pkg.packagePrice).toLocaleString('en-IN')} per vehicle</>
+                    <>{pkg.distanceFare ? 'Estimated ' : pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹{Number(pkg.packagePrice).toLocaleString('en-IN')} per vehicle</>
                   )}</b>
                 </div>
+                {pkg.distanceFare && <p>{packageVehicles[0]} · {pkg.distanceFare.tripType} · {pkg.distanceFare.km} km estimated
+                  {pkg.facilities?.driverFood?.status === 'EXTRA' && ' · Driver food extra'}</p>}
                 {pkg.additionalConditions && <p>{pkg.additionalConditions}</p>}
               </section>
             )}

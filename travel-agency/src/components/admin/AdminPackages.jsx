@@ -243,7 +243,7 @@ export const AdminPackages = () => {
                 <div style={{ marginTop: '0.2rem', fontSize: '0.95rem', fontWeight: 700, color: '#0369A1' }}>
                   {pkg.priceOnRequest
                     ? 'Price on Request'
-                    : `${pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹${Number(pkg.packagePrice || 0).toLocaleString('en-IN')}`}
+                    : `${pkg.distanceFare ? 'Estimated ' : pkg.pricingType === 'STARTING_FROM' ? 'Starting from ' : ''}₹${Number(pkg.packagePrice || 0).toLocaleString('en-IN')}`}
                 </div>
 
                 {pkg.description && (

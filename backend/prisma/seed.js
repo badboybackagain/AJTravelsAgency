@@ -4,12 +4,11 @@
 // IMPORTANT:
 // - Locations and routes are seeded as DEMO data
 // - NO PRICES are seeded — admin must configure fares from the dashboard
-// - One admin user is seeded using environment variables
+// - Accounts are provisioned separately. Never create or reactivate users here.
 // ============================================================
 
 require('dotenv').config();
 const { PrismaClient } = require('@prisma/client');
-const bcrypt = require('bcryptjs');
 
 const prisma = new PrismaClient();
 
@@ -17,24 +16,7 @@ async function main() {
   console.log('🌱 Starting seed...\n');
 
   // ============================================================
-  // 1. Create Admin User
-  // ============================================================
-  const adminEmail = process.env.ADMIN_DEFAULT_EMAIL || 'admin@punemumbaitravels.in';
-  const adminPassword = process.env.ADMIN_DEFAULT_PASSWORD || 'Admin@123456';
-
-  const existing = await prisma.user.findUnique({ where: { email: adminEmail } });
-  if (!existing) {
-    const passwordHash = await bcrypt.hash(adminPassword, 12);
-    const admin = await prisma.user.create({
-      data: { email: adminEmail, passwordHash, role: 'ADMIN', name: 'Administrator' }
-    });
-    console.log(`✅ Admin created: ${admin.email}`);
-  } else {
-    console.log(`ℹ️  Admin already exists: ${adminEmail}`);
-  }
-
-  // ============================================================
-  // 2. Seed Locations — PUNE SIDE
+  // 1. Seed Locations — PUNE SIDE
   // ============================================================
   const puneLocations = [
     { name: 'Pune (All Areas)', city: 'Pune', type: 'CITY', side: 'PUNE_SIDE' },
@@ -82,7 +64,7 @@ async function main() {
   }
 
   // ============================================================
-  // 3. Seed Vehicles
+  // 2. Seed Vehicles
   // NOTE: No prices here. Admin must configure fares from dashboard.
   // ============================================================
   const vehicles = [
@@ -143,7 +125,7 @@ async function main() {
   }
 
   // ============================================================
-  // 4. Seed Routes — DEMO (bidirectional between key hubs)
+  // 3. Seed Routes — DEMO (bidirectional between key hubs)
   // Backend validates that ONLY configured routes are served.
   // ============================================================
   const routePairs = [
@@ -209,7 +191,7 @@ async function main() {
   }
 
   // ============================================================
-  // 5. Seed Initial Demo Fare Configurations
+  // 4. Seed Initial Demo Fare Configurations
   // ============================================================
   console.log('\n💵 Seeding Demo Fare Configurations...');
   const mainRoute = await prisma.route.findFirst({
@@ -327,9 +309,7 @@ async function main() {
   console.log('✅ Seed complete!');
   console.log('\n📋 Next Steps:');
   console.log('   1. Log in to admin dashboard at /admin/login');
-  console.log(`   2. Email: ${adminEmail}`);
-  console.log(`   3. Password: ${adminPassword}`);
-  console.log('   4. Go to Fare Management → Manage route + vehicle configs');
+  console.log('   2. Go to Fare Management → Manage route + vehicle configs');
   console.log('\n⚠️  Remember: Change admin password after first login!');
   console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n');
 }

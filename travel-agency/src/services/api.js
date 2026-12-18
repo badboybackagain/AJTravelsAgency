@@ -20,6 +20,12 @@ const api = axios.create({
 // Add JWT token interceptor for admin routes
 api.interceptors.request.use(
   (config) => {
+    if (import.meta.env.DEV && import.meta.env.VITE_LOCAL_PACKAGE_PREVIEW === 'true') {
+      if (config.url === '/packages' || config.url.startsWith('/packages/')) config.baseURL = '/api';
+      if (config.url === '/enquiries' && config.data?.packageId?.startsWith('preview-')) {
+        throw new Error('Local package preview only. Enquiry submission is disabled.');
+      }
+    }
     const token = localStorage.getItem('adminToken');
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
@@ -325,6 +331,8 @@ export const auditApi = {
 };
 
 export const authApi = {
+  magicStatus: () => api.get('/auth/magic/status'),
+  magicAction: (action) => api.post('/auth/magic/' + action),
   login: (credentials) => api.post('/auth/login', credentials),
   signup: (data) => api.post('/auth/signup', data),
   me: () => api.get('/auth/me'),

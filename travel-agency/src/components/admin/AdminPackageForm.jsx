@@ -5,6 +5,7 @@ import { resolveMediaUrl } from '../../utils/mediaUtils';
 import './admin.css';
 
 const DESTINATION_PRESETS = [
+  { label: 'Konkan coast', url: '/assets/pkg-konkan.png' },
   { label: 'Ashtavinayak', url: '/assets/pkg-ashtavinayak.jpg' },
   { label: 'Shirdi', url: '/assets/pkg-shirdi.jpg' },
   { label: 'Mahabaleshwar', url: '/assets/pkg-mahabaleshwar.jpg' },
@@ -19,6 +20,7 @@ const VEHICLE_CHOICES = [
   'Innova Crysta',
   'Tempo Traveller 13 Seater',
   'Tempo Traveller 17 Seater',
+  '17 Seater Non-AC',
   'Force Urbania',
 ];
 
@@ -42,6 +44,50 @@ const DEFAULT_FACILITIES = {
   driverFood: { status: 'NOT_APPLICABLE', details: '', amount: '' },
 };
 
+const emptyDistanceFare = () => ({ tripType: 'Round Trip', km: '', rate: '', permit: '', charges: [] });
+
+function DistanceFields({ fare, change }) {
+  const { km, rate, permit, charges } = fare;
+  const base = Math.round(Math.round(km * 100) * Math.round(rate * 100) / 100);
+  const total = charges.reduce((sum, item) => sum + Math.round(item.amount * 100),
+    base + Math.round(permit * 100));
+  const grid = { display: 'grid', gap: 10, gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%, 165px),1fr))' };
+  const updateCharge = (i, patch) => change({ charges: charges.map((c, j) => i === j ? { ...c, ...patch } : c) });
+  return (
+    <div style={{ display: 'grid', gap: 12 }}>
+      <div style={grid}>
+        <label className="admin-label">Trip type
+          <select className="admin-input" value={fare.tripType} onChange={e => change({ tripType: e.target.value })}>
+            <option>Round Trip</option><option>One Way</option>
+          </select>
+        </label>
+        {Object.entries({ km: 'Estimated total km', rate: 'Full trip rate (₹/km)', permit: 'RTO permit for trip (₹)' }).map(([key, label]) => (
+          <label key={key} className="admin-label">{label}
+            <input type="number" className="admin-input" name={key} min={key === 'permit' ? 0 : 0.01}
+              step="0.01" required={key !== 'permit'} value={fare[key] ?? ''}
+              onChange={e => change({ [key]: e.target.value })} />
+          </label>
+        ))}
+      </div>
+      {charges.map((c, i) => (
+        <div key={i} style={grid}>
+          <input className="admin-input" aria-label="Charge name" placeholder="Charge name" required maxLength={100}
+            value={c.name} onChange={e => updateCharge(i, { name: e.target.value })} />
+          <input className="admin-input" aria-label="Charge amount" placeholder="Amount (₹)" type="number" required min="0" step="0.01"
+            value={c.amount} onChange={e => updateCharge(i, { amount: e.target.value })} />
+          <button type="button" className="admin-btn" onClick={() => change({ charges: charges.filter((_, j) => i !== j) })}>Remove charge</button>
+        </div>
+      ))}
+      <button type="button" className="admin-btn" disabled={charges.length >= 30}
+        onClick={() => change({ charges: [...charges, { name: '', amount: '' }] })}>+ Add charge to estimate</button>
+      <output style={{ color: '#075985', background: '#f0f9ff', padding: 12, borderRadius: 10 }}>
+        Vehicle fare ₹{(base / 100).toLocaleString('en-IN')} · <strong>Estimated total ₹{(total / 100).toLocaleString('en-IN')}</strong>
+        <br />Select one vehicle above. Extra facilities are payable separately.
+      </output>
+    </div>
+  );
+}
+
 const emptyFormState = () => ({
   name: '',
   image: '',
@@ -50,6 +96,7 @@ const emptyFormState = () => ({
   durationDays: 1,
   durationNights: 0,
   availableVehicles: ['Sedan', 'Ertiga', 'Innova Crysta'],
+  distanceFare: emptyDistanceFare(),
   pricingType: 'ON_REQUEST',
   packagePrice: '',
   kmCovered: '',
@@ -87,6 +134,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
         availableVehicles: Array.isArray(editingPackage.availableVehicles)
           ? editingPackage.availableVehicles
           : [],
+        distanceFare: editingPackage.distanceFare || emptyDistanceFare(),
         pricingType: editingPackage.pricingType || (editingPackage.priceOnRequest ? 'ON_REQUEST' : 'FIXED'),
         packagePrice: editingPackage.pricingType === 'ON_REQUEST' || editingPackage.priceOnRequest
           ? ''
@@ -114,10 +162,12 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
 
   if (!isOpen) return null;
 
+  const distance = formData.pricingType === 'DISTANCE';
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
     setFormData((prev) => ({
       ...prev,
+      ...(name === 'pricingType' && value === 'DISTANCE' && prev.availableVehicles.length !== 1 && { availableVehicles: [] }),
       [name]: type === 'checkbox' ? checked : value,
     }));
     if (error) setError('');
@@ -128,7 +178,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
       const exists = prev.availableVehicles.includes(vehicleName);
       return {
         ...prev,
-        availableVehicles: exists
+        availableVehicles: distance ? [vehicleName] : exists
           ? prev.availableVehicles.filter((v) => v !== vehicleName)
           : [...prev.availableVehicles, vehicleName],
       };
@@ -157,6 +207,9 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
     setError('');
     try {
       const fd = new FormData();
+      if (import.meta.env.DEV && import.meta.env.VITE_LOCAL_PACKAGE_PREVIEW === 'true') {
+        throw new Error('Use an image preset or the media library in local preview.');
+      }
       fd.append('image', file);
       const res = await mediaApi.upload(fd);
       const uploadedUrl = res.data?.data?.url || res.data?.url;
@@ -224,7 +277,11 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
       setError('Destination is required.');
       return;
     }
-    if (formData.pricingType !== 'ON_REQUEST') {
+    if (distance && formData.availableVehicles.length !== 1) {
+      setError('Select one vehicle for distance pricing.');
+      return;
+    }
+    if (!distance && formData.pricingType !== 'ON_REQUEST') {
       const p = parseFloat(formData.packagePrice);
       if (!Number.isFinite(p) || p <= 0) {
         setError('Please enter a valid Package Amount or select "Price on Request".');
@@ -238,7 +295,8 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
       const payload = {
         ...formData,
         priceOnRequest: formData.pricingType === 'ON_REQUEST',
-        packagePrice: formData.pricingType === 'ON_REQUEST' ? 0 : parseFloat(formData.packagePrice),
+        distanceFare: distance ? formData.distanceFare : undefined,
+        packagePrice: distance || formData.pricingType === 'ON_REQUEST' ? 0 : parseFloat(formData.packagePrice),
       };
       if (editingPackage) {
         await packageApi.adminUpdate(editingPackage.id, payload);
@@ -478,7 +536,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
             </div>
 
             {/* Pickup & Destination */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.8rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '0.8rem' }}>
               <div className="admin-form-group" style={{ marginBottom: 0 }}>
                 <label className="admin-label">Pickup Location *</label>
                 <input
@@ -572,7 +630,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
             </div>
 
             {/* Pricing Type & Amount */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.8rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', gap: '0.8rem' }}>
               <div className="admin-form-group" style={{ marginBottom: 0 }}>
                 <label className="admin-label">Pricing Type</label>
                 <select
@@ -581,12 +639,13 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                   onChange={handleChange}
                   className="admin-input"
                 >
+                  <option value="DISTANCE">Distance-based estimate</option>
                   <option value="STARTING_FROM">Starting From</option>
                   <option value="FIXED">Fixed Package Price</option>
                   <option value="ON_REQUEST">Price on Request</option>
                 </select>
               </div>
-              {formData.pricingType !== 'ON_REQUEST' && (
+              {!distance && formData.pricingType !== 'ON_REQUEST' && (
                 <div className="admin-form-group" style={{ marginBottom: 0 }}>
                   <label className="admin-label">Package Amount (₹) *</label>
                   <input
@@ -602,8 +661,11 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
               )}
             </div>
 
-            {/* KM Covered & Extra KM */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.8rem' }}>
+            {distance ? (
+              <DistanceFields fare={formData.distanceFare}
+                change={patch => setFormData(prev => ({ ...prev, distanceFare: { ...prev.distanceFare, ...patch } }))} />
+            ) : (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', gap: '0.8rem' }}>
               <div className="admin-form-group" style={{ marginBottom: 0 }}>
                 <label className="admin-label">KM Covered</label>
                 <input
@@ -628,6 +690,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
               </div>
             </div>
 
+            )}
             {/* Package Facilities */}
             <div
               style={{
@@ -660,7 +723,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                       gap: '0.5rem',
                     }}
                   >
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.5rem', alignItems: 'center' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))', gap: '0.5rem', alignItems: 'center' }}>
                       <span style={{ fontSize: '0.86rem', fontWeight: 600, color: '#1E293B' }}>{label}</span>
                       <select
                         value={fac.status}
