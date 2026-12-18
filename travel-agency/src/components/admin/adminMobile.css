@@ -1,0 +1,273 @@
+.mobile-caption { display: none; }
+
+@media (max-width: 760px) {
+  .admin-layout .mobile-caption { display: inline; }
+  .admin-layout .wide-caption { display: none; }
+  .admin-layout .admin-content { padding: 12px; }
+  .admin-layout .admin-header { height: 54px; }
+  .admin-breadcrumbs > :not(.admin-breadcrumbs-current) { display: none; }
+  .admin-layout .admin-breadcrumbs-current { font-size: 16px; letter-spacing: -.02em; }
+  .admin-content .admin-btn-primary { box-shadow: 0 2px 5px #1d4ed822; }
+  .admin-content :is(.admin-fares-header, .mobile-tools) {
+    margin: 0 0 12px !important;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    gap: 8px !important;
+  }
+  .admin-content :is(.admin-fares-header,.mobile-tools,.mobile-package-tools) > :first-child { display: none; }
+  .admin-content :is(.admin-fares-header,.mobile-tools,.mobile-package-tools) > div:last-child {
+    display: flex; width: 100%; flex-wrap: nowrap !important; gap: 8px !important;
+  }
+  .admin-content :is(.admin-fares-header,.mobile-tools,.mobile-package-tools) .admin-btn-primary {
+    order: -1; flex: 1; padding-inline: 8px; justify-content: center;
+  }
+  .admin-content .mobile-tools .admin-btn-secondary { padding-inline: 12px !important; }
+  .admin-content .booking-list { width: 100%; }
+  .admin-content :is(.admin-fares-header,.mobile-package-tools) .admin-btn-secondary {
+    background: white; color: #334155; border: 1px solid #cbd5e1; padding-inline: 12px;
+  }
+  .mobile-package-tools > div:last-child { flex: 1; }
+  .mobile-package-tools button { display: inline-flex !important; align-items: center; }
+  .admin-layout:has([data-section=fares]) .admin-header-add-btn { display: none; }
+  .admin-card:has(.overview-fares) > div:first-child { flex-wrap: nowrap !important; margin-bottom: 4px !important; }
+  .overview-fares td::before { margin-right: 5px; }
+  .admin-content[data-section=bookings] .mobile-tools > div:first-child { display: block; flex: 1; }
+  .admin-content[data-section=bookings] .mobile-tools :is(h1,p) { display: none; }
+  .admin-content .admin-toolbar { gap: 8px; margin-bottom: 12px; }
+  .admin-content .admin-search-wrapper { width: 100%; min-width: 0; flex: 1 1 100%; max-width: none; }
+  .admin-layout .admin-filter-pills, .admin-content .admin-filter-bar > div:first-child, .blog-filters > div:first-child {
+    display: grid !important; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 3px !important;
+    background: #eaf0f7; padding: 3px; border-radius: 12px; width: 100%;
+  }
+  .admin-content .admin-filter-pills > span { display: none; }
+  .admin-content[data-section=enquiries] .admin-filter-pills { grid-template-columns: .7fr .8fr 1.28fr 1.12fr; }
+  .admin-content .admin-filter-pills button, .admin-filter-bar > div:first-child button, .blog-filters > div:first-child button {
+    padding: 5px 1px !important; font-size: 12px !important; line-height: 1.25; text-align: center;
+    justify-content: center; white-space: normal; height: auto; border-radius: 9px;
+  }
+  .admin-content .admin-filter-btn span { display: block; font-size: 12px; font-weight: 500; }
+  .admin-content .admin-filter-btn.active { color: #1242aa; box-shadow: 0 1px 4px #0f172a12; }
+  .admin-content .admin-filter-bar { gap: 8px; margin-bottom: 12px; }
+  .admin-content .admin-filter-bar select { width: 100%; }
+  .admin-layout .admin-table-container:has(.mobile-list) { background: transparent; border: 0; overflow: visible; box-shadow: none; }
+  .admin-layout .admin-table.mobile-list tr {
+    display: grid; align-items: center; gap: 6px 10px; padding: 13px;
+    border: 1px solid #dde6f0; border-radius: 16px; box-shadow: 0 2px 5px #0f172a06; margin: 0 0 12px;
+  }
+  .admin-layout .admin-table.mobile-list tr > td {
+    display: block; padding: 0 !important; min-width: 0; text-align: left; border: 0;
+    font-size: 13px; line-height: 1.4; color: #475569;
+  }
+  .admin-layout .admin-table.mobile-list td[data-label]::before { display: none; }
+  .mobile-list svg { flex-shrink: 0; }
+  .admin-layout .mobile-list td select { min-height: 40px; font-size: 14px !important; }
+  .admin-layout .mobile-list tr > td:last-child > div {
+    display: flex !important; width: 100%; gap: 7px !important; flex-wrap: nowrap !important;
+  }
+  .admin-layout .mobile-list tr > td:last-child :is(a,button) {
+    flex: 1; min-width: 0; height: 44px !important; padding: 0 2px !important;
+    border-radius: 10px !important; gap: 5px; justify-content: center; align-items: center;
+    font-size: 13px; font-weight: 700; text-decoration: none;
+  }
+  .mobile-list tr > td:last-child svg { width: 16px; height: 16px; }
+
+  /* Enquiries: each customer and trip shares a row with its corresponding action. */
+  .lead-list tr {
+    grid-template-columns: minmax(0,1fr) minmax(110px,39%);
+    grid-template-areas: "ref ref" "person amount" "phone status" "flag flag" "route route" "date vehicle" "actions actions";
+  }
+  .admin-layout .admin-table.mobile-list td.lead-reference { grid-area: ref; display: flex; justify-content: space-between; align-items: center; }
+  .lead-reference > div { margin: 0 !important; font-size: 12px !important; color: #64748b !important; }
+  .admin-layout .admin-table.mobile-list td.lead-customer { display: contents; }
+  .lead-customer > div:first-child { grid-area: person; font-size: 16px !important; font-weight: 800 !important; }
+  .lead-customer > div:first-child svg { display: none; }
+  .lead-customer > div:nth-child(2) { grid-area: phone; margin: 0 !important; font-size: 14px !important; }
+  .lead-customer > div:nth-child(3) { grid-area: flag; }
+  .lead-route { grid-area: route; }
+  .lead-route > div { font-size: 14px !important; }
+  .lead-date { grid-area: date; }
+  .lead-vehicle { grid-area: vehicle; }
+  .lead-date > div, .lead-vehicle > div { font-size: 13px !important; }
+  .lead-vehicle > div { justify-content: flex-end; }
+  .admin-layout .admin-table.mobile-list tr td.lead-amount { grid-area: amount; text-align: right !important; }
+  .lead-amount > span { font-size: 13px !important; color: #64748b !important; }
+  .lead-amount button {
+    background: transparent !important; border: none !important; padding: 0 !important;
+    min-height: 36px !important; flex-direction: column; align-items: flex-end !important; gap: 0 !important;
+  }
+  .lead-amount button span:first-child { font-size: 17px; color: #0369a1; font-weight: 800; }
+  .lead-amount button span:nth-child(2) { display: none; }
+  .lead-amount button span:last-child { font-size: 12px; }
+  .lead-status { grid-area: status; }
+  .lead-status > div { width: 100%; }
+  .lead-actions { grid-area: actions; margin-top: 5px; }
+  .admin-layout .lead-actions a:first-child { min-width: 105px !important; }
+  .admin-layout .lead-actions button { background: #1d4ed8 !important; color: white !important; }
+
+  /* Vehicle thumbnail and metadata sit beside the status control. */
+  .fleet-list tr {
+    grid-template-columns: 22% minmax(0,1fr) auto;
+    grid-template-areas: "photo name state" "photo category order" "photo capacity order" "description description description" "actions actions actions";
+  }
+  .admin-layout .fleet-list tr td[data-full], .fleet-list td[data-full] > div,
+  .fleet-list td[data-full] > div > div:last-child { display: contents !important; }
+  .fleet-list td[data-full] > div > div:first-child { grid-area: photo; width: 100% !important; height: 68px !important; border-radius: 10px !important; }
+  .fleet-list td[data-full] img { object-fit: cover !important; }
+  .fleet-list td[data-full] > div > div:last-child > div:first-child { grid-area: name; font-size: 16px !important; line-height: 1.2; }
+  .fleet-list [title]:not(button) { grid-area: description; font-size: 13px !important; max-width: none !important; }
+  .fleet-list td[data-label=Category] { grid-area: category; }
+  .fleet-list td[data-label=Capacity] { grid-area: capacity; }
+  .fleet-list td[data-label=Order] { grid-area: order; text-align: right !important; }
+  .fleet-list td[data-label=Order]::before { content: "Order " !important; display: inline !important; }
+  .fleet-list td[data-label=Status] { grid-area: state; text-align: right !important; }
+  .fleet-list td[data-label=Status] button { padding: 4px 7px !important; min-height: 38px !important; }
+  .fleet-list td[data-label=Actions] { grid-area: actions; margin-top: 4px; }
+  .fleet-list td[data-label=Actions] button:first-child { background: #eff6ff !important; }
+
+  .booking-list tr { grid-template-columns: minmax(0,1fr) 42%; grid-template-areas: "ref ref" "customer fare" "route route" "car status" "contact contact"; }
+  .booking-list td[data-full] { grid-area: ref; }
+  .booking-list td[data-label=Customer] { grid-area: customer; }
+  .booking-list td[data-label=Fare] { grid-area: fare; text-align: right !important; }
+  .booking-list td[data-label=Route] { grid-area: route; }
+  .booking-list td[data-label=Vehicle] { grid-area: car; }
+  .booking-list td[data-label=Status] { grid-area: status; }
+  .booking-list td[data-label=Contact] { grid-area: contact; }
+  .booking-list td[data-label=Customer] > div:first-child { font-size: 16px !important; }
+  .booking-list td[data-label=Status] select { width: 100%; max-width: none !important; }
+  .booking-list td[data-label=Contact] a { display: inline-flex; }
+
+  /* Fares and recent routes emphasize the customer price. */
+  .fare-list tr { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .fare-list td[data-full], .fare-list td[data-label=Vehicle], .fare-list td[data-label=Actions] { grid-column: 1 / -1; }
+  .admin-layout .fare-list.mobile-list tr td:is([data-label="Base Fare"],[data-label=Tolls])::before {
+    display: block; font-size: 11px; padding: 0;
+  }
+  .fare-list td[data-label=Tolls], .fare-list td[data-label="Estimated Total"] { text-align: right !important; }
+  .fare-list td[data-label=Tolls]::before { text-align: right !important; }
+  .fare-list td[data-label=Vehicle] > div { gap: 8px !important; }
+  .fare-list td[data-label=Actions] button { background: #f1f5f9; }
+  .overview-fares tr { grid-template-columns: minmax(0,1fr) auto; }
+  .overview-fares td:nth-child(even) { text-align: right !important; }
+  .overview-fares td[data-label="Base Fare"]::before { content: "Base "; display: inline !important; }
+  .overview-fares td[data-label=Total]::before { content: "Total "; display: inline !important; }
+
+  .package-editor > div:first-child { padding: 12px !important; gap: 12px !important; }
+  .package-editor > div:last-child { padding: 10px !important; flex-wrap: nowrap !important; gap: 6px !important; }
+  .package-editor > div:last-child > div { flex-wrap: nowrap !important; gap: 6px !important; }
+  .admin-layout .package-editor .admin-btn-secondary,
+  .admin-layout .admin-section-container .admin-btn-secondary { background: white; border: 1px solid #cbd5e1; color: #334155; }
+  .package-editor .package-photo-actions { flex-wrap: nowrap !important; gap: 5px !important; }
+  .package-editor .package-photo-actions button,
+  .package-editor > div:last-child button {
+    min-height: 44px !important; padding-inline: 7px !important; justify-content: center;
+    font-size: 13px !important; gap: 4px !important;
+  }
+  .package-editor .package-photo-actions button { flex: 1; }
+  .package-editor img[alt="Package preview"] { max-height: 114px !important; }
+
+  /* Overview, editor shortcuts and account controls. */
+  .admin-banner p { display: none; }
+  .admin-layout .admin-banner { gap: 6px; margin-bottom: 12px; border-radius: 16px; }
+  .admin-layout .admin-banner h2 { font-size: 16px !important; }
+  .admin-banner > div:last-child { width: 100%; display: grid !important; grid-template-columns: 1.55fr 1fr; }
+  .admin-banner button { padding-inline: 4px !important; gap: 5px; }
+  .admin-content :is(.admin-stats-grid,.blog-totals) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; margin-bottom: 12px !important; }
+  .admin-content .admin-stat-card { display: grid; grid-template-columns: 30px minmax(0,1fr); align-items: center; padding: 10px !important; border-radius: 13px; margin: 0; }
+  .admin-content .admin-stat-label { font-size: 11px; line-height: 1.3; letter-spacing: 0; }
+  .admin-stat-val { flex-wrap: wrap; }
+  .admin-content .magic-login { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px; margin-bottom: 12px; }
+  .magic-login p { grid-column: 1 / -1; margin: 0; }
+  .magic-login .magic-login-actions { grid-column: 1 / -1; display: flex; margin: 0; }
+  .magic-login-actions button { flex: 1; padding-inline: 6px; }
+
+  .blog-filters { padding: 0 !important; background: none; box-shadow: none; border: none; margin-bottom: 12px !important; gap: 8px !important; }
+  .admin-content .blog-filters > div:last-child { gap: 8px !important; }
+  .blog-filters > div:last-child > div { flex: 1 1 100% !important; }
+  .article-list tr { grid-template-columns: 30% minmax(0,1fr) auto; grid-template-areas: "cover title title" "cat author author" "published published time" "state state star" "actions actions actions"; }
+  .article-list td[data-label=Cover] { grid-area: cover; }
+  .article-list td[data-label=Cover] > div { width: 100% !important; }
+  .article-list td[data-full] { grid-area: title; }
+  .article-list td[data-label=Category] { grid-area: cat; }
+  .article-list td[data-label=Author] { grid-area: author; text-align: right !important; }
+  .article-list td[data-label=Published] { grid-area: published; }
+  .article-list td[data-label="Read Time"] { grid-area: time; }
+  .article-list td[data-label=Status] { grid-area: state; }
+  .article-list td[data-label=Featured] { grid-area: star; }
+  .article-list td[data-label=Actions] { grid-area: actions; }
+  .admin-content :has(> .admin-table-container > .article-list) { background: transparent; border: 0; box-shadow: none; }
+
+  .admin-content .mobile-package-tools { margin: 0 !important; }
+  .admin-content .package-record {
+    display: grid !important; grid-template-columns: 32% minmax(0,1fr); padding: 12px; gap: 8px 12px;
+  }
+  .package-record > div:first-child { height: 88px !important; grid-row: 1 / 3; }
+  .package-record img { border-radius: 10px; }
+  .package-record > div:first-child span { top: auto !important; bottom: 4px; right: 3px !important; left: 3px; text-align: center; font-size: 11px !important; padding: 3px 0 !important; }
+  .package-record .package-record-body { display: contents !important; }
+  .package-record-body h3 { align-self: end; font-size: 16px !important; line-height: 1.3; }
+  .package-record-body > div:nth-child(3) { grid-area: 2 / 2; margin: 0 !important; font-size: 14px !important; }
+  .package-record-body > :is(p,div:first-of-type,div:last-child) { grid-column: 1 / -1; }
+  .package-record-body > div:first-of-type { display: grid !important; grid-template-columns: auto 1fr; gap: 6px 12px !important; }
+  .package-record-body > div:first-of-type > div:first-child { grid-column: 1 / -1; }
+  .package-record-body > div:last-child { padding: 0 !important; border: 0 !important; }
+  .package-record button { min-height: 44px; }
+
+  .admin-layout .seo-panel { padding-top: 0 !important; }
+  .seo-panel > div:first-child { margin-bottom: 12px !important; gap: 8px !important; }
+  .seo-panel > div:first-child > div:first-child, .admin-section-container > div:first-child { display: none; }
+  .seo-panel > div:first-child > div:last-child { display: flex !important; width: 100%; }
+  .seo-panel .seo-totals .admin-card > div:last-child > div:last-child { flex-wrap: wrap; }
+  .seo-totals + div { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px !important; margin-bottom: 12px !important; }
+  .seo-totals + div a { justify-content: center; padding: 6px 2px !important; min-height: 40px; }
+  .seo-totals + div span { grid-column: 1/-1; }
+  .seo-totals + div strong { display: block; }
+  .seo-panel .seo-navigation { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .seo-navigation button { padding: 4px !important; }
+  .seo-panel > div:first-child button { width: 100%; justify-content: center; }
+  .seo-panel .seo-totals { grid-template-columns: repeat(2,minmax(0,1fr)) !important; gap: 8px !important; margin-bottom: 12px !important; }
+  .seo-panel .seo-totals .admin-card { padding: 10px !important; margin: 0; gap: 10px !important; }
+  .seo-totals .admin-card:first-child { grid-column: span 2; }
+  .seo-totals .admin-card:not(:first-child) > div:first-child { display: none !important; }
+  .admin-layout .seo-panel .admin-table tr { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .admin-layout .seo-panel .admin-table tr td { display: block; padding: 0; border: 0; text-align: left !important; }
+  .seo-panel .admin-table td:first-child, .seo-panel td[data-label=Actions], .seo-panel td[data-label="URL Path"] { grid-column: 1 / -1; }
+  .admin-layout .seo-panel .admin-table tr td::before { display: block; }
+  .admin-section-container .admin-card:has(.switch) .switch { flex-shrink: 0; }
+  .admin-section-container .admin-card:has(.switch) span:last-child { flex-shrink: 0; white-space: nowrap; }
+  .admin-section-container .admin-card:has(.switch) > div { gap: 6px; }
+  .admin-section-container .admin-card { padding: 13px !important; margin-bottom: 0; }
+  .admin-section-container .admin-btn-primary { width: 100%; justify-content: center; }
+
+  /* Short fields share a row. Route, customer and custom vehicle inputs stay full width. */
+  .admin-layout .admin-quote-fields .aj-admin-2col { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; margin-bottom: 12px !important; border: 0 !important; padding-top: 0 !important; }
+  .admin-quote-fields > .aj-admin-2col > div { display: flex; flex-direction: column; min-width: 0; }
+  .admin-quote-fields > .aj-admin-2col > div > label { flex: 1; }
+  .admin-quote-fields > .aj-admin-2col:first-child > div:has(input:not([type=date])) { grid-column: 1/-1; }
+  .admin-layout .admin-quote-fields > .aj-admin-2col:first-child > div:last-child:has(input[type=date]):not(:has(input[min])) { grid-column: 1/-1; }
+  .admin-layout .admin-quote-fields input[type=number] { appearance: textfield; }
+  .admin-layout .aj-enq-modal-dialog > div:first-child { flex-wrap: nowrap !important; gap: 6px; }
+  .aj-enq-modal-dialog > div:first-child > button { flex-shrink: 0; }
+  .admin-quote-fields input::placeholder { font-size: 13px; }
+  .history-contact a { min-width: 0 !important; min-height: 44px; }
+  .admin-layout .quote-preview-actions { display: grid !important; grid-template-columns: 1fr 1fr; }
+  .quote-preview-actions button { justify-content: center; padding: 5px !important; }
+  .quote-preview-actions button:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+  .admin-layout .admin-quote-fields select { font-size: 14px !important; padding-inline: 5px !important; }
+  .admin-layout .quote-group-title { display: block; color: #0369a1; font-size: 14px; margin: 12px 0 8px; }
+  .admin-layout .quote-history-item > div:last-child > div { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; }
+  .quote-history-item button { justify-content: center; padding: 5px !important; font-size: 12px !important; }
+  .quote-history-item button:nth-child(3) { grid-column: 1 / -1; }
+  .admin-layout .aj-enq-modal-dialog > .aj-admin-2col { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 365px) {
+  .admin-layout .admin-quote-fields > .aj-admin-2col:first-child > div:has(input[type=date],option[value=WITH_DRIVER]) { grid-column: 1/-1; }
+  .admin-layout .admin-quote-fields > .aj-admin-2col:first-child > div:has(option[value=PER_DAY]) { grid-column: 1/-1; }
+  .admin-layout .admin-table.mobile-list tr { gap: 6px; padding: 11px; }
+  .admin-layout .lead-actions :is(a,button) { font-size: 12px !important; gap: 3px !important; }
+  .admin-layout .admin-stat-card { grid-template-columns: minmax(0,1fr); }
+  .admin-section-container .admin-card:has(.switch) > div > div { gap: 4px !important; }
+  .admin-section-container .admin-card:has(.switch) > div > div > span:first-of-type { font-size: 13px !important; }
+  .admin-layout .admin-stat-card .admin-stat-icon { display: none; }
+}

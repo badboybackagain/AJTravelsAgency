@@ -1085,6 +1085,30 @@ async function runTestSuite() {
 
   // ── Print Results Table ──────────────────────────────────────────────────
   console.log('----------------------------------------------------------------------');
+  const quick = createMockReqRes({
+    body: {
+      customerPhone: '9000000000', pickupLocation: 'Pune', destination: 'Mumbai',
+      pickupDate: '2027-01-12', vehicleType: 'Sedan', tripType: 'ONE_WAY',
+      rentalType: 'WITH_DRIVER', pricingType: 'FIXED', rateAmount: 3000,
+    },
+  });
+  const findEnquiry = mockPrisma.enquiry.findUnique;
+  try {
+    mockPrisma.enquiry.findUnique = () => { throw new Error('Unexpected enquiry re-read'); };
+    await quoteController.quickCreateQuote(quick.req, quick.res, quick.next);
+    assert.strictEqual(quick.getStatusCode(), 201);
+    assert.strictEqual(quick.getBody().data.totalFare, 3000);
+  } finally {
+    mockPrisma.enquiry.findUnique = findEnquiry;
+  }
+  const summary = createMockReqRes({ query: { summary: '1' } });
+  await enquiryController.adminGetEnquiries(summary.req, summary.res, summary.next);
+  const row = summary.getBody().data.find(e => e.id === quick.req.params.id);
+  assert.strictEqual(row.latestQuote.id, quick.getBody().data.id);
+  assert.ok(!('quotes' in row));
+  results.push({ id: 18, title: 'Quick save and compact enquiry list', status: 'PASS',
+    evidence: 'No immediate enquiry re-read. Summary retains latest quote without history.' });
+
   console.log('TEST RESULTS SUMMARY:');
   console.log('----------------------------------------------------------------------');
   let passCount = 0;

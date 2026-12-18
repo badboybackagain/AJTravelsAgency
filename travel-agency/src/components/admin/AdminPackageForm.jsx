@@ -298,12 +298,10 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
         distanceFare: distance ? formData.distanceFare : undefined,
         packagePrice: distance || formData.pricingType === 'ON_REQUEST' ? 0 : parseFloat(formData.packagePrice),
       };
-      if (editingPackage) {
-        await packageApi.adminUpdate(editingPackage.id, payload);
-      } else {
-        await packageApi.adminCreate(payload);
-      }
-      onSaved?.();
+      const response = editingPackage
+        ? await packageApi.adminUpdate(editingPackage.id, payload)
+        : await packageApi.adminCreate(payload);
+      onSaved?.(response.data.data);
       onClose();
     } catch (err) {
       setError(err.response?.data?.message || 'Failed to save package. Please try again.');
@@ -375,7 +373,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
         </div>
 
         {/* Scrollable Body */}
-        <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', flex: 1, overflow: 'hidden' }}>
+        <form className="package-editor" onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', flex: 1, overflow: 'hidden' }}>
           <div style={{ padding: '1.15rem 1.25rem', overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             {error && (
               <div
@@ -434,7 +432,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                   </button>
                 ))}
               </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
+              <div className="package-photo-actions" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
                 <input
                   ref={fileInputRef}
                   type="file"
@@ -450,7 +448,8 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                   style={{ minHeight: '38px', fontSize: '0.82rem', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}
                 >
                   {uploadingImg ? <Loader2 size={14} className="animate-spin" /> : <Upload size={14} />}
-                  <span>{uploadingImg ? 'Uploading...' : formData.image ? 'Replace Image' : 'Upload Image'}</span>
+                  <span className="wide-caption">{uploadingImg ? 'Uploading...' : formData.image ? 'Replace Image' : 'Upload Image'}</span>
+                  <span className="mobile-caption">{uploadingImg ? 'Uploading…' : formData.image ? 'Replace' : 'Upload'}</span>
                 </button>
                 <button
                   type="button"
@@ -459,7 +458,7 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                   style={{ minHeight: '38px', fontSize: '0.82rem', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}
                 >
                   <ImageIcon size={14} />
-                  <span>Media Library</span>
+                  <span className="wide-caption">Media Library</span><span className="mobile-caption">Library</span>
                 </button>
                 {formData.image && (
                   <button
@@ -1074,7 +1073,8 @@ export const AdminPackageForm = ({ isOpen, onClose, onSaved, editingPackage = nu
                 style={{ minHeight: '42px', padding: '0.5rem 1.15rem', display: 'flex', alignItems: 'center', gap: '0.45rem' }}
               >
                 {saving ? <Loader2 size={16} className="animate-spin" /> : <Save size={16} />}
-                <span>{saving ? 'Saving...' : editingPackage ? 'Update Package' : 'Save Package'}</span>
+                <span className="wide-caption">{saving ? 'Saving...' : editingPackage ? 'Update Package' : 'Save Package'}</span>
+                <span className="mobile-caption">{saving ? 'Saving…' : 'Save'}</span>
               </button>
             </div>
           </div>

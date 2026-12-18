@@ -1,3 +1,4 @@
+import { useAdminPage } from './useAdminPage';
 import React, { useState, useEffect } from 'react';
 import {
   BookOpen,
@@ -24,7 +25,7 @@ import {
   X,
 } from 'lucide-react';
 import { adminBlogApi, formatMediaUrl } from '../../services/api';
-import { AdminBlogForm } from './AdminBlogForm';
+const AdminBlogForm = React.lazy(() => import('./AdminBlogForm').then(m => ({ default: m.AdminBlogForm })));
 import { AdminBlogPreviewModal } from './AdminBlogPreviewModal';
 import './admin.css';
 
@@ -162,6 +163,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
 
     return true;
   });
+  const { rows, pagination } = useAdminPage(filteredBlogs, [statusFilter, categoryFilter, search].join(':'));
 
   const featuredCount = blogs.filter((b) => b.isFeatured).length;
 
@@ -229,7 +231,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
       </div>
 
       {/* Summary Cards Grid */}
-      <div
+      <div className="blog-totals"
         style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 190px), 1fr))',
@@ -286,7 +288,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
 
       {/* Filters Bar */}
       <div
-        className="admin-card"
+        className="admin-card blog-filters"
         style={{
           padding: '1rem 1.25rem',
           marginBottom: '1.5rem',
@@ -325,7 +327,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
         </div>
 
         {/* Category & Search Controls */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', flex: 1, justifyContent: 'flex-end' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', flex: '1 1 320px', justifyContent: 'flex-end' }}>
           {/* Category Dropdown */}
           <div style={{ minWidth: '170px' }}>
             <select
@@ -378,7 +380,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
           </div>
         ) : (
           <div className="admin-table-container">
-            <table className="admin-table admin-mobile-cards">
+            <table className="admin-table admin-mobile-cards mobile-list article-list">
               <thead>
                 <tr>
                   <th style={{ width: '60px' }}>Photo</th>
@@ -393,7 +395,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                 </tr>
               </thead>
               <tbody>
-                {filteredBlogs.map((b) => (
+                {rows.map((b) => (
                   <tr key={b.id}>
                     {/* 1. Featured image thumbnail */}
                     <td data-label="Cover">
@@ -407,7 +409,7 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                           border: '1px solid #E2E8F0',
                         }}
                       >
-                        <img
+                        <img loading="lazy" decoding="async"
                           src={formatMediaUrl(b.featuredImage, '/assets/pune-to-mumbai-premium-travel-banner.webp')}
                           alt={b.title}
                           style={{ width: '100%', height: '100%', objectFit: 'cover' }}
@@ -588,21 +590,26 @@ export const AdminBlogs = ({ onBlogUpdated }) => {
                 ))}
               </tbody>
             </table>
+            {pagination}
           </div>
         )}
       </div>
 
       {/* Edit / Create Form Modal */}
-      <AdminBlogForm
-        isOpen={isFormOpen}
-        blog={editingBlog}
-        availableArticles={blogs}
-        onClose={() => setIsFormOpen(false)}
-        onSuccess={() => {
-          loadBlogs();
-          onBlogUpdated?.();
-        }}
-      />
+      {isFormOpen && (
+        <React.Suspense fallback={<div className="admin-modal-backdrop" role="status"><div className="admin-card">Loading editor…</div></div>}>
+          <AdminBlogForm
+            isOpen={isFormOpen}
+            blog={editingBlog}
+            availableArticles={blogs}
+            onClose={() => setIsFormOpen(false)}
+            onSuccess={() => {
+              loadBlogs();
+              onBlogUpdated?.();
+            }}
+          />
+        </React.Suspense>
+      )}
 
       {/* Standalone Preview Modal */}
       <AdminBlogPreviewModal

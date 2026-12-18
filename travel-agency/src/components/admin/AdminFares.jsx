@@ -1,3 +1,4 @@
+import { useAdminPage } from './useAdminPage';
 import React, { useState, useEffect } from 'react';
 import {
   Plus,
@@ -118,6 +119,7 @@ export const AdminFares = () => {
     }
     return true;
   });
+  const { rows, pagination } = useAdminPage(filteredFares, [statusFilter, tripTypeFilter, searchQuery].join(':'));
 
   return (
     <div>
@@ -146,7 +148,7 @@ export const AdminFares = () => {
       )}
 
       {/* Top Banner & Primary Action */}
-      <div className="admin-card" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1.5rem', flexWrap: 'wrap' }}>
+      <div className="admin-card mobile-tools" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1.5rem', flexWrap: 'wrap' }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
             <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
@@ -275,7 +277,7 @@ export const AdminFares = () => {
           </div>
         ) : (
           <div>
-            <table className="admin-table admin-mobile-cards">
+            <table className="admin-table admin-mobile-cards mobile-list fare-list">
               <thead>
                 <tr>
                   <th style={{ minWidth: '190px' }}>Route & Origin/Destination</th>
@@ -293,7 +295,7 @@ export const AdminFares = () => {
                 </tr>
               </thead>
               <tbody>
-                {filteredFares.map((f) => {
+                {rows.map((f) => {
                   const isActionLoading = actionLoadingId === f.id;
                   const vehicleImgUrl = f.vehicle?.image?.startsWith('/uploads')
                     ? `${API_BASE_URL}${f.vehicle.image}`
@@ -453,6 +455,7 @@ export const AdminFares = () => {
                 })}
               </tbody>
             </table>
+            {pagination}
           </div>
         )}
 

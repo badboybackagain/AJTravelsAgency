@@ -209,7 +209,9 @@ function handleMigrationPendingError(err, next) {
  * POST /api/enquiries/admin/:id/quote — Admin Prepares & Issues Quotation
  * Operates purely within the application without automatic messaging.
  */
-const prepareQuote = async (req, res, next) => {
+const prepareQuote = (req, res, next) => saveQuote(req, res, next);
+
+const saveQuote = async (req, res, next, createdEnquiry) => {
   try {
     const { id: enquiryId } = req.params;
     const {
@@ -230,7 +232,7 @@ const prepareQuote = async (req, res, next) => {
       return next(new AppError('Enquiry ID is required.', 400));
     }
 
-    const enquiry = await prisma.enquiry.findUnique({
+    const enquiry = createdEnquiry ?? await prisma.enquiry.findUnique({
       where: { id: enquiryId },
     });
 
@@ -1322,19 +1324,19 @@ const quickCreateQuote = async (req, res, next) => {
       },
     });
 
-    // Delegate to prepareQuote using the newly created enquiry; rollback enquiry if quote creation fails
+    // Reuse the newly created enquiry; rollback enquiry if quote creation fails
     req.params.id = createdEnquiry.id;
     req.body.customerName = resolvedCustomerName;
 
     const originalNext = next;
     let quoteFailed = false;
-    await prepareQuote(req, res, async (err) => {
+    await saveQuote(req, res, async (err) => {
       quoteFailed = true;
       try {
         await prisma.enquiry.delete({ where: { id: createdEnquiry.id } });
       } catch (_) {}
       return originalNext(err);
-    });
+    }, createdEnquiry);
 
     if (quoteFailed) return;
   } catch (err) {

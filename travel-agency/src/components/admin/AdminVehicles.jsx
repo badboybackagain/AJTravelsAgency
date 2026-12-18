@@ -1,3 +1,4 @@
+import { useAdminPage } from './useAdminPage';
 import React, { useState, useEffect } from 'react';
 import {
   Car,
@@ -17,7 +18,7 @@ import {
   EyeOff,
 } from 'lucide-react';
 import { vehicleApi, API_BASE_URL } from '../../services/api';
-import { AdminVehicleForm } from './AdminVehicleForm';
+const AdminVehicleForm = React.lazy(() => import('./AdminVehicleForm').then(m => ({ default: m.AdminVehicleForm })));
 import './admin.css';
 
 export const AdminVehicles = ({ onVehicleUpdated }) => {
@@ -116,6 +117,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
 
     return true;
   });
+  const { rows, pagination } = useAdminPage(filteredVehicles, [statusFilter, categoryFilter, search].join(':'));
 
   const activeCount = vehicles.filter((v) => v.isActive).length;
   const inactiveCount = vehicles.filter((v) => !v.isActive).length;
@@ -205,7 +207,8 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                 transition: 'all 0.15s ease',
               }}
             >
-              {tab.label}
+              <span className="wide-caption">{tab.label}</span>
+              <span className="mobile-caption">{tab.id === 'ALL' ? 'All' : tab.id === 'ACTIVE' ? 'Active' : 'Inactive'} ({tab.id === 'ALL' ? vehicles.length : tab.id === 'ACTIVE' ? activeCount : inactiveCount})</span>
             </button>
           ))}
         </div>
@@ -273,7 +276,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
         </div>
       ) : (
         <div className="admin-table-container">
-          <table className="admin-table admin-mobile-cards">
+          <table className="admin-table admin-mobile-cards mobile-list fleet-list">
             <thead>
               <tr>
                 <th style={{ minWidth: '200px' }}>Vehicle & Model</th>
@@ -285,7 +288,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
               </tr>
             </thead>
             <tbody>
-              {filteredVehicles.map((v) => {
+              {rows.map((v) => {
                 const isActionLoading = actionLoadingId === v.id;
                 const imgSrc = v.image?.startsWith('/uploads')
                   ? `${API_BASE_URL || ''}${v.image}`
@@ -310,7 +313,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                             flexShrink: 0,
                           }}
                         >
-                          <img
+                          <img loading="lazy" decoding="async"
                             src={imgSrc}
                             alt={v.name}
                             style={{ width: '100%', height: '100%', objectFit: 'contain' }}
@@ -439,7 +442,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                           }}
                           title="Edit Vehicle"
                         >
-                          <Edit2 size={15} />
+                          <Edit2 size={15} /><span className="mobile-caption">Edit</span>
                         </button>
 
                         <button
@@ -461,7 +464,7 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
                           }}
                           title="Deactivate Vehicle"
                         >
-                          <Trash2 size={15} />
+                          <Trash2 size={15} /><span className="mobile-caption">Deactivate</span>
                         </button>
                       </div>
                     </td>
@@ -470,19 +473,24 @@ export const AdminVehicles = ({ onVehicleUpdated }) => {
               })}
             </tbody>
           </table>
+            {pagination}
         </div>
       )}
 
       {/* Add / Edit Vehicle Modal */}
-      <AdminVehicleForm
-        isOpen={isFormOpen}
-        vehicle={editingVehicle}
-        onClose={() => setIsFormOpen(false)}
-        onSuccess={() => {
-          loadVehicles();
-          onVehicleUpdated?.();
-        }}
-      />
+      {isFormOpen && (
+        <React.Suspense fallback={<div className="admin-modal-backdrop" role="status"><div className="admin-card">Loading editor…</div></div>}>
+          <AdminVehicleForm
+            isOpen={isFormOpen}
+            vehicle={editingVehicle}
+            onClose={() => setIsFormOpen(false)}
+            onSuccess={() => {
+              loadVehicles();
+              onVehicleUpdated?.();
+            }}
+          />
+        </React.Suspense>
+      )}
     </div>
   );
 };

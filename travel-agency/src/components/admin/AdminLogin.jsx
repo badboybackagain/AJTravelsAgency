@@ -134,7 +134,7 @@ export const AdminLogin = ({ onLoginSuccess }) => {
             padding: 1.5rem 1.15rem;
             border-radius: 16px;
           }
-          .input-with-icon input {
+          .admin-login-form .input-with-icon input {
             font-size: 16px;
           }
         }

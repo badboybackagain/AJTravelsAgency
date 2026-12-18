@@ -606,7 +606,7 @@ export const AdminBlogForm = ({ isOpen, blog, onClose, onSuccess, availableArtic
           </div>
 
           {/* Section Navigation Tabs */}
-          <div
+          <div className="admin-blog-tabs"
             style={{
               display: 'flex',
               alignItems: 'center',
@@ -648,6 +648,7 @@ export const AdminBlogForm = ({ isOpen, blog, onClose, onSuccess, availableArtic
                 >
                   <Icon size={14} />
                   <span>{tab.label}</span>
+                  <span className="admin-blog-short">{tab.id === 'basic' ? 'Basics' : tab.id === 'content' ? 'Content' : 'FAQs'}</span>
                 </button>
               );
             })}

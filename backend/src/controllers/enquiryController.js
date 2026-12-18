@@ -253,19 +253,14 @@ const createEnquiry = async (req, res, next) => {
  */
 const adminGetEnquiries = async (req, res, next) => {
   try {
-    const { status, search } = req.query;
+    const { status, search, summary } = req.query;
 
     // 1. Fetch all enquiries chronologically to build a permanent, stable sequence mapping
     // (e.g. ENQ-1001, ENQ-1002, ENQ-1003...)
-    const allEnquiriesOrder = await prisma.enquiry.findMany({
-      select: { id: true, createdAt: true },
+    const sequence = Promise.resolve(prisma.enquiry.findMany({
+      select: { id: true },
       orderBy: { createdAt: 'asc' },
-    });
-
-    const idToNumberMap = new Map();
-    allEnquiriesOrder.forEach((item, index) => {
-      idToNumberMap.set(item.id, `ENQ-${1001 + index}`);
-    });
+    }));
 
     const where = {};
     if (status && status !== 'ALL' && ['NEW', 'CONTACTED', 'RESOLVED'].includes(status)) {
@@ -278,7 +273,8 @@ const adminGetEnquiries = async (req, res, next) => {
 
       // Find any enquiry IDs that match the sequence number (e.g., "1005" or "ENQ-1005")
       const matchedIds = [];
-      idToNumberMap.forEach((enqNum, id) => {
+      (await sequence).forEach(({ id }, index) => {
+        const enqNum = `ENQ-${1001 + index}`;
         if (enqNum.includes(qUpper) || enqNum.replace('ENQ-', '').includes(qUpper)) {
           matchedIds.push(id);
         }
@@ -295,24 +291,41 @@ const adminGetEnquiries = async (req, res, next) => {
       ];
     }
 
-    const enquiries = await prisma.enquiry.findMany({
+    const list = prisma.enquiry.findMany({
       where,
       include: {
         quotes: {
           orderBy: { createdAt: 'desc' },
-          include: {
-            booking: {
-              select: { id: true, status: true, fareTotal: true, createdAt: true },
+          ...(summary === '1' ? {
+            select: { id: true, status: true, bookingId: true, totalFare: true },
+          } : {
+            include: {
+              booking: {
+                select: { id: true, status: true, fareTotal: true, createdAt: true },
+              },
             },
-          },
+          }),
         },
       },
       orderBy: { createdAt: 'desc' },
       take: 100,
     });
 
+    // Only sequence-number searches need the numbering query before the list.
+    const [allEnquiriesOrder, enquiries] = await Promise.all([sequence, list]);
+    const idToNumberMap = new Map(allEnquiriesOrder.map(({ id }, index) => [id, `ENQ-${1001 + index}`]));
     const enriched = enquiries.map((enq) => {
       const enquiryNumber = idToNumberMap.get(enq.id) || `ENQ-${1000 + enquiries.length}`;
+      if (summary === '1') {
+        const { quotes, ...fields } = enq;
+        return {
+          ...unpackEnquiry(fields),
+          latestQuote: quotes.find(q => q.status !== 'SUPERSEDED') || quotes[0] || null,
+          enquiryNumber,
+          reference: enquiryNumber,
+          shortCode: enq.id.slice(-6).toUpperCase(),
+        };
+      }
       const normalizedQuotes = Array.isArray(enq.quotes)
         ? enq.quotes.map((q) => ({
             ...q,

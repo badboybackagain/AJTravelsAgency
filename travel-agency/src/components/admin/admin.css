@@ -1322,7 +1322,7 @@ textarea.admin-form-textarea,
 
 
 /* ── Responsive Breakpoints ── */
-@media (max-width: 959px) {
+@media (max-width: 1150px) {
   .admin-2col-responsive,
   .admin-blog-hero-grid {
     grid-template-columns: 1fr;
@@ -1585,4 +1585,147 @@ textarea.admin-form-textarea,
     font-size: 16px;
   }
 
+}
+
+/* Keep long customer, route and configuration text within its column. */
+.admin-layout { overflow-wrap: anywhere; }
+.admin-content, .admin-card, .admin-layout :is(form, fieldset, input, select, textarea),
+.admin-layout [style*="display: flex"] > :not(svg),
+.admin-layout [style*="display: grid"] > * { min-width: 0; }
+.admin-layout :is(input, select, textarea, img) { max-width: 100%; }
+.admin-layout button { white-space: normal; overflow-wrap: anywhere; }
+.admin-layout button svg { flex-shrink: 0; }
+.admin-layout table { scroll-margin-top: 66px; }
+.admin-layout .admin-table td { white-space: normal; overflow-wrap: anywhere; }
+.admin-layout .admin-table td [style*="text-overflow: ellipsis"] {
+  white-space: normal !important;
+  overflow: visible !important;
+}
+.admin-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: .6rem;
+  font-size: .85rem;
+}
+.admin-pagination button { min-height: 44px; padding-inline: .7rem; }
+.admin-pagination button:disabled { opacity: .55; }
+.admin-skeleton { display: grid; gap: .7rem; width: 100%; max-width: 50rem; margin-block: 1rem; }
+.admin-skeleton div { background: #e2e8f0; height: 2.75rem; border-radius: .75rem; }
+.admin-skeleton div:first-child { width: 55%; height: 1.3rem; }
+.admin-enquiry-notice {
+  position: fixed;
+  top: max(.75rem, env(safe-area-inset-top));
+  inset-inline: .75rem;
+  margin-inline: auto;
+  max-width: 36rem;
+  z-index: 11000;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.admin-enquiry-notice > :first-child { flex: 1 1 12rem; }
+.admin-enquiry-notice button { min-width: 40px; }
+.admin-quote-error { color: #991b1b; background: #fee2e2; padding: .5rem; margin-bottom: .4rem; font-size: .875rem; }
+.admin-layout .admin-quote-form .aj-quote-action-row button { justify-content: center; min-height: 44px; }
+.admin-layout .admin-quote-form .aj-quote-action-row { align-items: center; }
+.admin-layout .aj-enq-modal-dialog { overscroll-behavior: contain; }
+body:has(.admin-layout :is(.aj-enq-modal-dialog, .admin-modal-backdrop, .admin-sidebar.open)) { overflow: hidden; }
+
+@media (max-width: 1150px) {
+  .admin-layout .admin-table.admin-mobile-cards td > * { max-width: 100%; min-width: 0; }
+  .admin-layout .admin-table.admin-mobile-cards td { flex-wrap: wrap; }
+  .admin-layout .admin-table td [style*="white-space: nowrap"] { white-space: normal !important; }
+  .admin-layout .admin-table td [style*="display: flex"] { flex-wrap: wrap; }
+  .admin-layout .admin-table .admin-action-btn,
+  .admin-layout .aj-enq-action-icon { min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 900px) {
+  .admin-layout .admin-sidebar { height: 100dvh; max-width: 92vw; padding-bottom: env(safe-area-inset-bottom); }
+  .admin-layout :is(.admin-nav-item,button,select,input:not([type=checkbox],[type=radio],[type=hidden],[type=color])) {
+    min-height: 44px;
+  }
+  .admin-layout :is(.admin-mobile-menu-btn,.admin-mobile-close-btn,.admin-modal-close,.admin-header-add-btn) { min-width: 44px; }
+  .admin-layout :is(input,select,textarea), .admin-login-wrapper input { font-size: 16px !important; }
+  .admin-layout input:is([type=date],[type=time],[type=datetime-local]) { width: 100%; box-sizing: border-box; }
+  .admin-layout :is(.admin-modal-card,.admin-modal-container,.aj-enq-modal-dialog) {
+    max-height: calc(100dvh - 1.5rem) !important;
+  }
+  .admin-layout .admin-modal-footer, .admin-layout .admin-modal-header { flex-wrap: wrap; gap: .5rem; }
+  .admin-layout .admin-modal-body { min-height: 0; overscroll-behavior: contain; }
+  .admin-layout .admin-table:not(.admin-mobile-cards,.aj-enq-table) { table-layout: fixed; width: 100%; min-width: 0; }
+  .admin-layout .admin-table:not(.admin-mobile-cards,.aj-enq-table) :is(th,td) {
+    padding: .4rem .2rem; white-space: normal; font-size: .8rem;
+  }
+}
+@media (max-width: 768px) {
+  .admin-layout .aj-enq-modal-dialog .aj-admin-2col,
+  .admin-layout :is(.admin-form-grid-2,.admin-form-grid-3) { grid-template-columns: minmax(0,1fr); }
+  .admin-layout .aj-enq-modal-dialog:has(.admin-quote-form) {
+    display: flex;
+    flex-direction: column;
+    padding: .75rem !important;
+    overflow: hidden !important;
+  }
+  .admin-layout .aj-enq-modal-dialog:has(.admin-quote-form) > div:first-child {
+    flex: none; padding-bottom: .3rem !important; margin-bottom: .4rem !important;
+  }
+  .admin-quote-form { display: flex; flex-direction: column; min-height: 0; }
+  .admin-quote-fields { overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: .75rem; padding: 2px; }
+  .admin-quote-fields label { font-size: .84rem !important; }
+  .admin-layout .admin-quote-form .aj-quote-sticky-bar {
+    position: static;
+    flex: none;
+    padding: .35rem 0 env(safe-area-inset-bottom);
+  }
+  .admin-quote-form .aj-quote-sticky-bar > div:first-child { padding: .25rem .5rem !important; margin-bottom: .35rem !important; }
+  .admin-quote-form .aj-quote-action-row { display: grid !important; grid-template-columns: 1fr 1fr; gap: .35rem !important; }
+  .admin-quote-form .aj-quote-action-row button { width: 100%; padding: .45rem .25rem !important; }
+  .admin-quote-form .aj-quote-action-row [data-send-whatsapp] { grid-column: 1 / -1; }
+}
+@media (max-width: 768px) and (max-height: 540px) {
+  .admin-layout .aj-enq-modal-dialog:has(.admin-quote-form) { display: block; overflow-y: auto !important; }
+  .admin-quote-fields { overflow: visible; }
+}
+@media (max-width: 600px) {
+  .admin-layout .admin-content { padding: .65rem; }
+  .admin-layout .admin-card { padding: .8rem; }
+  .admin-layout .admin-header { gap: .35rem; }
+  .admin-layout .admin-header > div { gap: .4rem !important; }
+  .admin-layout .admin-banner { padding: .9rem; }
+  .admin-layout .admin-banner h1 { font-size: 1.2rem !important; }
+  .admin-layout .admin-stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+  .admin-layout .admin-stat-card { padding: .65rem; gap: .4rem; flex-wrap: wrap; }
+  .admin-layout .admin-stat-icon { width: 32px; height: 32px; }
+  .admin-layout .admin-stat-icon svg { width: 19px; }
+  .admin-layout .admin-stat-val { font-size: 1.2rem; }
+  .admin-layout .admin-modal-body [style*="grid-template-columns"]:not([style*="auto-fill"]),
+  .admin-layout form [style*="grid-template-columns"]:not([style*="auto-fill"]) { grid-template-columns: minmax(0,1fr) !important; }
+  .admin-layout :is(.admin-modal-body,form) [style*="grid-column: span"] { grid-column: 1 / -1 !important; }
+  .admin-layout :is(.admin-card, form, .aj-enq-modal-dialog, .admin-modal-body) [style*="display: flex"]:has(> button, > select) {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 420px) {
+  .admin-layout .admin-header .admin-live-badge { display: none; }
+  .admin-layout .admin-table.admin-mobile-cards td { text-align: left; }
+  .admin-layout .admin-table.admin-mobile-cards td[data-label]::before { width: 100%; }
+}
+.admin-blog-short { display: none; }
+@media (max-width: 960px) {
+  .admin-layout .admin-blog-tabs { width: 100%; max-width: 100%; padding: .45rem !important; flex: none; gap: .3rem !important; }
+  .admin-layout .admin-blog-tabs button { flex: 1; white-space: normal !important; font-size: .8rem !important; padding: .4rem .15rem !important; justify-content: center; }
+  .admin-blog-tabs button > :not(.admin-blog-short) { display: none !important; }
+  .admin-blog-short { display: inline; }
+  .admin-layout .admin-modal-header :is(h2,p) { white-space: normal !important; overflow: visible !important; }
+}
+.admin-vehicle-photo > div:last-child > div { flex-wrap: wrap; }
+.admin-vehicle-photo input[type=text] { flex: 1 1 140px !important; transition: border-color .15s; }
+.admin-vehicle-photo button { flex: none; }
+@media (max-width: 900px) {
+  .admin-layout .admin-vehicle-photo { flex-direction: column; }
+  .admin-vehicle-photo > div:last-child { width: 100%; }
+}
+@media (max-width: 540px) {
+  .admin-layout .admin-modal-header { padding: .55rem .75rem !important; }
+  .admin-layout .admin-modal-header h2 { font-size: 1rem !important; }
 }

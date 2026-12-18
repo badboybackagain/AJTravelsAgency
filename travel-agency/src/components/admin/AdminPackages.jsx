@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { packageApi } from '../../services/api';
 import { resolveMediaUrl } from '../../utils/mediaUtils';
-import { AdminPackageForm } from './AdminPackageForm';
+const AdminPackageForm = React.lazy(() => import('./AdminPackageForm').then(m => ({ default: m.AdminPackageForm })));
 import './admin.css';
 
 export const AdminPackages = () => {
@@ -50,9 +50,9 @@ export const AdminPackages = () => {
   const handleTogglePublish = async (pkg) => {
     setBusyId(pkg.id);
     try {
-      await packageApi.adminUpdate(pkg.id, { isPublished: !pkg.isPublished });
+      const response = await packageApi.adminUpdate(pkg.id, { isPublished: !pkg.isPublished });
       showToast(`"${pkg.name}" ${!pkg.isPublished ? 'published' : 'unpublished'}.`);
-      await loadPackages();
+      setPackages(items => items.map(item => item.id === pkg.id ? response.data.data : item));
     } catch (err) {
       showToast(err.response?.data?.message || 'Failed to update status.', 'error');
     } finally {
@@ -66,7 +66,7 @@ export const AdminPackages = () => {
     try {
       await packageApi.adminDelete(pkg.id);
       showToast(`"${pkg.name}" deleted.`);
-      await loadPackages();
+      setPackages(items => items.filter(item => item.id !== pkg.id));
     } catch (err) {
       showToast(err.response?.data?.message || 'Failed to delete package.', 'error');
     } finally {
@@ -77,7 +77,7 @@ export const AdminPackages = () => {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
       {/* Header Bar */}
-      <div
+      <div className="mobile-package-tools"
         style={{
           display: 'flex',
           flexWrap: 'wrap',
@@ -184,6 +184,7 @@ export const AdminPackages = () => {
         >
           {packages.map((pkg) => (
             <div
+              className="package-record"
               key={pkg.id}
               style={{
                 backgroundColor: '#FFFFFF',
@@ -195,7 +196,7 @@ export const AdminPackages = () => {
               }}
             >
               <div style={{ position: 'relative', height: '150px', backgroundColor: '#F1F5F9' }}>
-                <img
+                <img loading="lazy" decoding="async"
                   src={resolveMediaUrl(pkg.image)}
                   alt={pkg.name}
                   style={{ width: '100%', height: '100%', objectFit: 'cover' }}
@@ -218,7 +219,7 @@ export const AdminPackages = () => {
                 </span>
               </div>
 
-              <div style={{ padding: '0.95rem', display: 'flex', flexDirection: 'column', gap: '0.5rem', flex: 1 }}>
+              <div className="package-record-body" style={{ padding: '0.95rem', display: 'flex', flexDirection: 'column', gap: '0.5rem', flex: 1 }}>
                 <h3 style={{ margin: 0, fontSize: '1.02rem', fontWeight: 700, color: '#0F172A' }}>
                   {pkg.name}
                 </h3>
@@ -319,18 +320,24 @@ export const AdminPackages = () => {
         </div>
       )}
 
-      <AdminPackageForm
-        isOpen={isFormOpen}
-        onClose={() => {
-          setIsFormOpen(false);
-          setEditingPackage(null);
-        }}
-        onSaved={() => {
-          showToast(editingPackage ? 'Package updated.' : 'Package added.');
-          loadPackages();
-        }}
-        editingPackage={editingPackage}
-      />
+      {isFormOpen && (
+        <React.Suspense fallback={<div className="admin-modal-backdrop" role="status"><div className="admin-card">Loading editor…</div></div>}>
+          <AdminPackageForm
+            isOpen={isFormOpen}
+            onClose={() => {
+              setIsFormOpen(false);
+              setEditingPackage(null);
+            }}
+            onSaved={saved => {
+              showToast(editingPackage ? 'Package updated.' : 'Package added.');
+              setPackages(items => editingPackage
+                ? items.map(item => item.id === saved.id ? saved : item)
+                : [saved, ...items]);
+            }}
+            editingPackage={editingPackage}
+          />
+        </React.Suspense>
+      )}
     </div>
   );
 };

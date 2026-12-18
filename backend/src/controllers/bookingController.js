@@ -256,39 +256,31 @@ const adminGetBookings = async (req, res, next) => {
   try {
     const { tripType, status } = req.query;
 
-    const bookings = await prisma.booking.findMany({
-      where: {
-        ...(tripType && { tripType }),
-        ...(status && { status }),
-      },
-      include: {
-        route: {
-          include: {
-            pickupLocation: { select: { name: true, city: true } },
-            dropLocation: { select: { name: true, city: true } },
-          },
+    const compact = req.query.summary === '1';
+    const sequence = { select: { id: true }, orderBy: { createdAt: 'asc' } };
+    const [bookings, allBookingsOrder, allEnquiries] = await Promise.all([
+      prisma.booking.findMany({
+        where: {
+          ...(tripType && { tripType }),
+          ...(status && { status }),
         },
-        vehicle: { select: { name: true, category: true, image: true } },
-        localVehicle: true,
-      },
-      orderBy: { createdAt: 'desc' },
-    });
-
-    // 1. Fetch sequential booking number mapping (e.g. BK-1001, BK-1002...)
-    const allBookingsOrder = await prisma.booking.findMany({
-      select: { id: true, createdAt: true },
-      orderBy: { createdAt: 'asc' },
-    });
+        include: {
+          route: compact
+            ? { select: { routeName: true, pickupLocation: { select: { name: true } }, dropLocation: { select: { name: true } } } }
+            : { include: { pickupLocation: { select: { name: true, city: true } }, dropLocation: { select: { name: true, city: true } } } },
+          vehicle: { select: compact ? { name: true } : { name: true, category: true, image: true } },
+          localVehicle: compact ? { select: { name: true } } : true,
+        },
+        orderBy: { createdAt: 'desc' },
+      }),
+      prisma.booking.findMany(sequence),
+      prisma.enquiry.findMany(sequence),
+    ]);
     const bookingNumberMap = new Map();
     allBookingsOrder.forEach((item, index) => {
       bookingNumberMap.set(item.id, `BK-${1001 + index}`);
     });
 
-    // 2. Fetch sequential enquiry mapping (e.g. ENQ-1001, ENQ-1002...)
-    const allEnquiries = await prisma.enquiry.findMany({
-      select: { id: true, createdAt: true },
-      orderBy: { createdAt: 'asc' },
-    });
     const enquiryMap = new Map();
     allEnquiries.forEach((item, index) => {
       enquiryMap.set(item.id, `ENQ-${1001 + index}`);

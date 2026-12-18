@@ -1,3 +1,4 @@
+import { useAdminPage } from './useAdminPage';
 import React, { useState, useEffect, useCallback } from 'react';
 import {
   Calendar,
@@ -106,23 +107,24 @@ export const AdminBookings = () => {
   const [updatingId, setUpdatingId] = useState(null);
 
   // Deterministic, crystal-clear Booking ID formatter (e.g. BK-1001, BK-1002...)
+  const fallbackIds = React.useMemo(() => {
+    if (bookings.every(item => item.bookingNumber)) return new Map();
+    const ordered = [...bookings].sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+    return new Map(ordered.map((item, i) => [item.id, 'BK-' + (1001 + i)]));
+  }, [bookings]);
   const getBookingDisplayId = useCallback((b) => {
     if (!b) return 'N/A';
     if (b.bookingNumber) return b.bookingNumber;
-    if (bookings && bookings.length > 0) {
-      const sorted = [...bookings].sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
-      const idx = sorted.findIndex((item) => item.id === b.id);
-      if (idx !== -1) return `BK-${1001 + idx}`;
-    }
+    if (fallbackIds.has(b.id)) return fallbackIds.get(b.id);
     return `BK-${b.id ? b.id.slice(-4).toUpperCase() : '1001'}`;
-  }, [bookings]);
+  }, [fallbackIds]);
   const [feedbackMsg, setFeedbackMsg] = useState(null);
 
   const fetchBookings = async () => {
     setLoading(true);
     setError('');
     try {
-      const res = await bookingApi.adminGetAll();
+      const res = await bookingApi.adminGetAll({ summary: 1 });
       setBookings(res.data?.data || []);
     } catch (err) {
       setError(err.response?.data?.message || err.message || 'Failed to load bookings');
@@ -176,6 +178,8 @@ export const AdminBookings = () => {
     );
   });
 
+  const { rows, pagination } = useAdminPage(filteredBookings, searchQuery);
+
   const payToDriverCount = bookings.filter((b) => {
     const pay = resolvePaymentDisplay(b);
     return pay.statusLabel === 'PAY TO DRIVER';
@@ -190,7 +194,7 @@ export const AdminBookings = () => {
     <div>
       {/* Top Banner */}
       <div
-        className="admin-card"
+        className="admin-card mobile-tools"
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -342,7 +346,7 @@ export const AdminBookings = () => {
           </div>
         ) : (
           <div style={{ width: '100%' }}>
-            <table className="admin-table admin-mobile-cards aj-bookings-table">
+            <table className="admin-table admin-mobile-cards mobile-list booking-list aj-bookings-table">
               <thead>
                 <tr>
                   <th style={{ width: '13%' }}>Booking ID</th>
@@ -355,7 +359,7 @@ export const AdminBookings = () => {
                 </tr>
               </thead>
               <tbody>
-                {filteredBookings.map((b) => {
+                {rows.map((b) => {
                   const displayId = getBookingDisplayId(b);
 
                   const bookingDate = new Date(b.createdAt).toLocaleDateString('en-IN', {
@@ -571,7 +575,7 @@ export const AdminBookings = () => {
                               textDecoration: 'none',
                             }}
                           >
-                            <MessageSquare size={15} />
+                            <MessageSquare size={15} /><span className="mobile-caption">WhatsApp</span>
                           </a>
 
                           <a
@@ -591,7 +595,7 @@ export const AdminBookings = () => {
                               textDecoration: 'none',
                             }}
                           >
-                            <Phone size={15} />
+                            <Phone size={15} /><span className="mobile-caption">Call</span>
                           </a>
                         </div>
                       </td>
@@ -600,6 +604,7 @@ export const AdminBookings = () => {
                 })}
               </tbody>
             </table>
+            {pagination}
           </div>
         )}
       </div>

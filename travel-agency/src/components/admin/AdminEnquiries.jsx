@@ -1,3 +1,4 @@
+import { useAdminPage } from './useAdminPage';
 import React, { useState, useEffect, useCallback } from 'react';
 import {
   Calendar,
@@ -159,9 +160,12 @@ export const AdminEnquiries = () => {
 
   // Step 3 Quotation Workflow State
   const [selectedEnquiryQuotes, setSelectedEnquiryQuotes] = useState([]);
+  const [historyError, setHistoryError] = useState(false);
   const [loadingQuotes, setLoadingQuotes] = useState(false);
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
   const [isQuickQuoteMode, setIsQuickQuoteMode] = useState(false);
+  const saving = React.useRef(false);
+  const quoteRequest = React.useRef(0);
   const [submittingQuote, setSubmittingQuote] = useState(false);
   const [whatsappRetry, setWhatsappRetry] = useState(null);
   const [updatingQuoteId, setUpdatingQuoteId] = useState(null);
@@ -183,21 +187,20 @@ export const AdminEnquiries = () => {
   });
 
   // Simple, professional, stable Enquiry ID formatter (e.g. ENQ-1005, ENQ-1004...)
+  const fallbackIds = React.useMemo(() => {
+    if (enquiries.every(item => item.enquiryNumber)) return new Map();
+    const ordered = [...enquiries].sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+    return new Map(ordered.map((item, i) => [item.id, 'ENQ-' + (1001 + i)]));
+  }, [enquiries]);
   const getEnquiryDisplayId = useCallback((enq) => {
     if (!enq) return 'N/A';
     if (enq.enquiryNumber) return enq.enquiryNumber;
     if (enq.reference) return enq.reference;
 
     // Stable deterministic fallback based on chronological order in enquiries list
-    if (enquiries && enquiries.length > 0) {
-      const sorted = [...enquiries].sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
-      const idx = sorted.findIndex((item) => item.id === enq.id);
-      if (idx !== -1) {
-        return `ENQ-${1001 + idx}`;
-      }
-    }
+    if (fallbackIds.has(enq.id)) return fallbackIds.get(enq.id);
     return `ENQ-${enq.id ? enq.id.slice(-4).toUpperCase() : '1001'}`;
-  }, [enquiries]);
+  }, [fallbackIds]);
   const [quoteError, setQuoteError] = useState('');
   const [midnightPolicyManual, setMidnightPolicyManual] = useState(false);
 
@@ -230,9 +233,12 @@ export const AdminEnquiries = () => {
   const [quoteForm, setQuoteForm] = useState(createEmptyQuoteForm);
 
   const loadQuotesForEnquiry = async (enquiryId, { silent = false } = {}) => {
-    if (!silent) setLoadingQuotes(true);
+    const request = ++quoteRequest.current;
+    setHistoryError(false);
+    setLoadingQuotes(!silent);
     try {
       const res = await quoteApi.adminGetQuotes(enquiryId);
+      if (request !== quoteRequest.current) return;
       const loaded = res.data?.data || [];
       setSelectedEnquiryQuotes(loaded);
       const activeQuote = loaded.find((q) => q.status !== 'SUPERSEDED') || loaded[0] || null;
@@ -243,23 +249,24 @@ export const AdminEnquiries = () => {
       );
     } catch (err) {
       console.warn('Could not load quotes:', err.response?.data?.message || err.message);
-      if (!silent) setSelectedEnquiryQuotes([]);
+      if (request === quoteRequest.current) {
+        setSelectedEnquiryQuotes([]);
+        setHistoryError(true);
+      }
     } finally {
-      if (!silent) setLoadingQuotes(false);
+      if (request === quoteRequest.current) setLoadingQuotes(false);
     }
   };
 
   useEffect(() => {
     if (selectedEnquiry?.id) {
-      const hasPreloaded = Array.isArray(selectedEnquiry.quotes) && selectedEnquiry.quotes.length > 0;
-      if (hasPreloaded) {
-        setSelectedEnquiryQuotes(selectedEnquiry.quotes);
-      }
-      loadQuotesForEnquiry(selectedEnquiry.id, { silent: hasPreloaded });
+      setSelectedEnquiryQuotes([]);
+      loadQuotesForEnquiry(selectedEnquiry.id);
     } else {
       setSelectedEnquiryQuotes([]);
       setViewingQuote(null);
     }
+    return () => { quoteRequest.current++; };
   }, [selectedEnquiry?.id]);
 
   const handleOpenQuoteModal = (enq) => {
@@ -399,7 +406,7 @@ export const AdminEnquiries = () => {
 
   const handleSubmitQuote = async (e) => {
     e.preventDefault();
-    if (submittingQuote) return;
+    if (saving.current) return;
     const sendOnWhatsApp = e.nativeEvent?.submitter?.dataset?.sendWhatsapp === 'true';
     if (!isQuickQuoteMode && !selectedEnquiry) return;
     setQuoteError('');
@@ -470,6 +477,7 @@ export const AdminEnquiries = () => {
       try { whatsappTab.opener = null; } catch (_) {}
     }
     setWhatsappRetry(null);
+    saving.current = true;
     setSubmittingQuote(true);
     try {
       const payload = {
@@ -536,6 +544,8 @@ export const AdminEnquiries = () => {
         }, savedQuote);
         setIsQuoteModalOpen(false);
         setIsQuickQuoteMode(false);
+        setFeedbackMsg({ type: 'success', text: 'Quick quotation saved.' });
+        setTimeout(() => setFeedbackMsg(null), 5000);
         fetchEnquiries();
         return;
       }
@@ -585,7 +595,7 @@ export const AdminEnquiries = () => {
 
       setFeedbackMsg({
         type: 'success',
-        text: `Quotation saved for ₹${calculatePreviewTotal().toLocaleString('en-IN')} and added to history. WhatsApp opened for sending.`,
+        text: `Quotation saved for ₹${calculatePreviewTotal().toLocaleString('en-IN')} and added to history.`,
       });
       setTimeout(() => setFeedbackMsg(null), 6000);
     } catch (err) {
@@ -593,6 +603,7 @@ export const AdminEnquiries = () => {
       console.error('Failed to create quote:', err);
       setQuoteError(err.response?.data?.message || 'Failed to save quotation. Please check inputs and try again.');
     } finally {
+      saving.current = false;
       setSubmittingQuote(false);
     }
   };
@@ -608,11 +619,11 @@ export const AdminEnquiries = () => {
   };
 
   const handleDownloadQuotePdf = async (enquiryId, quote) => {
-    if (!enquiryId || !quote?.id) return;
+    if (!enquiryId || !quote?.id || downloadingPdfId) return;
     setDownloadingPdfId(quote.id);
     try {
       const res = await quoteApi.adminDownloadPdf(enquiryId, quote.id);
-      const blob = new Blob([res.data], { type: 'application/pdf' });
+      const blob = res.data instanceof Blob ? res.data : new Blob([res.data], { type: 'application/pdf' });
       const url = window.URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
@@ -758,7 +769,7 @@ export const AdminEnquiries = () => {
     setLoading(true);
     setError('');
     try {
-      const res = await enquiryApi.adminGetAll();
+      const res = await enquiryApi.adminGetAll({ summary: 1 });
       setEnquiries(res.data?.data || []);
     } catch (err) {
       console.error('Failed to load enquiries:', err);
@@ -824,6 +835,8 @@ export const AdminEnquiries = () => {
     );
   });
 
+  const { rows, pagination } = useAdminPage(filteredEnquiries, statusFilter + ':' + searchQuery);
+
   const countNew = enquiries.filter((e) => e.status === 'NEW').length;
   const countContacted = enquiries.filter((e) => e.status === 'CONTACTED').length;
   const countResolved = enquiries.filter((e) => e.status === 'RESOLVED').length;
@@ -855,7 +868,7 @@ export const AdminEnquiries = () => {
         .aj-enq-table th {
           font-size: 0.66rem;
         }
-        @media (max-width: 959px) {
+        @media (max-width: 1150px) {
           .aj-enq-table-wrap {
             background: transparent;
           }
@@ -939,7 +952,7 @@ export const AdminEnquiries = () => {
       `}</style>
 
       {/* Top Banner */}
-      <div className="admin-card" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', flexWrap: 'wrap', marginBottom: '1.25rem' }}>
+      <div className="admin-card mobile-tools" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', flexWrap: 'wrap', marginBottom: '1.25rem' }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
             <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
@@ -979,24 +992,12 @@ export const AdminEnquiries = () => {
               setIsQuickQuoteMode(true);
               setSelectedEnquiry(null);
               setQuoteError('');
-              setQuoteForm((prev) => ({
-                ...prev,
-                customerName: '',
-                customerPhone: '',
+              setMidnightPolicyManual(false);
+              setQuoteForm({
+                ...createEmptyQuoteForm(),
                 pickupLocation: 'Pune',
-                destination: '',
                 pickupDate: new Date().toISOString().split('T')[0],
-                returnDate: '',
-                vehicleType: 'Sedan',
-                customVehicleName: '',
-                tripType: 'ONE_WAY',
-                rentalType: 'WITH_DRIVER',
-                pricingType: 'FIXED',
-                rateAmount: '',
-                kmCovered: '',
-                extraKmCharge: '',
-                additionalInfo: '',
-              }));
+              });
               setIsQuoteModalOpen(true);
             }}
             className="admin-btn-primary"
@@ -1019,8 +1020,8 @@ export const AdminEnquiries = () => {
       </div>
 
       {/* Floating Feedback Alert */}
-      {feedbackMsg && (
-        <div style={{
+      {feedbackMsg && !whatsappRetry && (
+        <div role="status" className="admin-enquiry-notice" style={{
           padding: '0.75rem 1rem',
           borderRadius: '10px',
           marginBottom: '1rem',
@@ -1039,6 +1040,7 @@ export const AdminEnquiries = () => {
             <span>{feedbackMsg.text}</span>
           </div>
           <button
+            aria-label="Dismiss notification"
             onClick={() => setFeedbackMsg(null)}
             style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'inherit', padding: 0 }}
           >
@@ -1047,7 +1049,7 @@ export const AdminEnquiries = () => {
         </div>
       )}
       {whatsappRetry && (
-        <div role="status" style={{ display: 'flex', alignItems: 'center', gap: '.75rem', marginBottom: '1rem', padding: '.75rem 1rem', borderRadius: 10, background: '#EFF6FF', border: '1px solid #BFDBFE', color: '#1E40AF', fontSize: '.84rem' }}>
+        <div role="status" className="admin-enquiry-notice" style={{ display: 'flex', alignItems: 'center', gap: '.75rem', marginBottom: '1rem', padding: '.75rem 1rem', borderRadius: 10, background: '#EFF6FF', border: '1px solid #BFDBFE', color: '#1E40AF', fontSize: '.84rem' }}>
           <span>Quotation saved. Open WhatsApp to send it to the customer.</span>
           <a href={whatsappRetry.url} target="_blank" rel="noopener noreferrer" onClick={() => setWhatsappRetry(null)} style={{ color: '#1D4ED8', fontWeight: 700, whiteSpace: 'nowrap' }}>Open WhatsApp</a>
           <button type="button" aria-label="Dismiss WhatsApp notice" onClick={() => setWhatsappRetry(null)} style={{ marginLeft: 'auto', background: 'none', border: 0, cursor: 'pointer', color: 'inherit' }}><X size={15} /></button>
@@ -1060,7 +1062,7 @@ export const AdminEnquiries = () => {
           <Search size={16} className="admin-search-icon" />
           <input
             type="text"
-            placeholder="Search name, phone, pickup, drop..."
+            placeholder="Search customer or route"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             className="admin-search-input"
@@ -1072,28 +1074,28 @@ export const AdminEnquiries = () => {
             onClick={() => setStatusFilter('ALL')}
             className={`admin-filter-btn ${statusFilter === 'ALL' ? 'active' : ''}`}
           >
-            All ({enquiries.length})
+            All <span>({enquiries.length})</span>
           </button>
           <button
             onClick={() => setStatusFilter('NEW')}
             className={`admin-filter-btn ${statusFilter === 'NEW' ? 'active' : ''}`}
             style={{ color: statusFilter === 'NEW' ? '#B45309' : undefined }}
           >
-            New ({countNew})
+            New <span>({countNew})</span>
           </button>
           <button
             onClick={() => setStatusFilter('CONTACTED')}
             className={`admin-filter-btn ${statusFilter === 'CONTACTED' ? 'active' : ''}`}
             style={{ color: statusFilter === 'CONTACTED' ? '#0369A1' : undefined }}
           >
-            Contacted ({countContacted})
+            Contacted <span>({countContacted})</span>
           </button>
           <button
             onClick={() => setStatusFilter('RESOLVED')}
             className={`admin-filter-btn ${statusFilter === 'RESOLVED' ? 'active' : ''}`}
             style={{ color: statusFilter === 'RESOLVED' ? '#15803D' : undefined }}
           >
-            Resolved ({countResolved})
+            Resolved <span>({countResolved})</span>
           </button>
         </div>
       </div>
@@ -1131,7 +1133,7 @@ export const AdminEnquiries = () => {
           </div>
         ) : (
           <div className="aj-enq-table-wrap">
-            <table className="admin-table aj-enq-table">
+            <table className="admin-table aj-enq-table mobile-list lead-list">
               <colgroup>
                 <col style={{ width: '9.5%' }} />
                 <col style={{ width: '14%' }} />
@@ -1155,7 +1157,7 @@ export const AdminEnquiries = () => {
                 </tr>
               </thead>
               <tbody>
-                {filteredEnquiries.map((enq) => {
+                {rows.map((enq) => {
                   const createdDate = new Date(enq.createdAt).toLocaleDateString('en-IN', {
                     day: 'numeric',
                     month: 'short',
@@ -1176,7 +1178,7 @@ export const AdminEnquiries = () => {
                   return (
                     <tr key={enq.id}>
                       {/* Enquiry ID & Received Timestamp */}
-                      <td>
+                      <td className="lead-reference">
                         <div style={{ display: 'inline-flex', alignItems: 'center', maxWidth: '100%' }}>
                           <span style={{
                             fontWeight: 800,
@@ -1199,7 +1201,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Customer Details */}
-                      <td>
+                      <td className="lead-customer">
                         <div style={{ fontWeight: 700, color: '#0F172A', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                           <User size={13} color="#0284C7" />
                           <span>{enq.name || 'Guest User'}</span>
@@ -1233,7 +1235,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Route */}
-                      <td>
+                      <td className="lead-route">
                         <div style={{ fontWeight: 700, color: '#0F172A', display: 'flex', alignItems: 'flex-start', gap: '0.3rem', fontSize: '0.78rem', lineHeight: 1.35 }}>
                           <MapPin size={12} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
                           <span>{enq.pickup} <span style={{ color: '#94A3B8' }}>➔</span> {enq.destination}</span>
@@ -1241,7 +1243,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Travel Date */}
-                      <td>
+                      <td className="lead-date">
                         <div style={{ fontSize: '0.75rem', color: '#334155', fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: '0.3rem' }}>
                           <Calendar size={12} color="#94A3B8" style={{ flexShrink: 0, marginTop: '2px' }} />
                           <span>{enq.travelDate || 'Flexible'}</span>
@@ -1249,7 +1251,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Preferred Vehicle */}
-                      <td>
+                      <td className="lead-vehicle">
                         <div style={{ fontSize: '0.75rem', color: '#0F172A', fontWeight: 600, display: 'flex', alignItems: 'flex-start', gap: '0.3rem' }}>
                           <Car size={12} color="#64748B" style={{ flexShrink: 0, marginTop: '2px' }} />
                           <span>{enq.vehicle || 'Any Cab'}</span>
@@ -1257,7 +1259,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Latest Saved Quotation Summary */}
-                      <td>
+                      <td className="lead-amount">
                         {(() => {
                           const lq = enq.latestQuote || (Array.isArray(enq.quotes) ? enq.quotes.find((q) => q.status !== 'SUPERSEDED') || enq.quotes[0] : null);
                           if (!lq) {
@@ -1305,9 +1307,10 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Interactive Status Selector */}
-                      <td>
+                      <td className="lead-status">
                         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', maxWidth: '100%' }}>
                           <select
+                            aria-label={`Status for ${displayId}`}
                             value={enq.status}
                             disabled={isUpdatingThis}
                             onChange={(e) => handleStatusChange(enq.id, e.target.value)}
@@ -1335,7 +1338,7 @@ export const AdminEnquiries = () => {
                       </td>
 
                       {/* Quick Contact & Details Actions */}
-                      <td style={{ textAlign: 'right' }}>
+                      <td className="lead-actions" style={{ textAlign: 'right' }}>
                         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', flexWrap: 'nowrap' }}>
                           {cleanPhone && (
                             <>
@@ -1357,7 +1360,7 @@ export const AdminEnquiries = () => {
                                   textDecoration: 'none'
                                 }}
                               >
-                                <MessageSquare size={12} />
+                                <MessageSquare size={12} /><span className="mobile-caption">WhatsApp</span>
                               </a>
 
                               <a
@@ -1376,7 +1379,7 @@ export const AdminEnquiries = () => {
                                   textDecoration: 'none'
                                 }}
                               >
-                                <Phone size={12} />
+                                <Phone size={12} /><span className="mobile-caption">Call</span>
                               </a>
                             </>
                           )}
@@ -1398,7 +1401,7 @@ export const AdminEnquiries = () => {
                               cursor: 'pointer'
                             }}
                           >
-                            <Eye size={12} />
+                            <Eye size={12} /><span className="mobile-caption">View</span>
                           </button>
                         </div>
                       </td>
@@ -1408,6 +1411,7 @@ export const AdminEnquiries = () => {
                 })}
               </tbody>
             </table>
+            {pagination}
           </div>
         )}
       </div>
@@ -1578,6 +1582,11 @@ export const AdminEnquiries = () => {
                 <div style={{ textAlign: 'center', padding: '0.85rem', color: '#94A3B8', fontSize: '0.76rem' }}>
                   Loading quotations...
                 </div>
+              ) : historyError ? (
+                <div role="alert" className="admin-quote-error">
+                  Could not load quotations.{' '}
+                  <button className="admin-btn-secondary" onClick={() => loadQuotesForEnquiry(selectedEnquiry.id)}>Retry</button>
+                </div>
               ) : selectedEnquiryQuotes.length === 0 ? (
                 <div style={{ padding: '0.75rem', borderRadius: '8px', backgroundColor: '#F8FAFC', textAlign: 'center', fontSize: '0.78rem', color: '#64748B' }}>
                   No quotation issued yet. Click <strong>Prepare Quotation</strong> above to create and send one.
@@ -1600,6 +1609,7 @@ export const AdminEnquiries = () => {
                     return (
                       <div
                         key={q.id}
+                        className="quote-history-item"
                         style={{
                           borderRadius: '10px',
                           border: isAccepted ? '1.5px solid #86EFAC' : '1px solid #E2E8F0',
@@ -1692,7 +1702,7 @@ export const AdminEnquiries = () => {
 
                             <button
                               type="button"
-                              disabled={downloadingPdfId === q.id}
+                              disabled={Boolean(downloadingPdfId)}
                               onClick={() => handleDownloadQuotePdf(selectedEnquiry.id, q)}
                               style={{
                                 padding: '0.28rem 0.6rem',
@@ -1709,7 +1719,7 @@ export const AdminEnquiries = () => {
                               }}
                             >
                               {downloadingPdfId === q.id ? <Loader2 size={12} className="animate-spin" /> : <Download size={12} />}
-                              <span>Download PDF</span>
+                              <span>{downloadingPdfId ? 'Preparing PDF…' : 'Download PDF'}</span>
                             </button>
 
                             <button
@@ -1814,7 +1824,7 @@ export const AdminEnquiries = () => {
             </div>
 
             {/* Quick Contact Row */}
-            <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <div className="history-contact" style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
               <a
                 href={`https://wa.me/${formatWaPhoneNumber(selectedEnquiry.phone)}?text=${encodeURIComponent(
                   `Hello ${selectedEnquiry.name || 'Customer'}, thank you for contacting AJ Travels Pune regarding your trip from ${selectedEnquiry.pickup} to ${selectedEnquiry.destination}.`
@@ -1904,6 +1914,7 @@ export const AdminEnquiries = () => {
               </h2>
               <button
                 type="button"
+                aria-label="Close quotation"
                 onClick={() => !submittingQuote && setIsQuoteModalOpen(false)}
                 style={{ width: '30px', height: '30px', borderRadius: '8px', border: '1px solid #E2E8F0', background: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', color: '#64748B' }}
               >
@@ -1911,14 +1922,8 @@ export const AdminEnquiries = () => {
               </button>
             </div>
 
-            {quoteError && (
-              <div style={{ padding: '0.55rem 0.75rem', borderRadius: '8px', marginBottom: '0.85rem', backgroundColor: '#FEE2E2', color: '#991B1B', fontSize: '0.78rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-                <AlertCircle size={15} />
-                <span>{quoteError}</span>
-              </div>
-            )}
-
-            <form onSubmit={handleSubmitQuote}>
+            <form className="admin-quote-form" onSubmit={handleSubmitQuote} aria-busy={submittingQuote}>
+              <div className="admin-quote-fields">
               {/* Customer & Trip Details */}
               <div className="aj-admin-2col" style={{ marginBottom: '0.85rem' }}>
                 <div>
@@ -1926,7 +1931,7 @@ export const AdminEnquiries = () => {
                     Mobile / WhatsApp Number *
                   </label>
                   <input
-                    type="tel"
+                    type="tel" inputMode="tel"
                     required
                     placeholder="10-digit mobile number"
                     value={quoteForm.customerPhone}
@@ -2167,7 +2172,7 @@ export const AdminEnquiries = () => {
                 )}
               </div>
 
-              {/* Pricing & Kilometre Inputs */}
+              <h3 className="mobile-caption quote-group-title">Pricing &amp; kilometres</h3>
               <div className="aj-admin-2col" style={{ paddingTop: '0.75rem', borderTop: '1px solid #E2E8F0', marginBottom: '0.85rem' }}>
                 <div>
                   <label style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.2rem' }}>
@@ -2179,7 +2184,7 @@ export const AdminEnquiries = () => {
                     )}
                   </label>
                   <input
-                    type="number"
+                    type="number" inputMode="decimal"
                     required
                     min="1"
                     step="any"
@@ -2195,13 +2200,13 @@ export const AdminEnquiries = () => {
 
                 <div>
                   <label style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.2rem' }}>
-                    Extra KM Charge (₹/km)
+                    <span className="wide-caption">Extra KM Charge (₹/km)</span><span className="mobile-caption">Extra ₹/km</span>
                   </label>
                   <input
-                    type="number"
+                    type="number" inputMode="decimal"
                     min="0"
                     step="any"
-                    placeholder="Optional e.g. 15"
+                    placeholder="e.g. 15"
                     value={quoteForm.extraKmCharge}
                     onChange={(e) => {
                       setQuoteError('');
@@ -2221,10 +2226,10 @@ export const AdminEnquiries = () => {
                     )}
                   </label>
                   <input
-                    type="number"
+                    type="number" inputMode="decimal"
                     min="0"
                     step="any"
-                    placeholder="Optional e.g. 250"
+                    placeholder="e.g. 250"
                     value={quoteForm.kmCovered}
                     onChange={(e) => {
                       setQuoteError('');
@@ -2236,7 +2241,7 @@ export const AdminEnquiries = () => {
 
                 <div>
                   <label style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.2rem' }}>
-                    KM Allowance Type
+                    <span className="wide-caption">KM Allowance Type</span><span className="mobile-caption">KM allowance</span>
                   </label>
                   <select
                     value={quoteForm.kmAllowanceType}
@@ -2253,6 +2258,7 @@ export const AdminEnquiries = () => {
               </div>
 
               {/* Additional Charges */}
+              <h3 className="mobile-caption quote-group-title">Additional charges</h3>
               <div className="aj-admin-2col" style={{ paddingTop: '0.75rem', borderTop: '1px solid #E2E8F0', marginBottom: '0.85rem' }}>
                 <div>
                   <label style={{ fontSize: '0.72rem', fontWeight: 700, color: '#475569', display: 'block', marginBottom: '0.2rem' }}>
@@ -2272,7 +2278,7 @@ export const AdminEnquiries = () => {
                   </select>
                   {quoteForm.charges.toll.status === 'FIXED' && (
                     <input
-                      type="number"
+                      type="number" inputMode="decimal"
                       min="0"
                       step="any"
                       required
@@ -2302,7 +2308,7 @@ export const AdminEnquiries = () => {
                   </select>
                   {quoteForm.charges.parking.status === 'FIXED' && (
                     <input
-                      type="number"
+                      type="number" inputMode="decimal"
                       min="0"
                       step="any"
                       required
@@ -2333,7 +2339,7 @@ export const AdminEnquiries = () => {
                     </select>
                     {quoteForm.charges.driverFood.status === 'FIXED' && (
                       <input
-                        type="number"
+                        type="number" inputMode="decimal"
                         min="0"
                         step="any"
                         required
@@ -2364,7 +2370,7 @@ export const AdminEnquiries = () => {
                   </select>
                   {quoteForm.charges.fuel.status === 'FIXED' && (
                     <input
-                      type="number"
+                      type="number" inputMode="decimal"
                       min="0"
                       step="any"
                       required
@@ -2384,7 +2390,7 @@ export const AdminEnquiries = () => {
                 </label>
                 <input
                   type="text"
-                  placeholder="Optional instructions or special notes for customer"
+                  placeholder="Customer notes"
                   value={quoteForm.additionalInfo}
                   onChange={(e) => setQuoteForm((p) => ({ ...p, additionalInfo: e.target.value }))}
                   style={{ width: '100%', padding: '0.48rem 0.55rem', borderRadius: '8px', border: '1px solid #CBD5E1', fontSize: '0.82rem', boxSizing: 'border-box' }}
@@ -2428,6 +2434,7 @@ export const AdminEnquiries = () => {
                 </span>
               </label>
 
+              </div>
               {/* Sticky Live Total & Action Bar */}
               <div className="aj-quote-sticky-bar">
                 <div style={{
@@ -2450,6 +2457,7 @@ export const AdminEnquiries = () => {
                   </span>
                 </div>
 
+                {quoteError && <div className="admin-quote-error" role="alert">{quoteError}</div>}
                 <div className="aj-quote-action-row" style={{ display: 'flex', gap: '0.65rem', justifyContent: 'flex-end', flexWrap: 'wrap' }}>
                   <button
                     type="button"
@@ -2469,6 +2477,9 @@ export const AdminEnquiries = () => {
                     Cancel
                   </button>
 
+                  <button type="submit" className="admin-btn-primary" disabled={submittingQuote}>
+                    {submittingQuote ? 'Saving…' : 'Save Only'}
+                  </button>
                   <button
                     type="submit"
                     data-send-whatsapp="true"
@@ -2488,7 +2499,7 @@ export const AdminEnquiries = () => {
                     }}
                   >
                     {submittingQuote ? <Loader2 size={15} className="animate-spin" /> : <MessageSquare size={15} />}
-                    <span>Save &amp; Send on WhatsApp</span>
+                    <span>{submittingQuote ? 'Saving…' : 'Save & Send on WhatsApp'}</span>
                   </button>
                 </div>
               </div>
@@ -2766,10 +2777,10 @@ export const AdminEnquiries = () => {
               )}
 
               {/* Modal Footer Actions */}
-              <div style={{ display: 'flex', gap: '0.5rem', justifyContent: 'flex-end', flexWrap: 'wrap', paddingTop: '0.75rem', borderTop: '1px solid #E2E8F0' }}>
+              <div className="quote-preview-actions" style={{ display: 'flex', gap: '0.5rem', justifyContent: 'flex-end', flexWrap: 'wrap', paddingTop: '0.75rem', borderTop: '1px solid #E2E8F0' }}>
                 <button
                   type="button"
-                  disabled={downloadingPdfId === viewingQuote.id}
+                  disabled={Boolean(downloadingPdfId)}
                   onClick={() => handleDownloadQuotePdf(selectedEnquiry.id, viewingQuote)}
                   style={{
                     padding: '0.5rem 0.9rem',
@@ -2786,7 +2797,7 @@ export const AdminEnquiries = () => {
                   }}
                 >
                   {downloadingPdfId === viewingQuote.id ? <Loader2 size={14} className="animate-spin" /> : <Download size={14} />}
-                  <span>Download PDF</span>
+                  <span>{downloadingPdfId ? 'Preparing PDF…' : 'Download PDF'}</span>
                 </button>
 
                 <button
@@ -2931,7 +2942,7 @@ export const AdminEnquiries = () => {
                     WhatsApp / Mobile Number *
                   </label>
                   <input
-                    type="tel"
+                    type="tel" inputMode="tel"
                     required
                     placeholder="e.g. 9876543210"
                     value={newEnquiryForm.phone}

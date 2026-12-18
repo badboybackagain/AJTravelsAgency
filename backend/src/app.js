@@ -140,6 +140,10 @@ const requireDatabase = (req, res, next) => {
   next();
 };
 
+app.use('/api', (req, res, next) => {
+  if (req.headers.authorization) res.set('Cache-Control', 'private, no-store');
+  next();
+});
 app.use('/api', requireDatabase);
 
 app.use('/api/auth', authRoutes);

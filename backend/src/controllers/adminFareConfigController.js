@@ -13,20 +13,14 @@ const toNum = (val, fallback = 0) => {
 /**
  * GET /api/fares/admin/configs — List all unified fare configurations
  */
-// In-memory caching for admin fare configs & dashboard stats
+// In-memory caching for admin fare configs
 let adminFareConfigsCache = null;
 let adminFareConfigsCacheTime = 0;
 const ADMIN_FARE_CONFIGS_CACHE_TTL = 45000; // 45 seconds
 
-let dashboardStatsCache = null;
-let dashboardStatsCacheTime = 0;
-const DASHBOARD_STATS_CACHE_TTL = 30000; // 30 seconds
-
 const invalidateAdminFareConfigCache = () => {
   adminFareConfigsCache = null;
   adminFareConfigsCacheTime = 0;
-  dashboardStatsCache = null;
-  dashboardStatsCacheTime = 0;
 };
 
 const listFareConfigs = async (req, res, next) => {
@@ -927,11 +921,6 @@ const duplicateFareConfig = async (req, res, next) => {
  */
 const getDashboardStats = async (req, res, next) => {
   try {
-    const now = Date.now();
-    if (dashboardStatsCache && (now - dashboardStatsCacheTime < DASHBOARD_STATS_CACHE_TTL)) {
-      return res.json({ success: true, data: dashboardStatsCache });
-    }
-
     const [
       activeFares,
       vehiclesCount,
@@ -952,17 +941,19 @@ const getDashboardStats = async (req, res, next) => {
       prisma.fare.findMany({
         take: 5,
         orderBy: { updatedAt: 'desc' },
-        include: {
+        select: {
+          id: true, routeId: true, vehicleId: true, tripType: true, baseFare: true,
+          isActive: true, createdAt: true, updatedAt: true,
           route: {
-            include: {
-              pickupLocation: { select: { id: true, name: true, city: true } },
-              dropLocation: { select: { id: true, name: true, city: true } },
+            select: {
+              pickupLocation: { select: { name: true } },
+              dropLocation: { select: { name: true } },
             },
           },
-          vehicle: { select: { id: true, name: true, category: true, image: true } },
-          fareTolls: { where: { isActive: true } },
-          fareParking: true,
-          fareWaiting: true,
+          vehicle: { select: { name: true } },
+          fareTolls: { where: { isActive: true }, select: { amount: true } },
+          fareParking: { select: { enabled: true, amount: true } },
+          fareWaiting: { select: { enabled: true, perHourCharge: true } },
         },
       }),
     ]);
@@ -999,9 +990,6 @@ const getDashboardStats = async (req, res, next) => {
       },
       recentFares: formattedRecentFares,
     };
-
-    dashboardStatsCache = result;
-    dashboardStatsCacheTime = now;
 
     res.json({ success: true, data: result });
   } catch (err) {

@@ -422,7 +422,7 @@ export const AdminVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) => {
                   Vehicle Photo & Media
                 </label>
 
-                <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
+                <div className="admin-vehicle-photo" style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   {/* Live Image Preview Thumbnail */}
                   <div
                     style={{
@@ -552,6 +552,7 @@ export const AdminVehicleForm = ({ isOpen, vehicle, onClose, onSuccess }) => {
                     position: 'relative',
                     display: 'inline-block',
                     width: '44px',
+                    flexShrink: 0,
                     height: '24px',
                     cursor: 'pointer',
                   }}

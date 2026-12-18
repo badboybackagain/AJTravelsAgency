@@ -2664,7 +2664,7 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
           )}
 
           <div className="admin-table-container">
-                          <table className="admin-table">
+                          <table className="admin-table admin-mobile-cards">
                             <thead>
                               <tr>
                                 <th>Page Path</th>
@@ -2679,27 +2679,27 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
                             <tbody>
                               {managedAttribution.map(m => (
                                 <tr key={m.path}>
-                                  <td>
+                                  <td data-label="Page Path">
                                     <code style={{ background: '#F1F5F9', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: 800, color: '#0F172A' }}>
                                       {m.path}
                                     </code>
                                   </td>
-                                  <td style={{ fontWeight: 700, fontSize: '0.78rem', color: '#334155' }}>
+                                  <td data-label="Label / Scope" style={{ fontWeight: 700, fontSize: '0.78rem', color: '#334155' }}>
                                     {m.label}
                                   </td>
-                                  <td style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.82rem' }}>
+                                  <td data-label="Clicks" style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.82rem' }}>
                                     {m.hasData ? Number(m.clicks).toLocaleString() : <span style={{ color: '#94A3B8', fontWeight: 500 }}>—</span>}
                                   </td>
-                                  <td style={{ textAlign: 'right', fontWeight: 700, color: '#8B5CF6', fontSize: '0.82rem' }}>
+                                  <td data-label="Impressions" style={{ textAlign: 'right', fontWeight: 700, color: '#8B5CF6', fontSize: '0.82rem' }}>
                                     {m.hasData ? Number(m.impressions).toLocaleString() : <span style={{ color: '#94A3B8', fontWeight: 500 }}>—</span>}
                                   </td>
-                                  <td style={{ textAlign: 'right', fontSize: '0.78rem', color: '#475569' }}>
+                                  <td data-label="CTR" style={{ textAlign: 'right', fontSize: '0.78rem', color: '#475569' }}>
                                     {m.hasData ? `${(Number(m.ctr) * 100).toFixed(2)}%` : <span style={{ color: '#94A3B8' }}>—</span>}
                                   </td>
-                                  <td style={{ textAlign: 'right', fontSize: '0.78rem', fontWeight: 700, color: '#0F172A' }}>
+                                  <td data-label="Avg Position" style={{ textAlign: 'right', fontSize: '0.78rem', fontWeight: 700, color: '#0F172A' }}>
                                     {m.hasData && m.position ? Number(m.position).toFixed(1) : <span style={{ color: '#94A3B8', fontWeight: 500 }}>—</span>}
                                   </td>
-                                  <td style={{ textAlign: 'center' }}>
+                                  <td data-label="Action" style={{ textAlign: 'center' }}>
                                     {onEditPageSeo && (
                                       <button
                                         onClick={() => onEditPageSeo(m.pageKey)}
@@ -2730,7 +2730,7 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
                         ) : (
                           <>
                             <div className="admin-table-container">
-                              <table className="admin-table">
+                              <table className="admin-table admin-mobile-cards">
                                 <thead>
                                   <tr>
                                     <th>Search Query</th>
@@ -2743,11 +2743,11 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
                                 <tbody>
                                   {topQueries.map((q, idx) => (
                                     <tr key={idx}>
-                                      <td style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.78rem' }}>{q.query}</td>
-                                      <td style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.8rem' }}>{Number(q.clicks).toLocaleString()}</td>
-                                      <td style={{ textAlign: 'right', color: '#8B5CF6', fontSize: '0.8rem' }}>{Number(q.impressions).toLocaleString()}</td>
-                                      <td style={{ textAlign: 'right', fontSize: '0.76rem', color: '#475569' }}>{((Number(q.ctr) || 0) * 100).toFixed(2)}%</td>
-                                      <td style={{ textAlign: 'right', fontSize: '0.76rem', fontWeight: 700, color: '#0F172A' }}>
+                                      <td data-label="Search Query" style={{ fontWeight: 700, color: '#0F172A', fontSize: '0.78rem' }}>{q.query}</td>
+                                      <td data-label="Clicks" style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.8rem' }}>{Number(q.clicks).toLocaleString()}</td>
+                                      <td data-label="Impressions" style={{ textAlign: 'right', color: '#8B5CF6', fontSize: '0.8rem' }}>{Number(q.impressions).toLocaleString()}</td>
+                                      <td data-label="CTR" style={{ textAlign: 'right', fontSize: '0.76rem', color: '#475569' }}>{((Number(q.ctr) || 0) * 100).toFixed(2)}%</td>
+                                      <td data-label="Avg Position" style={{ textAlign: 'right', fontSize: '0.76rem', fontWeight: 700, color: '#0F172A' }}>
                                         {q.position ? Number(q.position).toFixed(1) : '—'}
                                       </td>
                                     </tr>
@@ -2772,7 +2772,7 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
                           </div>
                         ) : (
                           <div className="admin-table-container">
-                            <table className="admin-table">
+                            <table className="admin-table admin-mobile-cards">
                               <thead>
                                 <tr>
                                   <th>Landing Page URL</th>
@@ -2785,11 +2785,11 @@ function IntegrationsView({ integrations, loading, onReloadIntegrations, banner,
                               <tbody>
                                 {topPages.map((pg, idx) => (
                                   <tr key={idx}>
-                                    <td style={{ fontSize: '0.75rem', color: '#0F172A', wordBreak: 'break-all' }}>{pg.page}</td>
-                                    <td style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.8rem' }}>{Number(pg.clicks).toLocaleString()}</td>
-                                    <td style={{ textAlign: 'right', color: '#8B5CF6', fontSize: '0.8rem' }}>{Number(pg.impressions).toLocaleString()}</td>
-                                    <td style={{ textAlign: 'right', fontSize: '0.76rem', color: '#475569' }}>{((Number(pg.ctr) || 0) * 100).toFixed(2)}%</td>
-                                    <td style={{ textAlign: 'right', fontSize: '0.76rem', fontWeight: 700, color: '#0F172A' }}>
+                                    <td data-label="Landing Page URL" style={{ fontSize: '0.75rem', color: '#0F172A', wordBreak: 'break-all' }}>{pg.page}</td>
+                                    <td data-label="Clicks" style={{ textAlign: 'right', fontWeight: 800, color: '#0284C7', fontSize: '0.8rem' }}>{Number(pg.clicks).toLocaleString()}</td>
+                                    <td data-label="Impressions" style={{ textAlign: 'right', color: '#8B5CF6', fontSize: '0.8rem' }}>{Number(pg.impressions).toLocaleString()}</td>
+                                    <td data-label="CTR" style={{ textAlign: 'right', fontSize: '0.76rem', color: '#475569' }}>{((Number(pg.ctr) || 0) * 100).toFixed(2)}%</td>
+                                    <td data-label="Avg Position" style={{ textAlign: 'right', fontSize: '0.76rem', fontWeight: 700, color: '#0F172A' }}>
                                       {pg.position ? Number(pg.position).toFixed(1) : '—'}
                                     </td>
                                   </tr>
@@ -3913,7 +3913,7 @@ export const AdminSeo = () => {
   });
 
   return (
-    <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '1rem 0 3rem' }}>
+    <div className="seo-panel" style={{ maxWidth: '1100px', margin: '0 auto', padding: '1rem 0 3rem' }}>
       {/* Top Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div>
@@ -3940,7 +3940,7 @@ export const AdminSeo = () => {
       </div>
 
       {/* Top Summary Cards (3 Clean Metrics - Section 1) */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
+      <div className="seo-totals" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
         {/* Card 1: Overall SEO Score */}
         <div className="admin-card" style={{ padding: '1.25rem 1.5rem', display: 'flex', alignItems: 'center', gap: '1rem', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '12px' }}>
           <div style={{
@@ -4072,7 +4072,7 @@ export const AdminSeo = () => {
       </div>
 
       {/* Navigation Tabs */}
-      <div style={{ display: 'flex', gap: '0.4rem', marginBottom: '1.25rem', borderBottom: '1px solid #E2E8F0', paddingBottom: '0.5rem', flexWrap: 'wrap' }}>
+      <div className="seo-navigation" style={{ display: 'flex', gap: '0.4rem', marginBottom: '1.25rem', borderBottom: '1px solid #E2E8F0', paddingBottom: '0.5rem', flexWrap: 'wrap' }}>
         {[
           { id: 'overview', label: 'Overview Dashboard', icon: BarChart3 },
           { id: 'pages', label: `Page Metadata (${catalogList.length})`, icon: Globe },
@@ -4095,7 +4095,8 @@ export const AdminSeo = () => {
               }}
             >
               <IconComponent size={14} />
-              {t.label}
+              <span className="wide-caption">{t.label}</span>
+              <span className="mobile-caption">{{ overview: 'Overview', previews: 'Previews', inventory: 'Routes' }[t.id] || t.label}</span>
             </button>
           );
         })}
@@ -4176,7 +4177,7 @@ export const AdminSeo = () => {
           </div>
 
           <div className="admin-table-container">
-            <table className="admin-table">
+            <table className="admin-table admin-mobile-cards">
               <thead>
                 <tr>
                   <th>Page &amp; Source</th>
@@ -4196,7 +4197,7 @@ export const AdminSeo = () => {
 
                   return (
                     <tr key={p.pageKey}>
-                      <td>
+                      <td data-label="Page &amp; Source">
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
                           <span style={{ fontWeight: 800, color: '#0F172A' }}>{p.pageLabel}</span>
                           <span style={{
@@ -4210,7 +4211,7 @@ export const AdminSeo = () => {
                           </span>
                         </div>
                       </td>
-                      <td>
+                      <td data-label="URL Path">
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                           <code style={{ background: '#F1F5F9', padding: '0.15rem 0.4rem', borderRadius: '4px', fontSize: '0.72rem', color: '#475569' }}>
                             {p.pageUrl}
@@ -4225,7 +4226,7 @@ export const AdminSeo = () => {
                           </button>
                         </div>
                       </td>
-                      <td>
+                      <td data-label="SEO Score">
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
                           <div style={{
                             width: '32px', height: '32px', borderRadius: '50%',
@@ -4241,7 +4242,7 @@ export const AdminSeo = () => {
                           </span>
                         </div>
                       </td>
-                      <td>
+                      <td data-label="Identified Issue">
                         <div style={{ maxWidth: '240px' }}>
                           <span style={{
                             fontSize: '0.72rem', fontWeight: 600,
@@ -4254,7 +4255,7 @@ export const AdminSeo = () => {
                           </span>
                         </div>
                       </td>
-                      <td>
+                      <td data-label="SEO Title">
                         {p.seoTitle ? (
                           <span title={`${p.seoTitle.length} chars: "${p.seoTitle}"`}>
                             <StatusPill ok={true} label={`Configured (${p.seoTitle.length}c)`} />
@@ -4263,7 +4264,7 @@ export const AdminSeo = () => {
                           <StatusPill ok={false} label="Missing" />
                         )}
                       </td>
-                      <td>
+                      <td data-label="Meta Desc">
                         {p.metaDescription ? (
                           <span title={`${p.metaDescription.length} chars: "${p.metaDescription}"`}>
                             <StatusPill ok={true} label={`Configured (${p.metaDescription.length}c)`} />
@@ -4272,7 +4273,7 @@ export const AdminSeo = () => {
                           <StatusPill ok={false} label="Missing" />
                         )}
                       </td>
-                      <td style={{ textAlign: 'right' }}>
+                      <td data-label="Actions" style={{ textAlign: 'right' }}>
                         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
                           {/* Direct Quick Fix Action */}
                           <button
@@ -4591,7 +4592,7 @@ export const AdminSeo = () => {
 
           {routeViewMode === 'active' ? (
             <div className="admin-table-container">
-              <table className="admin-table">
+              <table className="admin-table admin-mobile-cards">
                 <thead>
                   <tr>
                     <th>Route</th>
@@ -4605,13 +4606,13 @@ export const AdminSeo = () => {
                 <tbody>
                   {routeInventory.map(r => (
                     <tr key={r.path}>
-                      <td>
+                      <td data-label="Route">
                         <code style={{ background: '#F1F5F9', padding: '0.15rem 0.4rem', borderRadius: '4px', fontSize: '0.72rem', color: '#0F172A', fontWeight: 700 }}>
                           {r.path}
                         </code>
                       </td>
-                      <td style={{ fontWeight: 600, color: '#1E293B', fontSize: '0.8rem' }}>{r.label}</td>
-                      <td>
+                      <td data-label="Label" style={{ fontWeight: 600, color: '#1E293B', fontSize: '0.8rem' }}>{r.label}</td>
+                      <td data-label="Route Type">
                         <span style={{
                           display: 'inline-block', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.68rem', fontWeight: 700,
                           background: r.type === 'PUBLIC_PAGE' ? '#EFF6FF' : r.type === 'REDIRECT_ALIAS' ? '#FEF3C7' : r.type.includes('ADMIN') ? '#FEE2E2' : '#F1F5F9',
@@ -4620,7 +4621,7 @@ export const AdminSeo = () => {
                           {r.type.replace('_', ' ')}
                         </span>
                       </td>
-                      <td>
+                      <td data-label="Search Engine Status">
                         <span style={{
                           display: 'inline-block', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.68rem', fontWeight: 600,
                           background: r.indexingStatus.includes('index, follow') ? '#F0FDF4' : '#F1F5F9',
@@ -4629,7 +4630,7 @@ export const AdminSeo = () => {
                           {r.indexingStatus}
                         </span>
                       </td>
-                      <td>
+                      <td data-label="Sitemap Status">
                         <span style={{
                           display: 'inline-block', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.68rem', fontWeight: 600,
                           background: r.sitemapStatus.startsWith('Included') ? '#F0FDF4' : '#F8FAFC',
@@ -4638,7 +4639,7 @@ export const AdminSeo = () => {
                           {r.sitemapStatus}
                         </span>
                       </td>
-                      <td style={{ fontSize: '0.75rem', color: '#475569', maxWidth: '320px', lineHeight: 1.4 }}>
+                      <td data-label="Architectural Rationale" style={{ fontSize: '0.75rem', color: '#475569', maxWidth: '320px', lineHeight: 1.4 }}>
                         {r.notes}
                       </td>
                     </tr>
@@ -4648,7 +4649,7 @@ export const AdminSeo = () => {
             </div>
           ) : (
             <div className="admin-table-container">
-              <table className="admin-table">
+              <table className="admin-table admin-mobile-cards">
                 <thead>
                   <tr>
                     <th>Target Path</th>
@@ -4660,13 +4661,13 @@ export const AdminSeo = () => {
                 <tbody>
                   {plannedRoutes.map(pr => (
                     <tr key={pr.path}>
-                      <td>
+                      <td data-label="Target Path">
                         <code style={{ background: '#F1F5F9', padding: '0.15rem 0.4rem', borderRadius: '4px', fontSize: '0.72rem', color: '#0F172A', fontWeight: 700 }}>
                           {pr.path}
                         </code>
                       </td>
-                      <td style={{ fontWeight: 700, color: '#1E293B', fontSize: '0.8rem' }}>{pr.label}</td>
-                      <td>
+                      <td data-label="Proposed Page Name" style={{ fontWeight: 700, color: '#1E293B', fontSize: '0.8rem' }}>{pr.label}</td>
+                      <td data-label="SEO Priority">
                         <span style={{
                           display: 'inline-block', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.68rem', fontWeight: 700,
                           background: pr.priority === 'High' ? '#FEF2F2' : '#EFF6FF',
@@ -4675,7 +4676,7 @@ export const AdminSeo = () => {
                           {pr.priority} Priority
                         </span>
                       </td>
-                      <td style={{ fontSize: '0.75rem', color: '#475569', lineHeight: 1.4 }}>
+                      <td data-label="Scope &amp; Description" style={{ fontSize: '0.75rem', color: '#475569', lineHeight: 1.4 }}>
                         {pr.description}
                       </td>
                     </tr>

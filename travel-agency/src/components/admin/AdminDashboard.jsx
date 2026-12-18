@@ -20,9 +20,10 @@ import {
   HelpCircle,
   FileText,
 } from 'lucide-react';
-import { adminDashboardApi, adminFareConfigApi, bookingApi, routeApi, vehicleApi, enquiryApi, adminBlogApi } from '../../services/api';
+import { adminDashboardApi } from '../../services/api';
 import { MagicLoginLink } from './MagicLoginLink';
 import './admin.css';
+import './adminMobile.css';
 
 const AdminFares = React.lazy(() => import('./AdminFares').then(m => ({ default: m.AdminFares })));
 const AdminVehicles = React.lazy(() => import('./AdminVehicles').then(m => ({ default: m.AdminVehicles })));
@@ -35,9 +36,8 @@ const AdminSeo = React.lazy(() => import('./AdminSeo').then(m => ({ default: m.A
 const AdminBlogs = React.lazy(() => import('./AdminBlogs').then(m => ({ default: m.AdminBlogs })));
 
 const AdminTabLoader = () => (
-  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '300px', gap: '0.75rem', color: '#64748B' }}>
-    <Loader2 className="animate-spin" size={24} style={{ color: '#0284C7' }} />
-    <span style={{ fontSize: '0.88rem', fontWeight: 600 }}>Loading section...</span>
+  <div className="admin-skeleton" role="status" aria-label="Loading section">
+    <div /><div /><div />
   </div>
 );
 
@@ -69,7 +69,7 @@ export const AdminDashboard = ({ onLogout }) => {
     blogsCount: 0,
   });
   const [recentFares, setRecentFares] = useState([]);
-  const [loadingDashboard, setLoadingDashboard] = useState(false);
+  const [loadingDashboard, setLoadingDashboard] = useState(true);
   const [isQuickCreateOpen, setIsQuickCreateOpen] = useState(false);
 
   useEffect(() => {
@@ -89,6 +89,8 @@ export const AdminDashboard = ({ onLogout }) => {
 
   const handleTabChange = (tab) => {
     setActiveTab(tab);
+    setIsMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     setVisitedTabs((prev) => {
       const next = new Set(prev);
       next.add(tab);
@@ -110,56 +112,25 @@ export const AdminDashboard = ({ onLogout }) => {
 
   const adminEmail = localStorage.getItem('adminEmail') || 'admin@ajtravelspune.com';
 
-  const loadDashboardData = async () => {
+  const [statsError, setStatsError] = useState(false);
+  const loadDashboardData = React.useCallback(async () => {
     setLoadingDashboard(true);
+    setStatsError(false);
     try {
-      // 1. Try aggregated dashboard stats endpoint first (1 single fast query)
-      const fastStats = await adminDashboardApi.getStats().catch(() => null);
-      if (fastStats?.data?.success && fastStats.data.data?.stats) {
-        setStats(fastStats.data.data.stats);
-        setRecentFares(fastStats.data.data.recentFares || []);
-        return;
-      }
-
-      const [faresRes, vehiclesRes, routesRes, bookingsRes, enquiriesRes, blogsRes] = await Promise.all([
-        adminFareConfigApi.getAll().catch(() => ({ data: { data: [] } })),
-        vehicleApi.adminGetAll().catch(() => ({ data: { data: [] } })),
-        routeApi.adminGetAll().catch(() => ({ data: { data: [] } })),
-        bookingApi.adminGetAll().catch(() => ({ data: { data: [] } })),
-        enquiryApi.adminGetAll().catch(() => ({ data: { data: [] } })),
-        adminBlogApi.getAll().catch(() => ({ data: { data: [], stats: { publishedCount: 0 } } })),
-      ]);
-
-      const allFares = faresRes.data?.data || [];
-      const allVehicles = vehiclesRes.data?.data || [];
-      const allRoutes = routesRes.data?.data || [];
-      const allBookings = bookingsRes.data?.data || [];
-      const allEnquiries = enquiriesRes.data?.data || [];
-      const newEnquiries = allEnquiries.filter((e) => e.status === 'NEW').length;
-      const publishedBlogs = blogsRes.data?.stats?.publishedCount ?? (blogsRes.data?.data || []).filter(b => b.isPublished).length;
-
-      setStats({
-        activeFares: allFares.filter((f) => f.isActive).length,
-        vehiclesCount: allVehicles.length,
-        routesCount: allRoutes.length,
-        bookingsCount: allBookings.length,
-        enquiriesCount: allEnquiries.length,
-        newEnquiriesCount: newEnquiries,
-        blogsCount: publishedBlogs,
-      });
-
-      setRecentFares(allFares.slice(0, 5));
-    } catch (err) {
-      console.error('Error loading dashboard stats:', err);
+      const { data } = await adminDashboardApi.getStats();
+      if (!data?.success || !data.data?.stats) throw new Error('Missing dashboard data');
+      setStats(data.data.stats);
+      setRecentFares(data.data.recentFares || []);
+    } catch {
+      setStatsError(true);
     } finally {
       setLoadingDashboard(false);
     }
-  };
+  }, []);
 
   useEffect(() => {
-    loadDashboardData();
-    import('./AdminFareForm').then(m => m.prefetchFareFormData && m.prefetchFareFormData());
-  }, []);
+    if (activeTab === 'dashboard') loadDashboardData();
+  }, [activeTab, loadDashboardData]);
 
   const handleLogout = () => {
     localStorage.removeItem('adminToken');
@@ -212,7 +183,6 @@ export const AdminDashboard = ({ onLogout }) => {
           <button
             onClick={() => {
               handleTabChange('dashboard');
-              setIsMobileMenuOpen(false);
             }}
             className={`admin-nav-item ${activeTab === 'dashboard' ? 'active' : ''}`}
           >
@@ -352,6 +322,7 @@ export const AdminDashboard = ({ onLogout }) => {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(true)}
+              aria-expanded={isMobileMenuOpen}
               className="admin-mobile-menu-btn"
               aria-label="Open Navigation Menu"
               title="Open Navigation Menu"
@@ -400,7 +371,7 @@ export const AdminDashboard = ({ onLogout }) => {
         </header>
 
         {/* Dynamic Main Workspace Content */}
-        <main className="admin-content">
+        <main className="admin-content" data-section={activeTab}>
           
           {/* TAB 1: DASHBOARD OVERVIEW */}
           {activeTab === 'dashboard' && (
@@ -412,7 +383,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem' }}>
                     <Sparkles size={18} color="#BAE6FD" style={{ flexShrink: 0 }} />
                     <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#FFFFFF', margin: 0 }}>
-                      AJ Travels — Admin Control Panel
+                      <span className="wide-caption">AJ Travels — Admin Control Panel</span><span className="mobile-caption">AJ Travels Pune</span>
                     </h2>
                   </div>
                   <p style={{ fontSize: '0.82rem', color: '#E0F2FE', margin: 0 }}>
@@ -443,7 +414,11 @@ export const AdminDashboard = ({ onLogout }) => {
               </div>
 
               {/* 6 Metric Cards (Clickable for Quick Navigation) */}
-              <div className="admin-stats-grid">
+              {statsError ? (
+                <div role="alert" className="admin-card">
+                  Dashboard totals unavailable. <button className="admin-btn-secondary" onClick={loadDashboardData}>Retry</button>
+                </div>
+              ) : loadingDashboard ? <AdminTabLoader /> : <div className="admin-stats-grid">
                 
                 <div
                   className="admin-stat-card"
@@ -537,7 +512,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   </div>
                 </div>
 
-              </div>
+              </div>}
 
               <MagicLoginLink />
 
@@ -545,7 +520,7 @@ export const AdminDashboard = ({ onLogout }) => {
               <div className="admin-card">
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
                   <h3 style={{ fontSize: '1rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
-                    Recent Fare Configurations
+                    <span className="wide-caption">Recent Fare Configurations</span><span className="mobile-caption">Recent fares</span>
                   </h3>
                   <button
                     onClick={() => handleTabChange('fares')}
@@ -556,7 +531,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   </button>
                 </div>
 
-                {loadingDashboard ? (
+                {statsError ? null : loadingDashboard ? (
                   <div style={{ padding: '3rem', textAlign: 'center', color: '#94A3B8' }}>
                     <Loader2 size={24} className="animate-spin" style={{ margin: '0 auto' }} />
                   </div>
@@ -566,7 +541,7 @@ export const AdminDashboard = ({ onLogout }) => {
                   </div>
                 ) : (
                   <div className="admin-table-container">
-                    <table className="admin-table admin-mobile-cards">
+                    <table className="admin-table admin-mobile-cards mobile-list overview-fares">
                       <thead>
                         <tr>
                           <th>Route</th>
@@ -582,7 +557,7 @@ export const AdminDashboard = ({ onLogout }) => {
                           <tr key={fare.id}>
                             <td data-full="true">
                               <span style={{ fontWeight: 700, color: '#0F172A' }}>
-                                {fare.route?.origin?.name} → {fare.route?.destination?.name}
+                                {fare.route?.pickupLocation?.name} → {fare.route?.dropLocation?.name}
                               </span>
                             </td>
                             <td data-label="Vehicle">
@@ -600,7 +575,7 @@ export const AdminDashboard = ({ onLogout }) => {
                             </td>
                             <td data-label="Total">
                               <span style={{ fontWeight: 800, color: '#0284C7' }}>
-                                ₹{fare.calculatedTotal?.toLocaleString('en-IN')}
+                                ₹{fare.estimatedTotal?.toLocaleString('en-IN')}
                               </span>
                             </td>
                             <td data-label="Status">
@@ -638,14 +613,10 @@ export const AdminDashboard = ({ onLogout }) => {
             </div>
 
             {/* TAB 4: BOOKINGS */}
-            <div style={{ display: activeTab === 'bookings' ? 'block' : 'none' }}>
-              {(visitedTabs.has('bookings') || activeTab === 'bookings') && <AdminBookings />}
-            </div>
+            {activeTab === 'bookings' && <AdminBookings />}
 
             {/* TAB: ENQUIRIES */}
-            <div style={{ display: activeTab === 'enquiries' ? 'block' : 'none' }}>
-              {(visitedTabs.has('enquiries') || activeTab === 'enquiries') && <AdminEnquiries />}
-            </div>
+            {activeTab === 'enquiries' && <AdminEnquiries />}
 
             {/* TAB: BLOG MANAGEMENT */}
             <div style={{ display: activeTab === 'blogs' ? 'block' : 'none' }}>
@@ -670,16 +641,13 @@ export const AdminDashboard = ({ onLogout }) => {
       </div>
 
       {/* Quick Add Fare Modal */}
-      <React.Suspense fallback={null}>
+      {isQuickCreateOpen && <React.Suspense fallback={<div className="admin-modal-backdrop"><AdminTabLoader /></div>}>
         <AdminFareForm
           isOpen={isQuickCreateOpen}
-        onClose={() => setIsQuickCreateOpen(false)}
-        onSuccess={() => {
-          loadDashboardData();
-          setActiveTab('fares');
-        }}
-      />
-      </React.Suspense>
+          onClose={() => setIsQuickCreateOpen(false)}
+          onSuccess={() => handleTabChange('fares')}
+        />
+      </React.Suspense>}
 
     </div>
   );
